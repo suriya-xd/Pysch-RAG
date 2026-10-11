@@ -1,0 +1,2920 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Technological Competence Is a Pre-condition for Effective Implementation of Virtual Reality Head Mounted Displays in Human Neuroscience: A Technological Review and Meta-Analysis</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability  status="unknown">
+					<licence/>
+				</availability>
+				<date type="published" when="2019-10-02">02 October 2019</date>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Panagiotis</forename><surname>Kourtesis</surname></persName>
+							<email>pkourtes@exseed.ed.ac.uk</email>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Human Cognitive Neuroscience</orgName>
+								<orgName type="department" key="dep2">Department of Psychology</orgName>
+								<orgName type="institution">University of Edinburgh</orgName>
+								<address>
+									<settlement>Edinburgh</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Psychology</orgName>
+								<orgName type="institution">University of Edinburgh</orgName>
+								<address>
+									<settlement>Edinburgh</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff4">
+								<orgName type="laboratory">Lab of Experimental Psychology</orgName>
+								<orgName type="institution">Benincasa University of Naples</orgName>
+								<address>
+									<addrLine>Suor Orsola</addrLine>
+									<settlement>Naples</settlement>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="institution">Interdepartmental Centre for Planning and Research &quot;Scienza Nuova&quot;</orgName>
+								<address>
+									<addrLine>Suor Orsola</addrLine>
+								</address>
+							</affiliation>
+							<affiliation key="aff0">
+								<orgName type="institution">University of Palermo</orgName>
+								<address>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution">Chapman University</orgName>
+								<address>
+									<country key="US">United States</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Simona</forename><surname>Collina</surname></persName>
+							<affiliation key="aff4">
+								<orgName type="laboratory">Lab of Experimental Psychology</orgName>
+								<orgName type="institution">Benincasa University of Naples</orgName>
+								<address>
+									<addrLine>Suor Orsola</addrLine>
+									<settlement>Naples</settlement>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff5">
+								<orgName type="institution">Interdepartmental Centre for Planning and Research &quot;Scienza Nuova&quot;</orgName>
+								<address>
+									<addrLine>Suor Orsola</addrLine>
+								</address>
+							</affiliation>
+							<affiliation key="aff6">
+								<orgName type="institution">Benincasa University of Naples</orgName>
+								<address>
+									<settlement>Naples</settlement>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Leonidas</forename><forename type="middle">A A</forename><surname>Doumas</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Psychology</orgName>
+								<orgName type="institution">University of Edinburgh</orgName>
+								<address>
+									<settlement>Edinburgh</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sarah</forename><forename type="middle">E</forename><surname>Macpherson</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department" key="dep1">Human Cognitive Neuroscience</orgName>
+								<orgName type="department" key="dep2">Department of Psychology</orgName>
+								<orgName type="institution">University of Edinburgh</orgName>
+								<address>
+									<settlement>Edinburgh</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Psychology</orgName>
+								<orgName type="institution">University of Edinburgh</orgName>
+								<address>
+									<settlement>Edinburgh</settlement>
+									<country key="GB">United Kingdom</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Technological Competence Is a Pre-condition for Effective Implementation of Virtual Reality Head Mounted Displays in Human Neuroscience: A Technological Review and Meta-Analysis</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date type="published" when="2019-10-02">02 October 2019</date>
+						</imprint>
+					</monogr>
+					<idno type="MD5">6FF149F3CD1ECFC33AAC086D3BB70B16</idno>
+					<idno type="DOI">10.3389/fnhum.2019.00342</idno>
+					<note type="submission">This article was submitted to Cognitive Neuroscience, a section of the journal Frontiers in Human Neuroscience Received: 27 June 2019 Accepted: 18 September 2019</note>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-11T08:12+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>virtual reality</term>
+					<term>VRISE</term>
+					<term>HMD</term>
+					<term>cybersickness</term>
+					<term>neuroscience</term>
+					<term>neuropsychology</term>
+					<term>psychology</term>
+					<term>VR</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Immersive virtual reality (VR) emerges as a promising research and clinical tool. However, several studies suggest that VR induced adverse symptoms and effects (VRISE) may undermine the health and safety standards, and the reliability of the scientific results. In the current literature review, the technical reasons for the adverse symptomatology are investigated to provide suggestions and technological knowledge for the implementation of VR head-mounted display (HMD) systems in cognitive neuroscience. The technological systematic literature indicated features pertinent to display, sound, motion tracking, navigation, ergonomic interactions, user experience, and computer hardware that should be considered by the researchers. Subsequently, a meta-analysis of 44 neuroscientific or neuropsychological studies involving VR HMD systems was performed. The meta-analysis of the VR studies demonstrated that new generation HMDs induced significantly less VRISE and marginally fewer dropouts. Importantly, the commercial versions of the new generation HMDs with ergonomic interactions had zero incidents of adverse symptomatology and dropouts. HMDs equivalent to or greater than the commercial versions of contemporary HMDs accompanied with ergonomic interactions are suitable for implementation in cognitive neuroscience. In conclusion, researchers' technological competency, along with meticulous methods and reports pertinent to software, hardware, and VRISE, are paramount to ensure the health and safety standards and the reliability of neuroscientific results.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>INTRODUCTION</head><p>In recent years, virtual reality (VR) technology has attracted attention, demonstrating its utility and potency in the field of neuroscience and neuropsychology <ref type="bibr" target="#b85">(Rizzo et al., 2004;</ref><ref type="bibr" target="#b9">Bohil et al., 2011;</ref><ref type="bibr" target="#b68">Parsons, 2015)</ref>. Traditional approaches in human neuroscience involve the utilization of static and simple stimuli which arguably lack ecological validity <ref type="bibr" target="#b68">(Parsons, 2015)</ref>. VR offers the usage of dynamic stimuli and interactions with a high degree of control within an ecologically valid environment which enables the collection of advanced cognitive and behavioral data <ref type="bibr" target="#b85">(Rizzo et al., 2004;</ref><ref type="bibr" target="#b9">Bohil et al., 2011;</ref><ref type="bibr" target="#b68">Parsons, 2015)</ref>. VR can be combined with non-invasive imaging techniques <ref type="bibr" target="#b9">(Bohil et al., 2011;</ref><ref type="bibr" target="#b68">Parsons, 2015)</ref> and has been effective in the assessment of cognitive and affective functions and clinical conditions (e.g., social stress disorders) which require ecological validity <ref type="bibr" target="#b85">(Rizzo et al., 2004;</ref><ref type="bibr" target="#b68">Parsons, 2015)</ref> for their assessment, rehabilitation and treatment (e.g., post-traumatic stress disorder) <ref type="bibr" target="#b85">(Rizzo et al., 2004;</ref><ref type="bibr" target="#b9">Bohil et al., 2011)</ref>.</p><p>However, researchers and clinicians have reported caveats with the implementation of immersive VR interventions and assessments, particularly when head mounted display (HMD) systems are utilized <ref type="bibr" target="#b89">(Sharples et al., 2008;</ref><ref type="bibr" target="#b24">Davis et al., 2015;</ref><ref type="bibr" target="#b25">de França and Soares, 2017;</ref><ref type="bibr" target="#b67">Palmisano et al., 2017)</ref>. A predominant concern is the presence of adverse physiological symptoms (i.e., cyber/simulation-sickness which includes nausea, disorientation, instability, dizziness, and fatigue). These undesirable effects are categorized as VR Induced Symptoms and Effects (VRISE) <ref type="bibr" target="#b89">(Sharples et al., 2008;</ref><ref type="bibr" target="#b24">Davis et al., 2015;</ref><ref type="bibr" target="#b25">de França and Soares, 2017;</ref><ref type="bibr" target="#b67">Palmisano et al., 2017)</ref>, and are evaluated by using questionnaires such as the Simulator Sickness Questionnaire <ref type="bibr" target="#b49">(Kennedy et al., 1993)</ref> and the Virtual Reality Sickness Questionnaire <ref type="bibr" target="#b51">(Kim et al., 2018)</ref>.</p><p>VRISE may risk the health and safety of participants or patients <ref type="bibr" target="#b47">(Kane and Parsons, 2017;</ref><ref type="bibr" target="#b73">Parsons et al., 2018)</ref>, which raises ethical considerations for the adoption of VR HMDs as research and clinical tools. Additionally, the presence of VRISE has modulated substantial decline in reaction times and overall cognitive performance <ref type="bibr" target="#b78">(Plant and Turner, 2009;</ref><ref type="bibr" target="#b63">Nalivaiko et al., 2015;</ref><ref type="bibr" target="#b77">Plant, 2016;</ref><ref type="bibr" target="#b64">Nesbitt et al., 2017;</ref><ref type="bibr" target="#b59">Mittelstaedt et al., 2018)</ref>, as well as increasing body temperature and heart rates <ref type="bibr" target="#b63">(Nalivaiko et al., 2015)</ref>. Also, the presence of VRISE robustly increases cerebral blood flow and oxyhemoglobin concentration <ref type="bibr" target="#b34">(Gavgani et al., 2018)</ref>, the power of brain signals <ref type="bibr" target="#b3">(Arafat et al., 2018)</ref>, and the connectivity between stimulus response brain regions and nausea-processing brain regions <ref type="bibr" target="#b96">(Toschi et al., 2017)</ref>. Thus, VRISE could be considered confounding variables, which significantly undermine the reliability of neuropsychological, physiological, and neuroimaging data.</p><p>VRISE are predominantly mediated by an oculomotor discrepancy between what is being perceived through the oculomotor (optic nerve) sensor and what is being sensed via the rest of the afferent nerves in the human body <ref type="bibr" target="#b89">(Sharples et al., 2008;</ref><ref type="bibr" target="#b24">Davis et al., 2015;</ref><ref type="bibr" target="#b25">de França and Soares, 2017;</ref><ref type="bibr" target="#b67">Palmisano et al., 2017)</ref>. Nevertheless, technologically speaking, VRISE are derivatives of hardware and software inadequacies, i.e., the type of display screen, resolution, and refresh rate of the image, the size of the field of view (FOV) as well as non-ergonomic movements within an interaction in the virtual environment (VE; <ref type="bibr" target="#b25">de França and Soares, 2017;</ref><ref type="bibr" target="#b67">Palmisano et al., 2017)</ref>. Notably, VR HMDs have substantially evolved during the last two decades. Important differences may be seen between the HMDs released before 2013 (old generation) and those released from 2013 onwards (new generation). While the last old generation HMD was released in 2001 (i.e., nVisor SX111), the year 2013 is used to distinguish between old and new generation HMDs, since it is the year that the first new generation HMD prototype (i.e., Oculus Development Kit 1) was released. This systematic review attempts to clarify the technological etiologies of VRISE and provide pertinent suggestions for the implementation of VR HMDs in cognitive neuroscience and neuropsychology. In addition, a meta-analysis of the neuroscience studies that have implemented VR HMDs will be conducted to elucidate the frequency of VRISE and dropout rates as per the VR HMD generation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>TECHNOLOGICAL SYSTEMATIC REVIEW</head><p>In Table <ref type="table" target="#tab_0">1</ref>, a glossary of the key terms and concepts is provided to assist with comprehension of the utilized terminology. We followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines using a decremental stepwise method to perform the literature review (see Figure <ref type="figure" target="#fig_0">1</ref>). The selected papers and book chapters included an explicit explanation and discussion of VRISE and users' experiences pertinent with the specified technological features of the VR hardware and software. Digital databases specialized in technologies were used: (1) IEEE Xplore Digital Library; (2) ACM Digital Library; (3) ScienceDirect; (4) MIT CogNet; and (5) Scopus. Two categories of keywords were used, where each category had three or more keywords and each paper had to include at least one keyword from each category in the main body of the text. The categories were: (1) "virtual reality" OR "immersive virtual reality" OR "headmounted display;" AND (2) "VRISE" OR "motion sickness" OR "cyber sickness" OR "simulation sickness." Finally, the extracted information from the identified papers was clustered together under common features (i.e., display, sound, motion tracking, navigation, ergonomic interactions, user experience, and computer hardware).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Technological Etiologies of VRISE</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Display</head><p>VR HMDs use the following three types of screens: Cathode Ray Tubes (CRT); Liquid Crystal Display (LCD); and organic light emitting diode (OLED). LCD screens replaced CRT ones due to VRISE <ref type="bibr" target="#b22">(Costello, 1997)</ref>. LCD, in comparison to CRT, alleviated the probability of visual complications and physical burdens (e.g., fatigue) <ref type="bibr" target="#b22">(Costello, 1997)</ref>. However, the suitability of LCD was challenged by the emergence of OLED screens. While old generation VR HMDs mainly utilize LCD screens <ref type="bibr" target="#b22">(Costello, 1997)</ref>, the commercial versions of new generation VR HMDs predominantly use OLED screens <ref type="bibr" target="#b52">(Kim J. W. et al., 2017)</ref>. The OLED screens have been found to be better than LCD screens for general implementation in VR, because of their faster response times, lighter weight, and better color quality <ref type="bibr" target="#b52">(Kim J. W. et al., 2017)</ref>. OLED screens decrease the likelihood of VRISE and offer an improved VR display <ref type="bibr" target="#b52">(Kim J. W. et al., 2017)</ref>. Three more factors related to display type are crucial for the avoidance of VRISE: the width of the FOV <ref type="bibr" target="#b82">(Rakkolainen et al., 2016;</ref><ref type="bibr" target="#b52">Kim J. W. et al., 2017)</ref>; the resolution of the image per eye <ref type="bibr" target="#b41">(Hecht, 2016;</ref><ref type="bibr" target="#b82">Rakkolainen et al., 2016;</ref><ref type="bibr" target="#b52">Kim J. W. et al., 2017;</ref><ref type="bibr" target="#b17">Brennesholtz, 2018)</ref>; and the latency of the images (frames per second) <ref type="bibr" target="#b41">(Hecht, 2016;</ref><ref type="bibr" target="#b82">Rakkolainen et al., 2016;</ref><ref type="bibr" target="#b52">Kim J. W. et al., 2017;</ref><ref type="bibr" target="#b17">Brennesholtz, 2018)</ref>. A wider FOV significantly decreases the chance of VRISE and increases the level of immersion <ref type="bibr" target="#b82">(Rakkolainen et al., 2016;</ref><ref type="bibr" target="#b52">Kim J. W. et al., 2017)</ref>. The canonical guidelines suggest a lowest threshold of 110 • FOV (diagonal) <ref type="bibr" target="#b41">(Hecht, 2016;</ref><ref type="bibr" target="#b82">Rakkolainen et al., 2016;</ref><ref type="bibr" target="#b52">Kim J. W. et al., 2017;</ref><ref type="bibr" target="#b17">Brennesholtz, 2018)</ref>. In addition, an increased refresh rate and resolution alleviates the danger of discomfort or VRISE <ref type="bibr" target="#b41">(Hecht, 2016;</ref><ref type="bibr" target="#b82">Rakkolainen et al., 2016;</ref><ref type="bibr" target="#b52">Kim J. W. et al., 2017;</ref><ref type="bibr" target="#b17">Brennesholtz, 2018)</ref>. The refresh rate should be ≥75 Hz (i.e., ≥75 frames per s) <ref type="bibr" target="#b37">(Goradia et al., 2014;</ref><ref type="bibr" target="#b41">Hecht, 2016;</ref><ref type="bibr" target="#b17">Brennesholtz, 2018)</ref>, while the resolution is required to be higher than 960 × 1,080 sub-pixels per eye <ref type="bibr" target="#b37">(Goradia et al., 2014)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sound</head><p>A second important consideration for a user's experience in VR is the sound quality. The integration of spatialized sounds (e.g., ambient and feedback sounds) in the VE may increase the level of immersion, pleasantness of the experience, and successful navigation <ref type="bibr" target="#b99">(Vorländer and Shinn-Cunningham, 2014)</ref>, while they significantly decrease the likelihood of VRISE <ref type="bibr" target="#b98">(Viirre et al., 2014)</ref>. However, the volume and localization of sounds need to be optimized in terms of audio spatialization to ensure a user's experience is pleasant without adverse VRISE <ref type="bibr" target="#b98">(Viirre et al., 2014;</ref><ref type="bibr" target="#b99">Vorländer and Shinn-Cunningham, 2014)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Motion Tracking</head><p>Motion tracking in VR is a pre-condition for naturalistic movement within an immersive VE <ref type="bibr" target="#b91">(Slater and Wilbur, 1997;</ref><ref type="bibr" target="#b94">Stanney and Hale, 2014)</ref>. Motion tracking allows the precise tracking of the user's physical body within the VE (i.e., it allows the computer to provide accurate environmental feedback, which modulates and consolidates the awareness of the position and movement of the user's body). This phenomenon is called proprioception or kinesthesia <ref type="bibr" target="#b91">(Slater and Wilbur, 1997)</ref> and is linked with vestibular and oculomotor mediated VRISE <ref type="bibr" target="#b91">(Slater and Wilbur, 1997;</ref><ref type="bibr" target="#b79">Plouzeau et al., 2015;</ref><ref type="bibr" target="#b18">Caputo et al., 2017)</ref>. Hence, motion tracking should be adequately rapid and accurate to facilitate ergonomic interactions in the VE <ref type="bibr" target="#b18">(Caputo et al., 2017)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Navigation</head><p>A highly important factor in the quality of VR software and to avoid VRISE is the movement of the user in the VE <ref type="bibr" target="#b80">(Porcino et al., 2017)</ref>. New generation HMDs deliver an adequate play area for interactions to facilitate ecologically valid scenarios <ref type="bibr" target="#b80">(Porcino et al., 2017;</ref><ref type="bibr" target="#b11">Borrego et al., 2018)</ref>. However, there are restrictions in the size of the play area, which does not permit navigation solely by physical walking <ref type="bibr" target="#b80">(Porcino et al., 2017;</ref><ref type="bibr" target="#b11">Borrego et al., 2018)</ref>. Teleportation allows movement beyond the play area size and elicits a high-level of immersion and pleasant user experience, whilst alleviating VRISE <ref type="bibr" target="#b15">(Bozgeyikli et al., 2016;</ref><ref type="bibr" target="#b32">Frommel et al., 2017;</ref><ref type="bibr" target="#b80">Porcino et al., 2017)</ref>. In contrast, movement dependent on a touchpad, keyboard, or joystick results to high occurrences of VRISE <ref type="bibr" target="#b15">(Bozgeyikli et al., 2016;</ref><ref type="bibr" target="#b32">Frommel et al., 2017;</ref><ref type="bibr" target="#b80">Porcino et al., 2017)</ref>. Therefore, teleportation in conjunction with physical movement (i.e., free movement of the upper limbs and walking in a small-restricted area) is the most suitable method for movement in VR <ref type="bibr" target="#b15">(Bozgeyikli et al., 2016</ref>;   <ref type="bibr" target="#b32">Frommel et al., 2017;</ref><ref type="bibr" target="#b80">Porcino et al., 2017)</ref>. Yet, there are additional factors such as external hardware (i.e., controllers and wands), which are needed to facilitate optimal ergonomic interactions in VR.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ergonomic Interactions</head><p>Ergonomic and naturalistic interactions are essential to minimize the risk of VRISE, while non-ergonomic and non-naturalistic interactions increase the occurrence of them <ref type="bibr" target="#b91">(Slater and Wilbur, 1997;</ref><ref type="bibr" target="#b94">Stanney and Hale, 2014;</ref><ref type="bibr" target="#b79">Plouzeau et al., 2015;</ref><ref type="bibr" target="#b18">Caputo et al., 2017;</ref><ref type="bibr" target="#b80">Porcino et al., 2017)</ref>. Importantly, controllers, joysticks, and keyboards do not support ergonomic and naturalistic interactions in VR <ref type="bibr" target="#b79">(Plouzeau et al., 2015;</ref><ref type="bibr" target="#b15">Bozgeyikli et al., 2016;</ref><ref type="bibr" target="#b18">Caputo et al., 2017;</ref><ref type="bibr" target="#b32">Frommel et al., 2017;</ref><ref type="bibr" target="#b80">Porcino et al., 2017;</ref><ref type="bibr" target="#b93">Sportillo et al., 2017;</ref><ref type="bibr" target="#b28">Figueiredo et al., 2018)</ref>. Instead, wands with 6 degrees of freedom (DoF) of movement (e.g., Oculus Rift and HTC Vive wands), and realistic interfaces with direct hand interactions (e.g., Microsoft's Kinect) facilitate naturalistic and ergonomic interactions <ref type="bibr" target="#b93">(Sportillo et al., 2017;</ref><ref type="bibr" target="#b28">Figueiredo et al., 2018)</ref>. Both hardware systems facilitate easy familiarization with their controls and their utilization <ref type="bibr" target="#b93">(Sportillo et al., 2017;</ref><ref type="bibr" target="#b28">Figueiredo et al., 2018)</ref>. However, direct hand interactions are easier than 6DoF controllers-wands in terms of familiarization with their controls and efficiency <ref type="bibr" target="#b93">(Sportillo et al., 2017;</ref><ref type="bibr" target="#b28">Figueiredo et al., 2018)</ref>. Direct hand interactions were also found to offer more pleasant user experiences <ref type="bibr" target="#b93">(Sportillo et al., 2017;</ref><ref type="bibr" target="#b28">Figueiredo et al., 2018)</ref>, although, they are substantially less accurate than 6DoF controller-wands <ref type="bibr" target="#b93">(Sportillo et al., 2017;</ref><ref type="bibr" target="#b28">Figueiredo et al., 2018)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>User Experience</head><p>Notably, ergonomic interactions might be available to the user; however, the user is required to learn the necessary interactions and how the VE functions to facilitate a pleasant user experience <ref type="bibr" target="#b38">(Gromala et al., 2016;</ref><ref type="bibr" target="#b46">Jerald et al., 2017;</ref><ref type="bibr" target="#b16">Brade et al., 2018)</ref>. The inclusion of comprehensible tutorials where the user may spend an adequate amount of time acquiring the necessary skills (i.e., navigation, use and grab of items, two-handed interactions) and knowledge of the VE (i.e., how it reacts to your controls) is crucial <ref type="bibr" target="#b38">(Gromala et al., 2016;</ref><ref type="bibr" target="#b46">Jerald et al., 2017;</ref><ref type="bibr" target="#b16">Brade et al., 2018)</ref>. Additionally, in-game instructions and prompts should be offered to the user through interactions in the VE (e.g., directional arrows, non-player characters, signs, labels, ambient sounds, audio, and videos) <ref type="bibr" target="#b38">(Gromala et al., 2016;</ref><ref type="bibr" target="#b46">Jerald et al., 2017;</ref><ref type="bibr" target="#b16">Brade et al., 2018)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Computer Hardware</head><p>The computer hardware (i.e., the processor, graphics card, sound card) should at least meet the minimum requirements of the VR software and HMD <ref type="bibr" target="#b2">(Anthes et al., 2016)</ref>. The performance of VR HMDs is analogous to the computing power and the quality of the hardware <ref type="bibr" target="#b94">(Stanney and Hale, 2014;</ref><ref type="bibr" target="#b2">Anthes et al., 2016;</ref><ref type="bibr" target="#b11">Borrego et al., 2018)</ref>. The processor, graphics card, sound card, and operating system (e.g., Windows) need to be considered and reported because they modulate the performance of the software <ref type="bibr" target="#b78">(Plant and Turner, 2009;</ref><ref type="bibr" target="#b77">Plant, 2016;</ref><ref type="bibr" target="#b47">Kane and Parsons, 2017;</ref><ref type="bibr" target="#b73">Parsons et al., 2018)</ref>. Research software developers and researchers are required to be technologically competent in order to opt for the appropriate hardware and software to achieve their research and/or clinical aims <ref type="bibr" target="#b77">(Plant, 2016;</ref><ref type="bibr" target="#b47">Kane and Parsons, 2017;</ref><ref type="bibr" target="#b73">Parsons et al., 2018)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusions</head><p>Based on the outcomes of the above technological review, VR HMDs should have a good quality display-screen (i.e., OLED or upgraded LCD), an adequate FOV (i.e., diagonal FOV ≥ 110 • ), adequate resolution per eye (i.e., resolution &gt; 960 × 1,080 sub-pixels per eye), and an adequate image refresh rate (i.e., refresh rate ≥ 75 Hz) to safeguard the health and safety of the participants and the reliability of the neuroscientific results (see Table <ref type="table" target="#tab_1">2</ref>). Also, the VR HMD should have external hardware which offers an adequate VR area, fast and accurate motion tracking, spatialized audio, and ergonomic interactions. The computer's processor, graphics card, and sound card should meet the minimum requirements of the VR software and HMD too. New generation VR HMDs appear to have all the necessary hardware characteristics (i.e., graphics, level of immersion, and sound) to be used in ecological valid research and clinical paradigms <ref type="bibr" target="#b11">(Borrego et al., 2018;</ref><ref type="bibr"></ref> see Table <ref type="table" target="#tab_1">2</ref> for a comparison between old and new generation HMDs). New generation VR HMDs have the required hardware to support and produce high-quality spatialized sounds in VEs <ref type="bibr" target="#b11">(Borrego et al., 2018)</ref>. Additionally, new generation VR HMDs have integrated rapid and precise motion tracking which facilitates naturalistic and ergonomic interactions within the VE <ref type="bibr" target="#b11">(Borrego et al., 2018)</ref>. Both the Oculus development kit (DK) 1 and DK2 do not meet the minimum hardware features highlighted by the technological review, despite being new generation VR HMDs (see Table <ref type="table" target="#tab_1">2</ref>). The DK1 has substantially lower resolution per eye and image refresh rates, while the DK2 has marginally acceptable refresh rates, yet a slightly lower resolution per eye. These DKs are not available for general use but are used by professional developers to produce beta (early) versions of their games or apps <ref type="bibr" target="#b37">(Goradia et al., 2014;</ref><ref type="bibr" target="#b95">Suznjevic et al., 2017)</ref>. Moreover, they were removed from the market after the release of the Oculus Rift CV. VR HMDs should have hardware characteristics equal to or better than the commercial versions (CV) of the Oculus Rift and HTC Vive in order to ensure the health and safety of the participants, as well as the reliability of the neuroscientific results (i.e., physiological, neuropsychological, and neuroimaging data). The researchers and clinicians should have the technological competence to choose an HMD which is equal to or greater than the CVs of the Oculus Rift and HTC Vive (e.g., Valve Index, HTC Vive Pro, Oculus Quest, Pimax VR, and StarVR).</p><p>However, the VR software's features are equally important. The VR software should include an ergonomic interaction and navigation system, as well as tutorials, in-game instructions, and prompts. A suitable navigation system should combine teleportation and physical movement, while ergonomic interactions should include those that simulate real-life interactions by using a direct hands system or 6DoF controllers. Also, the tutorials, in-game instructions, and prompts should be informative and easy to follow, especially for experimental or clinical purposes where users should be equally able to interact with the VE <ref type="bibr" target="#b78">(Plant and Turner, 2009;</ref><ref type="bibr" target="#b77">Plant, 2016;</ref><ref type="bibr" target="#b47">Kane and Parsons, 2017;</ref><ref type="bibr" target="#b73">Parsons et al., 2018)</ref>. The criteria for effective VR software are displayed in Table <ref type="table" target="#tab_2">3</ref>. These criteria should be met before implementing VR software for research and/or clinical purposes. Otherwise, researchers or clinicians may compromise the reliability of their study's results <ref type="bibr" target="#b78">(Plant and Turner, 2009;</ref><ref type="bibr" target="#b77">Plant, 2016;</ref><ref type="bibr" target="#b47">Kane and Parsons, 2017;</ref><ref type="bibr" target="#b73">Parsons et al., 2018)</ref>, and/or jeopardize the health and safety of their participants/patients <ref type="bibr" target="#b47">(Kane and Parsons, 2017;</ref><ref type="bibr" target="#b73">Parsons et al., 2018)</ref>.</p><p>The above features enable researchers or clinicians to administer a sophisticated and pleasant VR experience, which substantially alleviates or eradicates adverse VRISE. Therefore, the technological competency of neuroscientists and neuropsychologists is a pre-condition for the efficient adoption and implementation of innovative technologies like VR HMDs in cognitive neuroscience or neuropsychology.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>META-ANALYSIS OF VR STUDIES IN COGNITIVE NEUROSCIENCE Literature Research and Inclusion Criteria</head><p>We followed the PRISMA guidelines to conduct the literature research using a decremental approach, where the selection commenced with a relatively vast accumulation of abstracts and concluded with a diminished list of full papers that comprise standardized and detailed VR research paradigms. The procedure is described in  for each category were: (1) "virtual reality;" OR "Immersive;" OR "Head Mounted Display;" AND (2) "Psychology;" OR "Neuropsychology" OR "Neuroscience." Additional filters and criteria were: (1) chronological specification (2004 and later); and</p><p>(2) a comprehensive description of the VR research methods in conjunction with the research aims and results. Finally, the selected studies were allocated into two groups according to the generation of the implemented VR HMD. Two tables display the studies that utilize old generation (</p><p>Table 4) and new generation (Table 5) HMDs.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data Collection and Coding</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Target Variables</head><p>The principal aim of the meta-analysis was to measure the frequency of VRISE in neuroscience or psychology studies using a VR HMD. However, only six studies reported VRISE quantitatively (i.e., using a questionnaire). For this reason, we considered only the presence or absence of VRISE. The dichotomous VRISE variable (i.e., presence or absence of VRISE) was quantified (i.e., absent VRISE = 0; present VRISE = 1) to facilitate a comparison (i.e., Bayesian t-tests) between the studies secondary aim of the meta-analysis was to inspect the dropout rates in neuroscience or psychology studies that used VR HMDs. However, as the vast majority of studies had no dropouts, studies with some dropouts (e.g., 3, 5, 6) were statistically considered as outliers. For this reason, we considered the existence of dropouts in each study. The dropout variable was dichotomized as presence = 1 and absence = 0. This dichotomous dropout variable was used to investigate whether using a certain generation HMD (i.e., old generation HMDs, new generation DK HMDs, or new generation CV HMDs) could increase/decrease the dropout size. We compared (i.e., Bayesian t-tests) </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Grouping Variables</head><p>We subdivided studies into groups based on the HMD generation they used. Hence, two groups of studies were created and compared by using Bayesian t-tests; the first group included studies that utilized old generation HMDs, while the second group included studies which utilized new generation HMDs (i.e., both DKs and CVs).</p><p>The new generation studies were further distinguished and compared by using Bayesian t-tests based on the type of new generation HMDs adopted (i.e., DK or CV). Two sub-groups were formed; the first group included studies that utilized DK HMDs, and the second group included studies that utilized CV HMDs.</p><p>Furthermore, the recency of the HMD technology was compared by using an ordinal variable where 1 indicated old generation HMDs, 2 indicated new generation DKs, and 3 indicated new generation CVs. This ordinal variable allowed us to inspect whether the HMD generation correlated with other variables by using Bayesian Pearson's correlation analysis.</p><p>Lastly, we considered the type of interactions, where the type of interactions were expressed in a binary form (i.e., non-ergonomic interactions = 0 and ergonomic interactions = 1). This allowed a comparison between the VR studies which had ergonomic interactions and the VR studies which had non-ergonomic interactions by using a Bayesian ttest. It also allowed us to inspect whether the interaction type correlated with other variables (i.e., Bayesian Pearson's correlation analysis).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Definition of Ergonomic Interactions</head><p>In line with the definition of ergonomic interactions in our technological review, we considered interactions to be ergonomic or non-ergonomic based on their proximity to reallife interactions. We provide some examples below to clarify our criteria: Example 1-Ergonomic Interaction: if the VR software required the participant to look around moving his or her head. Example 2-Non-Ergonomic Interaction: if the VR software required the participant to look around by using a joystick or mouse. Example 3-Ergonomic Interaction: if the VR software required the user to interact with objects (e.g., pushing a button, holding an item) in the VE or to navigate within the VE by using either 6DoF controllers or directhand interactions. Example 4-Non-Ergonomic Interaction: if the VR software required the user to interact with objects (e.g., pushing a button, holding an item) in the VE or to navigate within the VE by using a keyboard or joystick (e.g., Xbox controller).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical Analyses</head><p>Bayesian statistics were preferred over null hypothesis significance testing (NHST). The Bayesian factor (BF 10 ) was therefore used instead of p-values for statistical inference, although we do report both BF 10 and p-values. P-values measure the difference between the data and the null hypothesis (H 0 ) (e.g., the assumption of no difference or no effect), while the BF 10 calibrates p-values by converting them into evidence in favor of the alternative hypothesis (H 1 ) over the H 0 <ref type="bibr" target="#b23">(Cox and Donnelly, 2011;</ref><ref type="bibr" target="#b8">Bland, 2015;</ref><ref type="bibr" target="#b42">Held and Ott, 2018)</ref>. BF 10 is considered substantially more parsimonious than the pvalue in evaluating the evidence against the H 0 <ref type="bibr" target="#b23">(Cox and Donnelly, 2011;</ref><ref type="bibr" target="#b8">Bland, 2015;</ref><ref type="bibr" target="#b42">Held and Ott, 2018)</ref>. Also, the difference between BF 10 and the p-value in evaluating the evidence against H 0 is even greater in small sample sizes <ref type="bibr" target="#b42">(Held and Ott, 2018)</ref>. Bayesian Factor (BF 10 ) threshold ≥ 10 was set for statistical inference in all analyses, which indicates strong evidence in favor of the H 1 <ref type="bibr" target="#b88">(Rouder and Morey, 2012;</ref><ref type="bibr" target="#b100">Wetzels and Wagenmakers, 2012;</ref><ref type="bibr" target="#b56">Marsman and Wagenmakers, 2017)</ref>, and corresponds to a p-value &lt; 0.01 (e.g., BF 10 = 10) <ref type="bibr" target="#b23">(Cox and Donnelly, 2011;</ref><ref type="bibr" target="#b8">Bland, 2015;</ref><ref type="bibr" target="#b42">Held and Ott, 2018)</ref>. JASP software was used to perform the statistical analyses (JASP Team, 2018). Bayesian independent samples t-tests were conducted to investigate the difference in VRISE frequency and dropout occurrence between old and new generation HMDs, as well as between new generation DKs and CVs. A Bayesian Pearson's correlations analysis examined the possible statistical relationships amongst the HMD generations, VRISE presence, the type of interactions, and dropout occurrences.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>The Implementation of Old and New Generation HMDs in Cognitive Neuroscience</head><p>The studies that utilized old generation HMDs are displayed in Table <ref type="table" target="#tab_3">4</ref> and recruited 1,200 participants in total. Nine out of 22 studies examined stress disorders, 7 of these were VR exposure therapy (VRET) studies either for phobias or posttraumatic stress disorder (PTSD), while 2 studies attempted to assess stress levels in context (e.g., assessment of social stress during a job interview). In 9 studies, there were VR assessments of cognitive functions, 2 studies assessed memory, 3 studied attention, 3 examined executive functions, and 1 examined visuospatial ability. Two of the studies involved social cognition while only one involved paranoid thinking. Lastly, only one study provided rehabilitation sessions in VR for patients with spinal injuries. The targeted age groups were young adults in 18 studies, middle-aged adults in 8 studies, older adults in one study, and children in one study.</p><p>The studies that utilized new generation HMDs are displayed in Table <ref type="table" target="#tab_4">5</ref> and recruited 982 individuals in total. Specifically, 376 individuals were recruited in 10 studies where new generation DKs were used, while 606 individuals were recruited in 12 studies where new generation CVs were used. Nine out of the 22 studies attempted to assess cognitive functions (i.e., memory, attention, visuospatial ability, executive functions), 4 investigated anxiety disorders (i.e., fear of death, social stress, general anxiety disorder), 3 provided sensorimotor rehabilitation interventions, 3 studies examined the effects of presence in specific VEs, 2 assessed social cognition and 1 study offered a psychoeducational session to patients with motor-related disorders. Lastly, the targeted age groups were young adults in 18 studies, middle-aged adults in 6 studies, and older adults in 4 studies. FIGURE 4 | Droupouts and sample size per HMD, VRISE presence, and ergonomic interactions. ABSENT, Absence of VRISE; PRESENT, Presence of VRISE; OLD, Old Generation HMD; DK, New Generation HMD-Development Kit; CV, New Generation HMD-Commercial Version; Ergonomic, Ergonomic Interactions; Non-Ergonomic, Non-Ergonomic Interactions.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Meta-Analysis</head><p>The descriptive statistics are presented in Figures <ref type="figure">3</ref>, <ref type="figure">4</ref>. In Figure <ref type="figure">3</ref>, the number of studies with VRISE are displayed according to their HMD generation and interaction type. In Figure <ref type="figure">4</ref>, the dropouts and sample sizes are presented according to their HMD generation, VRISE presence, and interaction type. The presence of VRISE substantially becomes less frequent when new generation HMDs are implemented (Figure <ref type="figure">3</ref>). In new generation HMDs, VRISE are present in only 4 out of 22 studies, while across 982 participants, there are only 11 dropouts. In contrast, in old generation HMDs, VRISE are present in 14 out of 22 studies, while in a total sample size of 1,200 participants, there are 58 dropouts.</p><p>In the 14 old generation HMDs studies where VRISE are present, half of them involved ergonomic interactions and the other half involved non-ergonomic interactions. Similarly, there is an equal distribution of dropouts (29 in each) between the old generation HMDs studies that had ergonomic and nonergonomic interactions. When only old HMDs with ergonomic interactions are considered, VRISE are present in 7 out of 12 studies, while in an entire sample size of 598, the dropouts are 29. In the studies with new generation DKs, non-ergonomic interactions had an increased presence of VRISE than the ones with ergonomic interactions. Also, in the studies which used DKs with non-ergonomic interactions, 7 participants out of 158 dropped out, while in studies with ergonomic interactions, only one participant out of 218 dropped out. Importantly, when new generation CVs with ergonomic interactions are exclusively considered, there are no VRISE or dropouts in any of the 11 studies with 546 participants. Finally, VRISE were only present in one study using a new generation CV HMD, where 3 participants dropped out. This study was the only one with a new generation CV HMD that did not involve ergonomic interactions.</p><p>The Bayesian independent samples</p><p>t-test highlighted that studies involving new generation VR HMDs have significantly less frequent VRISE (BF 10 = 144.68; p &lt; 0.001). The difference in the existence of dropouts was not substantial, yet the studies with new generation HMDs have less frequent dropouts (BF 10 = 4.69; p &lt; 0.05) than studies with old HMDs. Notably, the studies which used a new generation CV HMD have significantly less frequent VRISE (BF 10 = 46.39; p &lt; 0.001) but not less frequent dropouts (BF 10 = 1.66; p = 0.16) than the studies which used a new generation DK HMD. Finally, the studies which implemented VR software with ergonomic interactions had substantially less frequent VRISE (BF 10 = 19.54; p &lt; 0.001) and dropouts (BF 10 = 16.01; p &lt; 0.001) than studies which used VR software with non-ergonomic interactions. The Bayesian Pearson's correlations demonstrated a substantial negative correlation between the presence of VRISE and the HMD generation [BF 10 = 328.03; r (44) = -0.56, p &lt; 0.001], while the presence of VRISE robustly demonstrated a positive correlation with the existence of dropouts [BF 10 = 83510.53; r (44) = 0.68, p &lt; 0.001]. Also, the utilization of ergonomic interactions was significantly negatively correlated with VRISE [BF 10 = 20.11; r (44) = -0.42, p &lt; 0.001] and the existence of dropouts [BF 10 = 16.11; r (44) = -0.41, p &lt; 0.001].</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>The results of the meta-analysis indicated that VR HMDs have been implemented in diverse clinical conditions and age groups, as well as the unquestionable difference between old generation and new generation HMDs. There were significantly more frequent VRISE in the studies involving old generation VR HMDs compared to studies with new generation HMDs. Additionally, the frequency of VRISE correlated negatively with the HMD generation. Hence, the older the utilized HMD, the higher the VRISE frequency. Moreover, the existence of dropouts significantly and positively correlated with the presence of VRISE.</p><p>Nevertheless, one potential reason for the higher dropouts in old generation studies is that several studies included followup sessions (e.g., VRET) and participants may have opted not to return to complete the remaining sessions for reasons other than the presence of VRISE. However, in the old generation studies, the dropout rates were low in relation to the size of the population, albeit there were VRISE present. The low dropout rates in the old generation HMD studies may be due to the fixed intervals between the VR sessions where the participants were able to rest and obtain relief from any adverse effects they were experiencing.</p><p>Furthermore, the incidence of VRISE in old generation HMD studies may be due to anxiety levels <ref type="bibr" target="#b13">(Bouchard et al., 2011)</ref> or be self-induced <ref type="bibr" target="#b1">(Almeida et al., 2017)</ref> as several of the studies had either stress-related aims or included participants with stress disorders. However, several of the new generation HMD studies also had comparable aims and/or populations and included patients with clinical conditions (e.g., Alzheimer's disease, Parkinson's disease, stroke, and movement disorders) which have high comorbidity with stress and anxiety <ref type="bibr" target="#b27">(Factor et al., 1995;</ref><ref type="bibr" target="#b92">Smith et al., 2000;</ref><ref type="bibr" target="#b45">Jenner, 2003;</ref><ref type="bibr" target="#b0">Allen and Bayraktutan, 2009)</ref>. Also, the rates of self-induced VRISE are expected to be equal in both new and old generation HMD studies. In addition, the reporting of VRISE may be for reasons unrelated to the quality of the hardware or software (e.g., subjectivity in the reporting of VRISE, individual differences in the experience of VRISE) <ref type="bibr" target="#b54">(Kortum and Peres, 2014;</ref><ref type="bibr" target="#b1">Almeida et al., 2017)</ref>. However, this modulation is again expected to have affected both new and old generation HMD studies in a similar way.</p><p>Beyond the difference between old and new generations HMDs, a substantial difference is observed between DK and CV new generation HMDs. Significantly fewer VRISE were present in the studies that used a CV, indicating the superiority of new generation CV HMDs compared to new generation DK HMDs. Furthermore, the studies (i.e., both old and new generation studies) which utilized VR software with ergonomic interactions had robustly less frequent VRISE and dropouts than the studies which implemented VR software with non-ergonomic interactions. However, the ergonomic interactions do not appear to mitigate the dropout frequency and the incidence of VRISE in old generation HMDs. In contrast, VRISE were present in more DK studies with non-ergonomic interactions compared to DK studies with ergonomic interactions. Similarly, more participants dropped out from DK studies with non-ergonomic interactions. Notably, there were no VRISE or dropouts in CV studies with ergonomic interactions. Therefore, the contribution of ergonomic interactions in the reduction of VRISE increases when newer and better HMDs are utilized. To conclude, the findings of the meta-analysis are aligned with the outcomes of the technological review.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>GENERAL DISCUSSION</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Technological Competence in VR Neuroscience and Neuropsychology</head><p>The findings of our technological literature review suggest that the hardware features of old generation HMDs and new generation DKs do not meet the minimum hardware features that alleviate or eradicate VRISE. Instead, the technological literature review postulates the suitability of new generation CVs which have specific hardware capabilities to alleviate VRISE. However, VR software attributes (e.g., ergonomic interactions) are equally vital.</p><p>Secondly, the findings of our meta-analysis of 44 neuroscientific or neuropsychological studies using VR are aligned with the outcomes of our technological review, where VRISE were substantially less frequent in studies which utilized new generation VR HMDs. In particular, the studies which used new generation CVs accompanied by ergonomic interactions did not have any VRISE or dropouts. Therefore, the combined outcomes of the technological review and the meta-analysis indicate that the appropriate VR HMDs are those with hardware characteristics equal to or greater than the HTC Vive and Oculus Rift, though the VR HMD should be implemented in conjunction with VR software which offers ergonomic interactions.</p><p>However, researchers may have to opt for an HMD based on their available budget. For example, the Oculus Rift costs around $400, while the HTC Vive costs around $500. Moreover, the majority of HMDs also require a VR-ready desktop PC or a laptop to be operated, so a researcher needs to additionally spend around $500-$1,500 for a desktop computer or laptop to utilize these HMDs. Hence, the combined cost would be between $800 and $1,900. The cost of VR equipment (e.g., both HMD and computer) may lead researchers to use HMDs that are cheaper, albeit that they are more likely to result in VRISE. However, in the market, there are plenty of cost-effective alternatives that meet the minimum hardware criteria. For example, the Oculus Quest is a standalone HMD (i.e., it does not require a PC, a laptop, or a smartphone to be operated) and it costs approximately $400. Hence, a researcher can spend the equivalent of the price of a neuropsychological test or a smartphone to acquire and use an HMD that meets the minimum hardware criteria to lower the presence of VRISE.</p><p>Nonetheless, the selection of an appropriate VR HMD and software requires technological competency from the researchers, clinicians, and/or research software developers. Unfortunately, the meta-analysis results do not indicate that technological knowledge of VR has been well-established in neuroscience. Of course, the utilization of old generation HMDs and new generation DKs pre-2016 is justified as the new generation CVs were not available. However, in our meta-analysis, 25 studies were conducted between 2016 and 2019, where half of these studies (13/25) implemented an inappropriate HMD (i.e., old generation HMD or new generation DK). However, 10 studies used a DK2 which has a marginally lower resolution than the minimum hardware criteria, while our meta-analysis results indicated that its utilization in conjunction with ergonomic interactions appears to alleviate the frequency of VRISE, but not as effectively as the CV HMDs. Furthermore, one fifth of the studies did use a new generation HMD, but they did not have ergonomic interactions in their VR software. Therefore, at this time, VR technological competence does not seem to have been well-established in neuroscience. As a result, in the studies since 2016, the health and safety of the participants may not substantially guaranteed, and the reliability of the results may be questionable, as VRISE substantially decreases reaction times and overall cognitive performance <ref type="bibr" target="#b78">(Plant and Turner, 2009;</ref><ref type="bibr" target="#b63">Nalivaiko et al., 2015;</ref><ref type="bibr" target="#b77">Plant, 2016;</ref><ref type="bibr" target="#b64">Nesbitt et al., 2017;</ref><ref type="bibr" target="#b59">Mittelstaedt et al., 2018)</ref>, as well as confounding neuroimaging and physiological data <ref type="bibr" target="#b96">(Toschi et al., 2017;</ref><ref type="bibr" target="#b3">Arafat et al., 2018;</ref><ref type="bibr" target="#b34">Gavgani et al., 2018)</ref>. The selection of an appropriate HMD is paramount for successfully implementing VR HMDs in cognitive neuroscience and neuropsychology.</p><p>However, the implementation of the currently available and appropriate HMDs in neuroscience and neuropsychology should be compatible with the research aims. For example, in research designs where the user should be active (i.e., navigating, walking, and interacting within the VE) instead of being idle, or in a standing or a seated position, the researcher should opt for the best HMD that permits intense body movement and activity. In this setting, the Oculus Rift was found to be inferior to the HTC Vive on pick-and-place (i.e., relocating objects) tasks, whilst the HTC Vive also provided a substantially superior VR experience for users compared to the Oculus Rift <ref type="bibr" target="#b95">(Suznjevic et al., 2017)</ref>. Moreover, the HTC Vive provides an interactive area that is twice the size (25 m 2 ) of the Oculus Rift, albeit that both are very accurate in tracking <ref type="bibr" target="#b11">(Borrego et al., 2018)</ref>. Nevertheless, the HTC Vive was found to lose motion-tracking and the ground level becomes slanted when the user goes out of bounds <ref type="bibr" target="#b65">(Niehorster et al., 2017)</ref>. This shortcoming solely affects studies where the participant needs to go out of the tracking area. In most neuroscientific designs, the recommended maximum play area by HTC (6.25 m 2 ) or by <ref type="bibr" target="#b11">Borrego et al. (2018)</ref> (25 m 2 ) are both substantially adequate for conducting ecological valid experiments <ref type="bibr" target="#b10">(Borges et al., 2018;</ref><ref type="bibr" target="#b11">Borrego et al., 2018)</ref>. Nonetheless, the slanted floor or lost tracking is not a hardware problem but a software one <ref type="bibr" target="#b10">(Borges et al., 2018)</ref>. In cases where the participant is required to go out of the tracking area, the tracking problem or the slanted floor may be easily corrected by adding 3 additional trackers <ref type="bibr" target="#b76">(Peer et al., 2018)</ref>, using software with an improved algorithm (freely distributed by NASA Ames Research Center) <ref type="bibr" target="#b10">(Borges et al., 2018)</ref>, or by simply updating the firmware of the lighthouse base stations. In summary, the researchers should be technologically competent to not only identify and implement a safe HMD and software, but an HMD and software that facilitate the optimal research methods pertinent to their research needs and aims.</p><p>As discussed in our technological review, the quality of the implemented VR software is equally important to avoid VRISE. Our meta-analysis of VR studies indicated that the utilization of ergonomic interactions is crucial albeit with the utilization of an appropriate HMD. For example, <ref type="bibr" target="#b26">Detez et al. (2019)</ref> used the HTC Vive to investigate physiological arousal and behavior during gambling. However, the interactions and navigation within the VE were facilitated by using a typical controller <ref type="bibr" target="#b26">(Detez et al., 2019)</ref>. Hence, their VR software did not support the utilization of the ergonomic 6DoF controllers (both hands) of the HTC Vive, which facilitate naturalistic navigation (e.g., teleportation) and interaction within the VE. Consequently, <ref type="bibr">Detez et al.'s (2019)</ref> participants experienced VRISE and 3 of their participants discontinued their sessions and so their data were discarded <ref type="bibr" target="#b26">(Detez et al., 2019)</ref>. Importantly, <ref type="bibr" target="#b26">Detez et al. (2019)</ref> only reported the presence of VRISE and dropout size. They did not provide any quantitative data on the intensity of VRISE, or the quality of their software attributes (e.g., graphics, sound, tutorials, ingame instructions and prompts) <ref type="bibr" target="#b26">(Detez et al., 2019)</ref>. Indeed, only six of the studies in the meta-analysis provided adequately explicit reports on VRISE and VR software. Since <ref type="bibr" target="#b26">Detez et al. (2019)</ref> assessed reaction times and heart rates, these data are likely to be affected by VRISE, despite the study having a rigorous experimental design and using the HTC Vive. Therefore, it is important to use appropriate VR software and external hardware to prevent risks to the health and safety of the participants as well as the reliability of the results.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Limitations and Future Studies</head><p>The above technological review and meta-analysis of VR studies evidenced the importance of technological and methodological features in VR research and clinical designs. However, our meta-analysis of VR studies has some limitations. The metaanalysis considered VR studies with diverse populations and designs, which may have affected the frequency of VRISE and the existence of dropouts. Uniformity across studies (e.g., considering only VRET, assessments or a specific clinical population) was not possible due to the scarcity of neuroscience studies involving VR, especially using new generation HMDs. Moreover, the review did not consider any software details due to the scarceness of such descriptions in published studies. Future VR studies should report software and hardware features to allow an in-depth meta-analysis. Equally, only six studies provided quantitative reports of VRISE intensity, consequently, only the presence or absence of VRISE was considered. The dichotomous consideration of VRISE is susceptible to reports based on subjective criteria and individual differences, but this is likely to have affected the VRISE rates in both old and new generation studies. Future studies should aim to appraise the quality of the software and intensity of VRISE (e.g., using questionnaires). Studies should also attempt to clarify the acceptable duration of immersive VR sessions, which will aid researchers in designing their studies appropriately. Importantly, the cost of the VR software development should also be considered. Finally, studies should attempt to provide software development guidelines that enable researchers and/or research software developers to develop VR research software without depending on third parties (e.g., freelance developers or software development companies) and these guidelines should embed suggestions and instructions for VR software development, which meet the criteria discussed above.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>The use of VR HMDs is becoming more popular in neuroscience either for clinical or research purposes and VR technology and methods have been well-accepted by diverse populations in terms of age groups and clinical conditions. A more pleasant VR experience and a reduction in VRISE symptomatology has been found using new generation CV HMDs, which deliver an adequately high display resolution, rapid image refresh rate, ergonomic design and has controllers which allow naturalistic navigation and movement within the VE environment, especially when there is restricted teleportation. The outcomes of the current technological review and meta-analysis support the feasibility of new generation VR CV HMDs to be implemented in cognitive neuroscience and neuropsychology. The findings of the technological review suggest methods that should be considered in the development or selection of VR research software, as well as hardware and software features that should be included in the research protocol. The selected VR HMD and the VR research software should enable suitable ergonomic interactions, locomotion techniques (e.g., teleportation), and kinetic mechanics which ensure VRISE are reduced or completely avoided. A meticulous approach and technological competence are compulsory to consolidate the viability of VR research and clinical designs in cognitive neuroscience and neuropsychology.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>FIGURE 1 |</head><label>1</label><figDesc>FIGURE 1 | Decremental stepwise method for the technological literature review.</figDesc><graphic coords="4,56.64,69.32,481.92,471.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>The following databases were used for the literature research: (1) PsycInfo; (2) PsycArticles; (3) PubMed; and (4) Medline. Two categories of keywords were used, with three keywords in each category. The minimum threshold for each study was the inclusion of at least one keyword from each category in the main body of text. The keywords</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>FIGURE 2 |</head><label>2</label><figDesc>FIGURE 2 | Decremental stepwise method for the literature review of VR studies.</figDesc><graphic coords="7,56.64,69.32,481.92,471.36" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>FIGURE 3 |FIGURE 4 |</head><label>34</label><figDesc>FIGURE 3 | VRISE per HMD generation and ergonomic interactions. ABSENT, Absence of VRISE; PRESENT, Presence of VRISE; OLD, Old Generation HMD; DK, New Generation HMD-Development Kit; CV, New Generation HMD-Commercial Version; Ergonomic, Ergonomic Interactions; Non-Ergonomic, Non-Ergonomic Interactions.</figDesc><graphic coords="11,113.63,69.67,368.40,180.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>TABLE 1 |</head><label>1</label><figDesc>Glossary of key terms and concepts.The area captured by the display device. The size of the FOV and the size of the display device directly affect the quality of the image Refresh rate and frame rateThe refresh rate is the number of times that the hardware updates its display per second. It involves the repeated display of identical frames. The frame rate indicates the frequency that software can add new data to a display</figDesc><table><row><cell></cell><cell>Terms and concepts</cell><cell>Explanation/definition</cell></row><row><cell>Headsets</cell><cell>Head mounted display (HMD)</cell><cell>A display device which is worn on the head and provides an immersive virtual reality for</cell></row><row><cell></cell><cell></cell><cell>the wearer</cell></row><row><cell></cell><cell>Development kit (DK) HMD</cell><cell>A prototype device, which is utilized by the VR Software developers to develop VR</cell></row><row><cell></cell><cell></cell><cell>software before the commercial version of an HMD. The DKs are not provided for general</cell></row><row><cell></cell><cell></cell><cell>use</cell></row><row><cell></cell><cell>Commercial version (CV) HMD</cell><cell>The final version of an HMD, which is dispersed to the market for general use</cell></row><row><cell>Display</cell><cell>Liquid crystal display (LCD)</cell><cell>A type of display/screen that uses the light-modulating properties of liquid crystals. Liquid</cell></row><row><cell></cell><cell></cell><cell>crystals emit light indirectly, instead of using a reflector to produce images</cell></row><row><cell></cell><cell>Organic light emitting diode (OLED)</cell><cell>A type of display/screen that uses an organic compound film that emits light in response</cell></row><row><cell></cell><cell></cell><cell>to an electric current. OLEDs are used as displays in devices such as television screens,</cell></row><row><cell></cell><cell></cell><cell>computer monitors, and smartphones</cell></row><row><cell></cell><cell>Field of view (FOV)</cell><cell></cell></row></table><note><p>Resolution</p><p>The number of distinct pixels in each dimension displayed in a frame</p><p>Interactions Motion tracking</p><p>The process of tracking the movement of objects or people. It is facilitated by motion sensors which detect the position of motion trackers embedded in devices (e.g., HMDs and 6DoF controllers)</p><p>Controllers/Wands with 6 degrees of freedom (DoF) Controllers which have 6DoF of movement in 3-D space on three directional axes (i.e., Forward-Back, Left-Right, Up-Down) and three rotational axes (i.e., Roll, Pitch, Yaw) Direct hand interaction A motion tracking device (i.e., a motion sensor) which directly tracks hand movements Teleportation A navigation system, which allows the user to be transferred to a new location in the virtual environment without physically moving in the real environment Ergonomic interactions These resemble real-life interactions, which optimize user experience and overall VR system performance (see also Definition of Ergonomic Interactions). Ergonomic interactions are facilitated by and restricted to the capabilities of the VR hardware and software Virtual environment (VE) A three-dimensional artificial environment which is displayed on a display device and allows the users to interact with it</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>TABLE 2 |</head><label>2</label><figDesc>Minimum hardware criteria: old and new generation VR HMDs.</figDesc><table><row><cell>Product</cell><cell>Generation</cell><cell>Resolution</cell><cell>Display</cell><cell>Refresh</cell><cell>FOV</cell><cell>Motion trackers and sensors</cell></row><row><cell></cell><cell></cell><cell>(per eye)</cell><cell>screen</cell><cell>rate</cell><cell>(Diagonal)</cell><cell>(Type and quantity)</cell></row><row><cell>VFX 3D</cell><cell>Old</cell><cell>480 × 240</cell><cell>LCD</cell><cell>45 Hz</cell><cell>45 •</cell><cell>-</cell></row><row><cell>VUZIX Wrap 1200</cell><cell>Old</cell><cell>852 × 480</cell><cell>LCD</cell><cell>60 Hz</cell><cell>35 •</cell><cell>Unknown type (1), 3 magnetometers,</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>3 accelerometers, and 3 gyroscopes</cell></row><row><cell>eMagin Z800 3DVisor</cell><cell>Old</cell><cell>800 × 600</cell><cell>OLED</cell><cell>60 Hz</cell><cell>40 •</cell><cell>-</cell></row><row><cell>nVisor SX111</cell><cell>Old</cell><cell>1,280 × 1,024</cell><cell>LCD</cell><cell>60 Hz</cell><cell>110 •</cell><cell>-</cell></row><row><cell>Oculus rift development kit 1</cell><cell>New</cell><cell>640 × 800</cell><cell>LCD</cell><cell>60 Hz</cell><cell>110 •</cell><cell>-</cell></row><row><cell>Oculus rift development kit 2</cell><cell>New</cell><cell>960 × 1,080</cell><cell>OLED</cell><cell>75 Hz</cell><cell>110 •</cell><cell>-</cell></row><row><cell>Minimum hardware criteria</cell><cell>NA</cell><cell>&gt;960 × 1,080</cell><cell>OLED or</cell><cell>≥75Hz</cell><cell>≥110 •</cell><cell>Tracking should be adequately rapid</cell></row><row><cell>for the avoidance of VRISE</cell><cell></cell><cell></cell><cell>LCD</cell><cell></cell><cell></cell><cell>and accurate to facilitate ergonomic</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>interactions</cell></row><row><cell>Oculus rift commercial</cell><cell>New</cell><cell>1,080 × 1,200</cell><cell>OLED</cell><cell>90 Hz</cell><cell>110 •</cell><cell>Accelerometer, gyroscope,</cell></row><row><cell>version</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>magnetometer,</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>360 • constellation tracking camera</cell></row><row><cell>HTC VIVE commercial</cell><cell>New</cell><cell>1,080 × 1,200</cell><cell>OLED</cell><cell>90 Hz</cell><cell>110 •</cell><cell>Sensors (&gt;70) including MEMS,</cell></row><row><cell>version</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>magnetometer, gyroscope,</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>accelerometer, and laser position</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>sensors, lighthouse laser tracking</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>system (2 base stations emitting</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>pulsed InfraRed lasers),</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell>front-facing camera</cell></row></table><note><p>MEMS, Microelectromechanical systems.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>TABLE 3 |</head><label>3</label><figDesc>Criteria for suitable VR software in cognitive neuroscience and neuropsychology.</figDesc><table><row><cell>Domains</cell><cell>User experience</cell><cell>Game mechanics</cell><cell>In-game assistance</cell><cell>VRISE</cell></row><row><cell>Criteria</cell><cell>An adequate level of immersion</cell><cell>A suitable navigation system (e.g.,</cell><cell>Digestible tutorials</cell><cell>Absence or insignificant presence of nausea</cell></row><row><cell></cell><cell></cell><cell>Teleportation)</cell><cell></cell><cell></cell></row><row><cell></cell><cell>Pleasant VR experience</cell><cell>Availability of physical movement</cell><cell>Helpful tutorials</cell><cell>Absence or insignificant presence of</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>disorientation</cell></row><row><cell></cell><cell>High quality graphics</cell><cell>Naturalistic picking/placing of</cell><cell>Adequate duration of</cell><cell>Absence or insignificant presence of</cell></row><row><cell></cell><cell></cell><cell>items</cell><cell>tutorials</cell><cell>dizziness</cell></row><row><cell></cell><cell>High quality sounds</cell><cell>Naturalistic use of items</cell><cell>Helpful in-game instructions</cell><cell>Absence or insignificant presence of fatigue</cell></row><row><cell></cell><cell>Suitable hardware (HMD</cell><cell>Naturalistic 2-handed interaction</cell><cell>Helpful in-game prompts</cell><cell>Absence or insignificant presence</cell></row><row><cell></cell><cell>and computer)</cell><cell></cell><cell></cell><cell>of instability</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>TABLE 4 |</head><label>4</label><figDesc>Neuroscience studies employing old generation VR HMDs.</figDesc><table><row><cell>References</cell><cell>Topic</cell><cell>HMD</cell><cell>Ergonomic</cell><cell>Clinical</cell><cell>Age group</cell><cell>N</cell><cell>VRISE</cell><cell>Dropouts</cell></row><row><cell></cell><cell></cell><cell></cell><cell>interactions</cell><cell>condition</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>YES = 12</cell><cell></cell><cell></cell><cell></cell><cell>YES = 14</cell><cell>YES = 9</cell></row><row><cell></cell><cell></cell><cell></cell><cell>NO = 10</cell><cell></cell><cell></cell><cell></cell><cell>NO = 8</cell><cell>NO = 13</cell></row><row><cell>Kim et al. (2004)</cell><cell>Visuospatial</cell><cell>Eye-trek</cell><cell>YES</cell><cell>Brain injury</cell><cell>MA</cell><cell>52</cell><cell>YES</cell><cell>NO -0</cell></row><row><cell></cell><cell>functions</cell><cell>FMD-250W</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Moreau et al. (2006)</cell><cell>Executive</cell><cell>Eye-trek</cell><cell>YES</cell><cell>ADHD and</cell><cell>YA</cell><cell>22</cell><cell>YES</cell><cell>YES -1</cell></row><row><cell></cell><cell>functions</cell><cell>FMD-250W</cell><cell></cell><cell>autism</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Botella et al. (2007)</cell><cell>Therapy</cell><cell>V6 VR</cell><cell>NO</cell><cell>Panic</cell><cell>YA and MA</cell><cell>46</cell><cell>YES</cell><cell>YES -9</cell></row><row><cell></cell><cell>(VRET)</cell><cell></cell><cell></cell><cell>disorder</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Matheis et al. (2007)</cell><cell>Memory</cell><cell>eMagin z800</cell><cell>YES</cell><cell>Brain injury</cell><cell>MA</cell><cell>40</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>Parsons et al. (2007)</cell><cell>Executive</cell><cell>eMagin z800</cell><cell>NO</cell><cell>ADHD</cell><cell>C</cell><cell>20</cell><cell>YES</cell><cell>YES -1</cell></row><row><cell></cell><cell>functions</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Banville et al. (2010)</cell><cell>Memory</cell><cell>eMagin z800</cell><cell>NO</cell><cell>Brain injury</cell><cell>YA</cell><cell>62</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>Rizzo et al. (2010)</cell><cell>Therapy</cell><cell>eMagin z800</cell><cell>NO</cell><cell>PTSD</cell><cell>YA</cell><cell>20</cell><cell>YES</cell><cell>YES -5</cell></row><row><cell></cell><cell>(VRET)</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Reger et al. (2011)</cell><cell>Therapy</cell><cell>eMagin z800</cell><cell>NO</cell><cell>PTSD</cell><cell>YA</cell><cell>24</cell><cell>YES</cell><cell>YES -6</cell></row><row><cell></cell><cell>(VRET)</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Bioulac et al. (2012)</cell><cell>Executive</cell><cell>eMagin z800</cell><cell>YES</cell><cell>ADHD</cell><cell>YA</cell><cell>36</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>functions</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Carlozzi et al. (2013)</cell><cell>Rehabilitation</cell><cell>eMagin z800</cell><cell>YES</cell><cell>Spinal cord</cell><cell>MA</cell><cell>54</cell><cell>YES</cell><cell>YES -10</cell></row><row><cell></cell><cell></cell><cell></cell><cell></cell><cell>injury</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Meyerbroeker et al. (2013)</cell><cell>Therapy</cell><cell>nVISOR</cell><cell>YES</cell><cell>Agoraphobia</cell><cell>MA</cell><cell>55</cell><cell>YES</cell><cell>YES -17</cell></row><row><cell></cell><cell>(VRET)</cell><cell>SX111</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Parsons et al. (2013)</cell><cell>Attention</cell><cell>eMagin Z800</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>50</cell><cell>YES</cell><cell>NO -0</cell></row><row><cell></cell><cell>assessment</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Peck et al. (2013)</cell><cell>Racial</cell><cell>nVISOR</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>60</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>biases</cell><cell>SX111</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Freeman et al. (2014)</cell><cell>Social</cell><cell>nVISOR</cell><cell>YES</cell><cell>Paranoia</cell><cell>YA</cell><cell>60</cell><cell>YES</cell><cell>NO -0</cell></row><row><cell></cell><cell>cognition</cell><cell>SX111</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Rothbaum et al. (2014)</cell><cell>Therapy</cell><cell>eMagin Z800</cell><cell>NO</cell><cell>PTSD</cell><cell>YA and MA</cell><cell>156</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>(VRET)</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Veling et al. (2014)</cell><cell>Paranoid</cell><cell>eMagin Z800</cell><cell>NO</cell><cell>Psychosis</cell><cell>YA</cell><cell>41</cell><cell>YES</cell><cell>NO -0</cell></row><row><cell></cell><cell>thoughts</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Hartanto et al. (2014)</cell><cell>Social</cell><cell>eMagin Z800</cell><cell>NO</cell><cell>Healthy</cell><cell>YA</cell><cell>54</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>stress</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Gaggioli et al. (2014)</cell><cell>Stress</cell><cell>Vuzix Wrap</cell><cell>NO</cell><cell>Healthy</cell><cell>MA</cell><cell>121</cell><cell>YES</cell><cell>NO -0</cell></row><row><cell></cell><cell>levels</cell><cell>1200VR</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Shiban et al. (2015)</cell><cell>Therapy</cell><cell>eMagin Z800</cell><cell>NO</cell><cell cols="2">Arachnophobia YA</cell><cell>58</cell><cell>YES</cell><cell>YES -8</cell></row><row><cell></cell><cell>(VRET)</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Freeman et al. (2016)</cell><cell>Therapy</cell><cell>nVISOR</cell><cell>YES</cell><cell>Persecutory</cell><cell>MA</cell><cell>30</cell><cell>YES</cell><cell>YES -1</cell></row><row><cell></cell><cell>(VRET)</cell><cell>SX111</cell><cell></cell><cell>delusions</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Parsons and Carlew</cell><cell>Attention</cell><cell>eMagin Z800</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>50</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>(2016)</cell><cell>assessment</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Parsons and Barnett</cell><cell>Attention</cell><cell>eMagin Z800</cell><cell>YES</cell><cell>Healthy</cell><cell>YA and OA</cell><cell>89</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>(2017)</cell><cell>assessment</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="9">HMD, Head-Mounted Display; VRISE, VR induced adverse symptoms and effects; YA, Young Adults; MA, Middle-Aged Adults; OA, Older Adults; C, Children; VRET, VR Exposure</cell></row><row><cell cols="5">Therapy; PTSD, Post-Traumatic Stress Disorder; ADHD, Attention Deficit Hyperactivity Disorder.</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="4">that used old generation HMDs, new generation DK HMDs,</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="4">and new generation CV HMDs, as well as the examination</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="4">of potential correlations with other variables (i.e., Bayesian</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell cols="2">Pearson's correlation analysis).</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>TABLE 5 |</head><label>5</label><figDesc>Neuroscience studies employing new generation VR HMDs.</figDesc><table><row><cell>References</cell><cell>Topic</cell><cell>HMD</cell><cell>Ergonomic</cell><cell>Clinical</cell><cell>Age group</cell><cell>N</cell><cell>VRISE</cell><cell>Dropouts</cell></row><row><cell></cell><cell></cell><cell></cell><cell>interactions</cell><cell>condition</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>YES = 18</cell><cell></cell><cell></cell><cell></cell><cell>YES = 4</cell><cell>YES = 4</cell></row><row><cell></cell><cell></cell><cell></cell><cell>NO = 4</cell><cell></cell><cell></cell><cell></cell><cell>NO = 18</cell><cell>NO = 18</cell></row><row><cell>Foerster et al. (2016)</cell><cell>Attention</cell><cell>Oculus DK2</cell><cell>NO</cell><cell>Healthy</cell><cell>YA</cell><cell>44</cell><cell>NO</cell><cell>YES -2</cell></row><row><cell></cell><cell>assessment</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Quinlivan et al. (2016)</cell><cell>Attention</cell><cell>Oculus DK2</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>40</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>assessment</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Kim A. et al. (2017)</cell><cell>VR presence</cell><cell>Oculus DK2</cell><cell>YES</cell><cell>PD</cell><cell>OA</cell><cell>33</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>Montenegro and Argyriou</cell><cell>Memory,</cell><cell>Oculus DK2</cell><cell>YES</cell><cell>AD (early</cell><cell>OA</cell><cell>20</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>(2017)</cell><cell>attention,</cell><cell></cell><cell></cell><cell>stages)</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>executive</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>functions</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Parsons and McMahan</cell><cell>Memory</cell><cell>HTC vive</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>103</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>(2017)</cell><cell>assessment</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Kelly et al. (2017)</cell><cell>Spatial</cell><cell>HTC vive</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>76</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>perception</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Bourdin et al. (2017)</cell><cell>Fear of death</cell><cell>Oculus DK2</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>36</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>Hasler et al. (2017)</cell><cell>Racial bias</cell><cell>Oculus DK2</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>36</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>Mottelson and Hornbæk</cell><cell>Navigation,</cell><cell>HTC vive</cell><cell>YES</cell><cell>Healthy</cell><cell>YA and MA</cell><cell>31</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>(2017)</cell><cell>attention, B-P</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Rooney et al. (2017)</cell><cell>Social</cell><cell>Oculus rift CV</cell><cell>YES</cell><cell>Healthy</cell><cell>YA and MA</cell><cell>103</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>cognition</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Zimmer et al. (2018)</cell><cell>Social stress</cell><cell>Oculus DK2</cell><cell>NO</cell><cell>Healthy</cell><cell>YA and MA</cell><cell>93</cell><cell>YES</cell><cell>YES -5</cell></row><row><cell>Hsieh et al. (2018)</cell><cell>Spatial</cell><cell>HTC vive</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>70</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>perception</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>and</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>navigation</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Yeh et al. (2018)</cell><cell>Anxiety</cell><cell>HTC vive</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>34</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>Collins et al. (2018)</cell><cell>Psychoeducation</cell><cell>Oculus rift CV</cell><cell>YES</cell><cell>Movement</cell><cell>OA</cell><cell>30</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>on DBS</cell><cell></cell><cell></cell><cell>disorder</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Barberia et al. (2018)</cell><cell>Fear of death</cell><cell>Oculus DK2</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>31</cell><cell>YES</cell><cell>YES -1</cell></row><row><cell>Banakou et al. (2018)</cell><cell>Embodiment,</cell><cell>HTC vive</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>30</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>cognition-IQ</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Christou et al. (2018)</cell><cell>Motor-</cell><cell>HTC vive</cell><cell>YES</cell><cell>Stroke</cell><cell>YA and MA</cell><cell>29</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>rehabilitation</cell><cell></cell><cell></cell><cell>patients</cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Gómez-Jordana et al.</cell><cell>Balance and</cell><cell>Oculus DK2</cell><cell>YES</cell><cell>PD</cell><cell>OA</cell><cell>22</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell>(2018)</cell><cell>walking</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>rehabilitation</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Lubetzky et al. (2018)</cell><cell>Sensory</cell><cell>Oculus DK2</cell><cell>NO</cell><cell>Healthy</cell><cell>YA and MA</cell><cell>21</cell><cell>YES</cell><cell>NO -0</cell></row><row><cell></cell><cell>integration</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>and balance</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Oagaz et al. (2018)</cell><cell>Memory</cell><cell>HTC vive</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>20</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>assessment</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>George et al. (2018)</cell><cell>Working</cell><cell>HTC vive</cell><cell>YES</cell><cell>Healthy</cell><cell>YA</cell><cell>20</cell><cell>NO</cell><cell>NO -0</cell></row><row><cell></cell><cell>memory and</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>attention</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>assessment</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Detez et al. (2019)</cell><cell>Gambling</cell><cell>HTC vive</cell><cell>NO</cell><cell>Healthy</cell><cell>YA and MA</cell><cell>60</cell><cell>YES</cell><cell>YES -3</cell></row><row><cell cols="9">HMD, Head-Mounted Display; VRISE, VR induced adverse symptoms and effects; YA, Young Adults; MA, Middle-Aged Adults; OA, Older Adults; PD, Parkinson's disease; AD, Alzheimer's</cell></row><row><cell cols="5">disease; DK, Development Kit; CV, Commercial Version; B-P, Body Perception; DBS, Deep Brain Stimulation.</cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table><note><p>the dropout rate across studies that used old generation HMDs, new generation DK HMDs, and new generation CV HMDs. We also inspected whether the dropout rates correlated with other variables by using Bayesian Pearson's correlation analysis.</p></note></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>Frontiers in Human Neuroscience | www.frontiersin.org</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>October 2019 | Volume 13 | Article 342</p></note>
+		</body>
+		<back>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>DATA AVAILABILITY STATEMENT</head><p>All datasets generated for this study are included in the manuscript/supplementary files.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflict of Interest:</head><p>The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>AUTHOR CONTRIBUTIONS</head><p>PK had the initial idea and contributed to every aspect of this study. SC, LD, and SM contributed to the methodological aspects and the discussion of the results.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Oxidative stress and its role in the pathogenesis of ischaemic stroke</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Allen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">U</forename><surname>Bayraktutan</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1747-4949.2009.00387.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Stroke</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="461" to="470" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Virtual reality self induced cybersickness: an exploratory study</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Almeida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Rebelo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Noriega</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Vilar</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-3-319-60582-1_3</idno>
+	</analytic>
+	<monogr>
+		<title level="m">International Conference on Applied Human Factors and Ergonomics</title>
+		<meeting><address><addrLine>Cham</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="26" to="33" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">State of the art of virtual reality technology</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Anthes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>García-Hernández</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Wiedemann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kranzlmüller</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/AERO.2016.7500674</idno>
+	</analytic>
+	<monogr>
+		<title level="m">2016 IEEE Aerospace Conference</title>
+		<meeting><address><addrLine>Big Sky, MT</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="page" from="1" to="19" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Cybersicknessprovoking virtual reality alters brain signals of persons with multiple sclerosis</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">M</forename><surname>Arafat</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M S</forename><surname>Ferdous</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Quarles</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/VR.2018.8446194</idno>
+	</analytic>
+	<monogr>
+		<title level="m">2018 IEEE Conference on Virtual Reality and 3D User Interfaces (VR)</title>
+		<meeting><address><addrLine>Reutlingen</addrLine></address></meeting>
+		<imprint>
+			<publisher>IEEE</publisher>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="page" from="1" to="120" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Virtually being Einstein results in an improvement in cognitive Task performance and a decrease in age bias</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Banakou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kishore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Slater</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fpsyg.2018.00917</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">917</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Multitasking and prospective memory: can virtual reality be useful for diagnosis?</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Banville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Nolin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lalonde</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Henry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Dery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Villemure</surname></persName>
+		</author>
+		<idno type="DOI">10.1155/2010/320707</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="209" to="211" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Virtual mortality and near-death experience after a prolonged exposure in a shared virtual reality may lead to positive life-attitude changes</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Barberia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Oliva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bourdin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Slater</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0203358</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">203358</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Impact of time on task on ADHD patient&apos;s performances in a virtual classroom</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bioulac</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lallemand</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rizzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Philip</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Fabrigoule</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">P</forename><surname>Bouvard</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.ejpn.2012.01.006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Paediatr. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page" from="514" to="521" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<monogr>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bland</surname></persName>
+		</author>
+		<title level="m">An Introduction to Medical Statistics, 4th Edn</title>
+		<meeting><address><addrLine>Oxford</addrLine></address></meeting>
+		<imprint>
+			<publisher>Oxford University Press</publisher>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Virtual reality in neuroscience research and therapy</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">J</forename><surname>Bohil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Alicea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">A</forename><surname>Biocca</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nrn3122</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Nat. Rev. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">752</biblScope>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">HTC Vive: analysis and accuracy improvement</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Borges</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Symington</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Coltin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ventura</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/IROS.2018.8593707</idno>
+	</analytic>
+	<monogr>
+		<title level="m">2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</title>
+		<meeting><address><addrLine>Madrid</addrLine></address></meeting>
+		<imprint>
+			<publisher>IEEE</publisher>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="page" from="2610" to="2615" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Comparison of oculus rift and HTC vive: feasibility for virtual reality-based exploration, navigation, exergaming, and rehabilitation</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Borrego</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Latorre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Alcaniz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Llorens</surname></persName>
+		</author>
+		<idno type="DOI">10.1089/g4h.2017.0114</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Games Health J</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="151" to="156" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Virtual reality exposure in the treatment of panic disorder and agoraphobia: a controlled study</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Botella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>García-Palacios</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Villa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Baños</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Quero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Alcañiz</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/cpp.524</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Psychol. Psychother</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="164" to="175" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Exploring new dimensions in the assessment of virtual reality induced side effects</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bouchard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Robillard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Renaud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bernier</surname></persName>
+		</author>
+		<ptr target="http://pubs.drdc-rddc.gc.ca/BASIS/pcandid/www/engpub/DDW?W%3DSYSNUM=536530&amp;r=0" />
+	</analytic>
+	<monogr>
+		<title level="j">J. Comput. Inform. Technol</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="20" to="32" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">A virtual outof-body experience reduces fear of death</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Bourdin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Barberia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Oliva</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Slater</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0169343</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">169343</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Point and teleport locomotion technique for virtual reality</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Bozgeyikli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Raij</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Katkoori</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Dubey</surname></persName>
+		</author>
+		<idno type="DOI">10.1145/2967934.2968105</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 2016 Annual Symposium on Computer-Human Interaction in Play</title>
+		<meeting>the 2016 Annual Symposium on Computer-Human Interaction in Play<address><addrLine>Austin, TX</addrLine></address></meeting>
+		<imprint>
+			<publisher>ACM</publisher>
+			<date type="published" when="2016">2016</date>
+			<biblScope unit="page" from="205" to="216" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Using virtual prototyping technologies to evaluate human-machine-interaction concepts</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Brade</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dudczig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Klimant</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">AW&amp;I Conference (Chemnitz)</title>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="page">3</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">3-1: Invited Paper: VR standards and guidelines</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Brennesholtz</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/sdtp.12476</idno>
+	</analytic>
+	<monogr>
+		<title level="m">SID Symposium Digest of Technical Papers</title>
+		<meeting><address><addrLine>Pleasantville, NY</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="1" to="4" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">A preventive ergonomic approach based on virtual and immersive reality</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Caputo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Greco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Egidio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Notaro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Spada</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-3-319-60582-1_1</idno>
+	</analytic>
+	<monogr>
+		<title level="m">International Conference on Applied Human Factors and Ergonomics</title>
+		<meeting><address><addrLine>Cham</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="3" to="15" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Using virtual reality driving simulators in persons with spinal cord injury: three screen display versus head mounted display</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">E</forename><surname>Carlozzi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Gade</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">S</forename><surname>Rizzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Tulsky</surname></persName>
+		</author>
+		<idno type="DOI">10.3109/17483107.2012.699990</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Disabil. Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page" from="176" to="180" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">A virtual reality loop and wire game for stroke rehabilitation</title>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Christou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Michael-Grigoriou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sokratous</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tsiakoulia</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">28th International Conference on Artificial Reality and 23rd Telexistence and Eurographics Symposium on Virtual Environments</title>
+		<meeting><address><addrLine>Limassol)</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Novel application of virtual reality in patient engagement for deep brain stimulation: a pilot study</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Collins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">Y</forename><surname>Ding</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Ball</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Dolce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Henderson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Halpern</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.brs.2018.03.012</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Brain Stimul</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="page" from="935" to="937" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<monogr>
+		<title level="m" type="main">Health and Safety Issues Associated With Virtual Reality: A Review of Current Literature</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Costello</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1997">1997</date>
+			<pubPlace>Loughborough</pubPlace>
+		</imprint>
+		<respStmt>
+			<orgName>Advisory Group on Computer Graphics</orgName>
+		</respStmt>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<monogr>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Cox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Donnelly</surname></persName>
+		</author>
+		<title level="m">Principles of Applied Statistics</title>
+		<meeting><address><addrLine>Cambridge</addrLine></address></meeting>
+		<imprint>
+			<publisher>Cambridge University Press</publisher>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Comparing the onset of cybersickness using the Oculus Rift and two virtual roller coasters</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nesbitt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Nalivaiko</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 11th Australasian Conference on Interactive Entertainment (IE 2015)</title>
+		<meeting>the 11th Australasian Conference on Interactive Entertainment (IE 2015)</meeting>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+			<biblScope unit="page">30</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Review of virtual reality technology: an ergonomic approach and current challenges</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C P</forename><surname>De França</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Soares</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-3-319-60582-1_6</idno>
+	</analytic>
+	<monogr>
+		<title level="m">International Conference on Applied Human Factors and Ergonomics</title>
+		<meeting><address><addrLine>Cham</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="52" to="61" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">A psychophysiological and behavioural study of slot machine near-misses using immersive virtual reality</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Detez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">M</forename><surname>Greenwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Segrave</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Wilson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Chandler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Ries</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10899-018-09822-z</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Gambl. Stud</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="929" to="944" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Psychogenic movement disorders: frequency, clinical profile, and characteristics</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Factor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">D</forename><surname>Podskalny</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">S</forename><surname>Molho</surname></persName>
+		</author>
+		<idno type="DOI">10.1136/jnnp.59.4.406</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurol. Neurosurg. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="page" from="406" to="412" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">A comparative evaluation of direct hand and wand interactions on consumer devices</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Figueiredo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Rodrigues</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Teixeira</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Techrieb</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cag.2018.10.006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Comput. Graph</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="page" from="108" to="121" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">Using the virtual reality device Oculus Rift for neuropsychological assessment of visual processing capabilities</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Foerster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">H</forename><surname>Poth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Behler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Botsch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">X</forename><surname>Schneider</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/srep37016</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Sci. Rep</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">37016</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Virtual reality in the treatment of persecutory delusions: randomised controlled experimental study testing how to reduce delusional conviction</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Freeman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bradley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Antley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Bourke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Deweever</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Evans</surname></persName>
+		</author>
+		<idno type="DOI">10.1192/bjp.bp.115.176438</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Br. J. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">209</biblScope>
+			<biblScope unit="page" from="62" to="67" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Height, social comparison, and paranoia: an immersive virtual reality experimental study</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Freeman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Evans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Lister</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Antley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Dunn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Slater</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.psychres.2013.12.014</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychiatry Res</title>
+		<imprint>
+			<biblScope unit="volume">218</biblScope>
+			<biblScope unit="page" from="348" to="352" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Effects of controllerbased locomotion on player experience in a virtual reality exploration game</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Frommel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sonntag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Weber</surname></persName>
+		</author>
+		<idno type="DOI">10.1145/3102071.3102082</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 12th International Conference on the Foundations of Digital Games</title>
+		<meeting>the 12th International Conference on the Foundations of Digital Games<address><addrLine>Hyannis, MA</addrLine></address></meeting>
+		<imprint>
+			<publisher>ACM</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page">30</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Experiential virtual scenarios with real-time monitoring (interreality) for the management of psychological stress: a block randomized controlled trial</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gaggioli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Pallavicini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Morganti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Serino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Scaratti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Briguglio</surname></persName>
+		</author>
+		<idno type="DOI">10.2196/jmir.3235</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Med. Internet Res</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="page">167</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Cybersickness-related changes in brain hemodynamics: a pilot study comparing transcranial Doppler and near-infrared spectroscopy assessments during a virtual ride on a roller coaster</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Gavgani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">H</forename><surname>Wong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Howe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Hodgson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">R</forename><surname>Walker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Nalivaiko</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.physbeh.2018.04.007</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Physiol. Behav</title>
+		<imprint>
+			<biblScope unit="volume">191</biblScope>
+			<biblScope unit="page" from="56" to="64" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Intelligent interruptions for IVR: investigating the interplay between presence, workload and attention</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>George</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Demmler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Hussmann</surname></persName>
+		</author>
+		<idno type="DOI">10.1145/3170427.3188686</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Extended Abstracts of the 2018 CHI Conference on Human Factors in Computing Systems</title>
+		<meeting><address><addrLine>Montreal, QC</addrLine></address></meeting>
+		<imprint>
+			<publisher>ACM</publisher>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Virtual footprints can improve walking performance in people with</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">I</forename><surname>Gómez-Jordana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Stafford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L E</forename><surname>Peper</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">M</forename><surname>Craig</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fneur.2018.00681</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Parkinson&apos;s disease. Front. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">681</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">A review paper on oculus rift and project morpheus</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Goradia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Doshi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kurup</surname></persName>
+		</author>
+		<ptr target="http://inpressco.com/wp-content/uploads/2014/09/Paper183196-3200.pdf" />
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Curr. Eng. Technol</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="3196" to="3200" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Mobius floe: an immersive virtual reality game for pain distraction</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Gromala</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Tong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Shaw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Amin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ulas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Ramsay</surname></persName>
+		</author>
+		<idno type="DOI">10.2352/ISSN.2470-1173.2016.4.ERVR-413</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Electron. Imaging</title>
+		<imprint>
+			<biblScope unit="volume">2016</biblScope>
+			<biblScope unit="page" from="1" to="5" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Controlling social stress in virtual reality environments</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Hartanto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">L</forename><surname>Kampmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Morina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">G</forename><surname>Emmelkamp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Neerincx</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">P</forename><surname>Brinkman</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0092804</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">92804</biblScope>
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Virtual race transformation reverses racial in-group bias</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">S</forename><surname>Hasler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Spanlang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Slater</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0174965</idno>
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">174965</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Optical dreams, virtual reality</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hecht</surname></persName>
+		</author>
+		<idno type="DOI">10.1364/OPN.27.6.000024</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Optics Photon. News</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="page" from="24" to="31" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">On p-values and Bayes factors</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Held</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ott</surname></persName>
+		</author>
+		<idno type="DOI">10.1146/annurev-statistics-031017-100307</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. Stat. Appl</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="393" to="419" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Utilizing HMD VR to improve the spatial learning and wayfinding effects in the virtual maze</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">J T</forename><surname>Hsieh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">H</forename><surname>Kuo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">K</forename><surname>Niu</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-3-319-92285-0_6</idno>
+	</analytic>
+	<monogr>
+		<title level="m">International Conference on Human-Computer Interaction</title>
+		<meeting><address><addrLine>Cham</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="page" from="38" to="42" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">JASP</title>
+		<imprint>
+			<biblScope unit="issue">Version 0.9</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note>JASP Computer Software</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Oxidative stress in Parkinson&apos;s disease</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Jenner</surname></persName>
+			<affiliation>
+				<orgName type="collaboration">S26-S38</orgName>
+			</affiliation>
+		</author>
+		<idno type="DOI">10.1002/ana.10483</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. Neurol</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">VR interactions</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Jerald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Laviola</surname><genName>Jr</genName></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Marks</surname></persName>
+		</author>
+		<idno type="DOI">10.1145/3084873.3084900</idno>
+	</analytic>
+	<monogr>
+		<title level="m">ACM SIGGRAPH 2017 Courses</title>
+		<meeting><address><addrLine>Los Angeles, CA</addrLine></address></meeting>
+		<imprint>
+			<publisher>ACM</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page">19</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<monogr>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Kane</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Parsons</surname></persName>
+		</author>
+		<title level="m">The Role of Technology in Clinical Neuropsychology</title>
+		<editor>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename></persName>
+		</editor>
+		<meeting><address><addrLine>New York, NY</addrLine></address></meeting>
+		<imprint>
+			<publisher>Oxford University Press</publisher>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Perceived space in the HTC vive</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Kelly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Cherep</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><forename type="middle">D</forename><surname>Siegel</surname></persName>
+		</author>
+		<idno type="DOI">10.1145/3106155</idno>
+	</analytic>
+	<monogr>
+		<title level="j">ACM Trans. Appl. Percept</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="page">2</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Simulator sickness questionnaire: an enhanced method for quantifying simulator sickness</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Kennedy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">E</forename><surname>Lane</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Berbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">G</forename><surname>Lilienthal</surname></persName>
+		</author>
+		<idno type="DOI">10.1207/s15327108ijap0303_3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Aviation Psychol</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="203" to="220" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Walking in fully immersive virtual environments: an evaluation of potential adverse effects in older adults and individuals with Parkinson&apos;s disease</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Darakjian</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Finley</surname></persName>
+		</author>
+		<idno type="DOI">10.1186/s12984-017-0225-2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neuroeng. Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page">16</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Virtual reality sickness questionnaire (VRSQ): motion sickness measurement index in a virtual reality environment</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">K</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Park</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Choi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Choe</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.apergo.2017.12.016</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Appl. Ergon</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="page" from="66" to="73" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">78-2: the optimum display for virtual reality</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">J</forename><surname>Choe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">H</forename><surname>Hwang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">O</forename><surname>Kwag</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/sdtp.11845</idno>
+	</analytic>
+	<monogr>
+		<title level="m">SID Symposium Digest of Technical Papers</title>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="1146" to="1149" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">A virtual reality assessment and training system for unilateral neglect</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ku</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">Y</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">H</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">I</forename><surname>Shin</surname></persName>
+		</author>
+		<idno type="DOI">10.1089/cpb.2004.7.742</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cyberpsychol. Behav</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page" from="742" to="749" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">The relationship between system effectiveness and subjective usability scores using the System Usability Scale</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kortum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Peres</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/10447318.2014.904177</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Int. J. Human Comput. Int</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="page" from="575" to="584" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Feasibility and reliability of a virtual reality oculus platform to measure sensory integration for postural control in young adults</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">V</forename><surname>Lubetzky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">E</forename><surname>Kary</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Harel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Hujsak</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Perlin</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/09593985.2018.1431344</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Physiother. Theory Pract</title>
+		<imprint>
+			<biblScope unit="volume">34</biblScope>
+			<biblScope unit="page" from="935" to="950" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Bayesian benefits with JASP</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Marsman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Wagenmakers</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/17405629.2016.1259614</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Eur. J. Dev. Psychol</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="545" to="555" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Is learning and memory different in a virtual environment?</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Matheis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Schultheis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Tiersky</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Deluca</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Millis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rizzo</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/13854040601100668</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Neuropsychol</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="page" from="146" to="161" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Virtual reality exposure therapy does not provide any additional value in agoraphobic patients: a randomized controlled trial</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Meyerbroeker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Morina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Kerkhof</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M G</forename><surname>Emmelkamp</surname></persName>
+		</author>
+		<idno type="DOI">10.1159/000342715</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychother. Psychosom</title>
+		<imprint>
+			<biblScope unit="volume">82</biblScope>
+			<biblScope unit="page" from="170" to="176" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">VR aftereffect and the relation of cybersickness and cognitive performance</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Mittelstaedt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wacker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Stelling</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10055-018-0370-3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Virtual Real</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="143" to="154" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">Cognitive evaluation for the diagnosis of Alzheimer&apos;s disease based on turing test and virtual environments</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M F</forename><surname>Montenegro</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Argyriou</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.physbeh.2017.01.034</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Physiol. Behav</title>
+		<imprint>
+			<biblScope unit="volume">173</biblScope>
+			<biblScope unit="page" from="42" to="51" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">The virtual classroom: an ecological version of the continuous performance test-A pilot study</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Moreau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Guay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Achim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rizzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Lageix</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/e695432011-008</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. CyberTherapy Telemed</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page" from="59" to="66" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">Virtual reality studies outside the laboratory</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mottelson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hornbæk</surname></persName>
+		</author>
+		<idno type="DOI">10.1145/3139131.3139141</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 23rd ACM Symposium on Virtual Reality Software and Technology</title>
+		<meeting>the 23rd ACM Symposium on Virtual Reality Software and Technology<address><addrLine>Gothenburg</addrLine></address></meeting>
+		<imprint>
+			<publisher>ACM</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page">9</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<analytic>
+		<title level="a" type="main">Cybersickness provoked by head-mounted display affects cutaneous vascular tone, heart rate and reaction time</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Nalivaiko</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">L</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">L</forename><surname>Blackmore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Vakulin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">V</forename><surname>Nesbitt</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.physbeh.2015.08.043</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Physiol. Behav</title>
+		<imprint>
+			<biblScope unit="volume">151</biblScope>
+			<biblScope unit="page" from="583" to="590" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Correlating reaction time and nausea measures with traditional measures of cybersickness</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nesbitt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Davis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Blackmore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Nalivaiko</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.displa.2017.01.002</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Displays</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="1" to="8" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">The accuracy and precision of position and orientation tracking in the HTC vive virtual reality system for scientific research</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Niehorster</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Lappe</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/2041669517708205</idno>
+	</analytic>
+	<monogr>
+		<title level="s">i-Perception</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="page">2041669517708205</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Neurocognitive assessment in virtual reality through behavioral response analysis</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Oagaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Schoun</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Pooji</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Choi</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/JBHI.2018.2881455</idno>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE J. Biomed. Health Inform</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="page" from="1899" to="1910" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Vection and cybersickness generated by head-and-display motion in the Oculus Rift</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Palmisano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Mursic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kim</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.displa.2016.11.001</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Displays</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="1" to="8" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Virtual reality for enhanced ecological validity and experimental control in the clinical, affective and social neurosciences</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Parsons</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fnhum.2015.00660</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Front. Human Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="page">660</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Virtual Apartment-Based Stroop for assessing distractor inhibition in healthy aging</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Parsons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Barnett</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/23279095.2017.1373281</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Appl. Neuropsychol. Adult</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="144" to="154" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">Bimodal virtual reality stroop for assessing distractor inhibition in autism spectrum disorders</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Parsons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Carlew</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s10803-015-2663-7</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Autism Dev. Disord</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="page" from="1255" to="1267" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Virtual reality Stroop task for assessment of supervisory attentional processing</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Parsons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">G</forename><surname>Courtney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Dawson</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/13803395.2013.824556</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Clin. Exp. Neuropsychol</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="page" from="812" to="826" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">An initial validation of the virtual of the virtual environment grocery store</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Parsons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Mcmahan</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jneumeth.2017.07.027</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci. Methods</title>
+		<imprint>
+			<biblScope unit="volume">291</biblScope>
+			<biblScope unit="page" from="13" to="19" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b73">
+	<analytic>
+		<title level="a" type="main">Practice parameters facilitating adoption of advanced technologies for enhancing neuropsychological assessment paradigms</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Parsons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Mcmahan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kane</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/13854046.2017.1337932</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Clin. Neuropsychol</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="page" from="16" to="41" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b74">
+	<analytic>
+		<title level="a" type="main">Virtual reality cognitive performance assessment test</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Parsons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Rizzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bamattre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Brennan</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/e688982007-001</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Annu. Rev. CyberTherapy Telemed</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="163" to="171" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b75">
+	<analytic>
+		<title level="a" type="main">Putting yourself in the skin of a black avatar reduces implicit racial bias</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Peck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Seinfeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Aglioti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Slater</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2013.04.016</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Conscious. Cogn</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="page" from="779" to="787" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b76">
+	<analytic>
+		<title level="a" type="main">Vive tracking alignment and correction made easy</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Peer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Ullich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Ponto</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/VR.2018.8446435</idno>
+	</analytic>
+	<monogr>
+		<title level="m">2018 IEEE Conference on Virtual Reality and 3D User Interfaces (VR)</title>
+		<meeting><address><addrLine>Reutlingen</addrLine></address></meeting>
+		<imprint>
+			<publisher>IEEE</publisher>
+			<date type="published" when="2018">2018</date>
+			<biblScope unit="page" from="653" to="654" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b77">
+	<analytic>
+		<title level="a" type="main">A reminder on millisecond timing accuracy and potential replication failure in computer-based psychology experiments: an open letter</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Plant</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/s13428-015-0577-0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Methods</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="page" from="408" to="411" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b78">
+	<analytic>
+		<title level="a" type="main">Millisecond precision psychological research in a world of commodity computers: new hardware, new problems?</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">R</forename><surname>Plant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Turner</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/BRM.41.3.598</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Methods</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="page" from="598" to="614" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b79">
+	<analytic>
+		<title level="a" type="main">Effect of proprioceptive vibrations on simulator sickness during navigation task in virtual environment</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Plouzeau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Paillot</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Chardonnet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Merienne</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">International Conference on Artificial Reality and Telexistence</title>
+		<meeting><address><addrLine>Kyoto)</addrLine></address></meeting>
+		<imprint>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b80">
+	<analytic>
+		<title level="a" type="main">Minimizing cyber sickness in head mounted display systems: design guidelines and applications</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">M</forename><surname>Porcino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Clua</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Trevisan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">N</forename><surname>Vasconcelos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Valente</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/SeGAH.2017.7939283</idno>
+	</analytic>
+	<monogr>
+		<title level="m">2017 IEEE 5th International Conference on Serious Games and Applications for Health (SeGAH)</title>
+		<meeting><address><addrLine>Perth, WA</addrLine></address></meeting>
+		<imprint>
+			<publisher>IEEE</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="1" to="6" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b81">
+	<analytic>
+		<title level="a" type="main">Application of virtual reality head mounted display for investigation of movement: a novel effect of orientation of attention</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Quinlivan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Butler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Beiser</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Williams</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Mcgovern</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>O'riordan</surname></persName>
+		</author>
+		<idno type="DOI">10.1088/1741-2560/13/5/056006</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neural Eng</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">56006</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b82">
+	<analytic>
+		<title level="a" type="main">A superwide-FOV optical design for head-mounted displays</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Rakkolainen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Turk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Höllerer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the Joint 26th International Conference on Artificial Reality and Telexistence and the 21th Eurographics Symp. on Virtual Environments</title>
+		<meeting>the Joint 26th International Conference on Artificial Reality and Telexistence and the 21th Eurographics Symp. on Virtual Environments<address><addrLine>Little Rock, AR</addrLine></address></meeting>
+		<imprint>
+			<publisher>ICAT-EGVE</publisher>
+			<date type="published" when="2016">2016. 2016</date>
+			<biblScope unit="page" from="45" to="48" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b83">
+	<analytic>
+		<title level="a" type="main">Effectiveness of virtual reality exposure therapy for active duty soldiers in a military mental health clinic</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">M</forename><surname>Reger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Holloway</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Candy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">O</forename><surname>Rothbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Difede</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Rizzo</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jts.20574</idno>
+	</analytic>
+	<monogr>
+		<title level="j">J. Traumat. Stress</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="93" to="96" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b84">
+	<analytic>
+		<title level="a" type="main">Development and early evaluation of the Virtual Iraq/Afghanistan exposure therapy system for combat-related PTSD</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Rizzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Difede</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">O</forename><surname>Rothbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Reger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Spitalnick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cukor</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1749-6632.2010.05755.x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. N. Y. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">1208</biblScope>
+			<biblScope unit="page" from="114" to="125" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b85">
+	<analytic>
+		<title level="a" type="main">Analysis of assets for virtual reality applications in neuropsychology</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">A</forename><surname>Rizzo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schultheis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Kerns</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Mateer</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/09602010343000183</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychol. Rehabil</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="page" from="207" to="239" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b86">
+	<analytic>
+		<title level="a" type="main">Virtual reality, presence and social cognition: the effect of eyegaze and narrativity on character engagement</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Rooney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Burke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Bálint</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>O'leary</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Parsons</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">T</forename><surname>Lee</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/VSMM.2017.8346272</idno>
+	</analytic>
+	<monogr>
+		<title level="m">2017 23rd International Conference on Virtual System and Multimedia (VSMM)</title>
+		<meeting><address><addrLine>Dublin</addrLine></address></meeting>
+		<imprint>
+			<publisher>IEEE</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="1" to="6" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b87">
+	<analytic>
+		<title level="a" type="main">A randomized, double-blind evaluation of D-cycloserine or alprazolam combined with virtual reality exposure therapy for posttraumatic stress disorder in Iraq and Afghanistan War veterans</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">O</forename><surname>Rothbaum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Jovanovic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">D</forename><surname>Norrholm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gerardi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Dunlop</surname></persName>
+		</author>
+		<idno type="DOI">10.1176/appi.ajp.2014.13121625</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Am. J. Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">171</biblScope>
+			<biblScope unit="page" from="640" to="648" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b88">
+	<analytic>
+		<title level="a" type="main">Default Bayes factors for model selection in regression</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">N</forename><surname>Rouder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">D</forename><surname>Morey</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/00273171.2012.734737</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Multivariate Behav. Res</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="page" from="877" to="903" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b89">
+	<analytic>
+		<title level="a" type="main">Virtual reality induced symptoms and effects (VRISE): comparison of head mounted display (HMD), desktop and projection display systems</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Sharples</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Cobb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Moody</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Wilson</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.displa.2007.09.005</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Displays</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="58" to="69" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b90">
+	<analytic>
+		<title level="a" type="main">Effect of combined multiple contexts and multiple stimuli exposure in spider phobia: a randomized clinical trial in virtual reality</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Shiban</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Schelhorn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Pauli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Mühlberger</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.brat.2015.05.014</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Behav. Res. Therapy</title>
+		<imprint>
+			<biblScope unit="volume">71</biblScope>
+			<biblScope unit="page" from="45" to="53" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b91">
+	<analytic>
+		<title level="a" type="main">A framework for immersive virtual environments (FIVE): speculations on the role of presence in virtual environments</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Slater</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Wilbur</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/pres.1997.6.6.603</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Presence</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page" from="603" to="616" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b92">
+	<analytic>
+		<title level="a" type="main">Oxidative stress in Alzheimer&apos;s disease</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">A</forename><surname>Rottkamp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nunomura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">K</forename><surname>Raina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Perry</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0925-4439(00)00040-5</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Biochim. Biophys. Acta</title>
+		<imprint>
+			<biblScope unit="volume">1502</biblScope>
+			<biblScope unit="page" from="139" to="144" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b93">
+	<analytic>
+		<title level="a" type="main">An immersive Virtual Reality system for semi-autonomous driving simulation: a comparison between realistic and 6-DoF controller-based interaction</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Sportillo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Paljic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Boukhris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Fuchs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Ojeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Roussarie</surname></persName>
+		</author>
+		<idno type="DOI">10.1145/3057039.3057079</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 9th International Conference on Computer and Automation Engineering</title>
+		<meeting>the 9th International Conference on Computer and Automation Engineering<address><addrLine>Sydney</addrLine></address></meeting>
+		<imprint>
+			<publisher>ACM</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="6" to="10" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b94">
+	<monogr>
+		<title level="m" type="main">Handbook of Virtual Environments: Design, Implementation, and Applications</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Stanney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Hale</surname></persName>
+		</author>
+		<idno type="DOI">10.1201/b17360</idno>
+		<imprint>
+			<date type="published" when="2014">2014</date>
+			<publisher>CRC Press</publisher>
+			<pubPlace>Boca Raton, FL</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b95">
+	<analytic>
+		<title level="a" type="main">Performance and QoE assessment of HTC vive and oculus rift for pick-and-place tasks in VR</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Suznjevic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mandurov</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Matijasevic</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/QoMEX.2017.7965679</idno>
+	</analytic>
+	<monogr>
+		<title level="m">2017 Ninth International Conference on Quality of Multimedia Experience (QoMEX)</title>
+		<meeting><address><addrLine>Erfurt</addrLine></address></meeting>
+		<imprint>
+			<publisher>IEEE</publisher>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page" from="1" to="3" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b96">
+	<analytic>
+		<title level="a" type="main">Motion sickness increases functional connectivity between visual motion and nausea-associated brain regions</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Toschi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kim</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Sclocco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Duggento</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Barbieri</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Kuo</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.autneu.2016.10.003</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Auton. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">202</biblScope>
+			<biblScope unit="page" from="108" to="113" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b97">
+	<analytic>
+		<title level="a" type="main">Virtual reality experiments linking social environment and psychosis: a pilot study</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Veling</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">P</forename><surname>Brinkman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Dorrestijn</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Van Der</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gaag</surname></persName>
+		</author>
+		<idno type="DOI">10.1089/cyber.2012.0497</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Cyberpsychol. Behav. Social Netw</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="page" from="191" to="195" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b98">
+	<analytic>
+		<title level="a" type="main">Direct effects of virtual environments on users</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Viirre</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">J</forename><surname>Price</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Chase</surname></persName>
+		</author>
+		<idno type="DOI">10.1201/b17360-28</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Handbook of Virtual Environments</title>
+		<editor>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Hale</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Stanney</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Boca Raton, FL</addrLine></address></meeting>
+		<imprint>
+			<publisher>CRC Press</publisher>
+			<date type="published" when="2014">2014</date>
+			<biblScope unit="page" from="527" to="535" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b99">
+	<analytic>
+		<title level="a" type="main">Virtual auditory displays</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Vorländer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Shinn-Cunningham</surname></persName>
+		</author>
+		<idno type="DOI">10.1201/b17360-7</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Handbook of Virtual Environments</title>
+		<editor>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Hale</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Stanney</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Boca Raton, FL</addrLine></address></meeting>
+		<imprint>
+			<publisher>CRC Press</publisher>
+			<date type="published" when="2014">2014</date>
+			<biblScope unit="page" from="107" to="134" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b100">
+	<analytic>
+		<title level="a" type="main">A default Bayesian hypothesis test for correlations and partial correlations</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Wetzels</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Wagenmakers</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/s13423-012-0295-x</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychon. Bull. Rev</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="page" from="1057" to="1064" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b101">
+	<analytic>
+		<title level="a" type="main">Effects of virtual reality and augmented reality on induced anxiety</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Yeh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">Y</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhou</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">H</forename><surname>Chiu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Chen</surname></persName>
+		</author>
+		<idno type="DOI">10.1109/TNSRE.2018.2844083</idno>
+	</analytic>
+	<monogr>
+		<title level="j">IEEE Trans. Neural Syst. Rehabil. Eng</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="page" from="1345" to="1352" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b102">
+	<analytic>
+		<title level="a" type="main">Virtually stressed? A refined virtual reality adaptation of the Trier Social Stress Test (TSST) induces robust endocrine responses</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Zimmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Buttlar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Halbeisen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Walther</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Domes</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.psyneuen.2018.11.010</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Psychoneuroendocrinology</title>
+		<imprint>
+			<biblScope unit="volume">101</biblScope>
+			<biblScope unit="page" from="186" to="192" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

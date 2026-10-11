@@ -1,0 +1,6 @@
+services:
+  grobid:
+    # CRF variant: native arm64 + amd64; the "-full" deep-learning image is amd64-only.
+    image: grobid/grobid:0.9.1-crf
+    ports:
+      - "8070:8070"

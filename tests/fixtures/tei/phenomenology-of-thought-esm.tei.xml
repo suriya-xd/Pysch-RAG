@@ -1,0 +1,1509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Running Head: PHENOMENOLOGY OF SIT, SDT, AND DREAMS Comparing the phenomenological qualities of stimulus-independent thought, stimulusdependent thought, and dreams using experience sampling</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Madeleine</forename><forename type="middle">E</forename><surname>Gross</surname></persName>
+							<email>madeleinegross@ucsb.edu</email>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Psychological and Brain Sciences</orgName>
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<settlement>Santa Barbara</settlement>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">A</forename><forename type="middle">P</forename><surname>Smith</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Psychology and Neuroscience</orgName>
+								<orgName type="institution">Duke University</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Y</forename><forename type="middle">M</forename><surname>Graveline</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Psychology</orgName>
+								<orgName type="institution">Pennsylvania State University</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Beaty</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="department">Department of Psychology</orgName>
+								<orgName type="institution">Pennsylvania State University</orgName>
+							</affiliation>
+							<affiliation key="aff3">
+								<orgName type="institution">University of California</orgName>
+								<address>
+									<postCode>93106</postCode>
+									<settlement>Santa Barbara Santa Barbara</settlement>
+									<region>California</region>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">P</forename><surname>Seli</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Psychology and Neuroscience</orgName>
+								<orgName type="institution">Duke University</orgName>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Running Head: PHENOMENOLOGY OF SIT, SDT, AND DREAMS Comparing the phenomenological qualities of stimulus-independent thought, stimulusdependent thought, and dreams using experience sampling</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">3FD338C1FBE1F7DE8D6C0FAB2B36191C</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-11T08:12+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>stimulus-dependent thought</term>
+					<term>stimulus-independent thought</term>
+					<term>dreams</term>
+					<term>mind wandering</term>
+					<term>experience sampling</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Humans spend a considerable portion of their lives engaged in "stimulus-independent thoughts" (SIT), or mental activity that occurs independently of input from the immediate external environment. Although such SITs are, by definition, different from thoughts that are driven by stimuli in one's external environment (i.e., stimulus-dependent thoughts; SDTs), at times, the phenomenology of these two types of thought appears to be deceptively similar. But how similar are they? We address this question by comparing the content of two types of SIT (dreaming and waking stimulus-independent thoughts) with the content of SDTs. In this seven-day, smartphonebased experience-sampling procedure, participants were intermittently probed during the day and night to indicate whether their current thoughts were stimulus dependent or stimulus independent.</p><p>They then responded to content-based items indexing the qualitative aspects of their experience (e.g., My thoughts were jumping from topic to topic). Results indicate substantial distinctiveness between these three types of thought: significant differences between at least two of the three traits were found across every measured variable. Implications are discussed.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>During waking life, the contents of the mind are dynamically triggered by internal and external sources of stimulation. The immediate environment provides a constant source of perceptual input that can trigger stimulus-dependent thoughts (SDTs): thoughts, mental images, and memories that are provoked by, or are a reflection of, the features of one's surroundings. At times, however, the content of the mind periodically strays away from any environmental demands or ongoing tasks and focuses on internally-triggered thoughts that are decoupled from the external world <ref type="bibr" target="#b38">(Schooler, Smallwood, Christoff, Handy, Reichle, &amp; Sayette, 2011)</ref>. Such stimulus-independent thoughts (SITs) roughly map onto the pervasive experience referred to as daydreaming or mind wandering (although see <ref type="bibr" target="#b39">Seli et al., 2018</ref>, for a discussion of complications in the definitions of these terms).</p><p>Multiple studies indicate a considerable degree of overlap between SITs and nocturnal dreaming. Indeed, cortical activation is comparable between these two states, particularly in memory-related regions of the brain and the default mode network <ref type="bibr" target="#b12">(Fox, Nijeboer, Solomonova, Domhoff, &amp; Christoff, 2013)</ref>. Recent investigations also suggest that physiologically-defined sleep can occur locally during wakefulness <ref type="bibr" target="#b0">(Andrillon, Windt, Silk, Drummond, Bellgrove, &amp; Tsuchiya, 2019)</ref>, which further calls into question the existence of a hard boundary between waking and dreaming.</p><p>These local sleep episodes show experiential similarities to the attentional lapses that are characteristic of SITs. Although research comparing the experiential qualities of sleeping and waking SITs is limited, existing comparisons of first-person reports indicate notable similarities in core phenomenological qualities <ref type="bibr" target="#b17">(Kahn &amp; Hobson, 2005;</ref><ref type="bibr" target="#b11">Fosse, Stickgold, and Hobson, 2001)</ref>.</p><p>For instance, both states are characterized by similar emotional overtones, elements of fantasy, and a lack of meta-awareness <ref type="bibr" target="#b12">(Fox, et al., 2013)</ref>. These findings have led researchers to suggest that "waking and dreaming are not discrete states of consciousness with clearly defined parameters but rather represent continuous attentional states" <ref type="bibr">(Levin &amp; Young, 2002, p. 215</ref>; see also, <ref type="bibr" target="#b0">Andrillon et al., 2019)</ref>.</p><p>Notable distinctions between SITs and nocturnal dreaming do, however, exist. For instance, the mind is disengaged from the external environment during SITs, but it is not completely dissociated from it. Consequently, individuals typically have no trouble telling apart imagined images from actual perceptual imagery <ref type="bibr">(Andrillion et al., 2019;</ref><ref type="bibr" target="#b17">Kahn &amp; Hobson, 2005)</ref>. 1 However, this is generally not the case in dreaming, as individuals tend to take their dream scenes to be real (i.e. they do not realize they are dreaming), suggesting differences in reality monitoring across these states <ref type="bibr" target="#b7">(Corlett, Canavan, Nahum, Appah, &amp; Morgan, 2014)</ref>. 2 Other evidence for a dissociation between dreaming and SITs comes from an intensive study examining the frequency of thinking.</p><p>In this study, the prevalence of thought was compared across waking states, sleep onset, as well as NREM and REM sleep; it was found that, upon waking, the period with the lowest frequency of reported thoughts was REM sleep <ref type="bibr" target="#b11">(Fosse et al., 2001)</ref>, which suggests a important difference in the quantity of thinking during REM. Moreover, frequency of thinking during REM was found to co-vary negatively with hallucinations, suggesting important differences in the experiential quality of waking and sleeping states, particularly with respect to the prevalence of imagery.</p><p>Although research has found both differences and similarities between SITs and nocturnal dreaming, to date, no research has rigorously compared the core phenomenological features of these two SIT states with SDTs. This study aims to address this void in existing research by indexing and comparing the core phenomenological features across these three mental states-1 Note, however, that some exceptions do exist; for instance, difficulties in reality monitoring, as in the case of psychosis, and the perky effect (see <ref type="bibr" target="#b16">Johnson &amp; Raye, 1981;</ref><ref type="bibr" target="#b29">Nanay, 2012)</ref>. 2 Here, too, some exceptions exist, as in the case of lucid dreaming, which is a state during which dreamers are aware that they are dreaming <ref type="bibr" target="#b7">(Corlett, Canavan, Nahum, Appah, &amp; Morgan, 2014)</ref>.</p><p>waking SITs, SDTs, and dreams (nocturnal SITs)-utilizing the Experience-Sampling Method (ESM). The ESM involves probing individuals to respond to questions periodically throughout several days. One of the main advantages of this method is that it allows for a more naturalistic approach to studying mental states as it captures ordinary experiences as they occur, with minimal temporal distance between the experience and the response <ref type="bibr" target="#b33">(Palmier-Claus et al., 2011)</ref>. In contrast, the vast majority of research on SITs and SDTs occurs under laboratory conditions, typically during which participants are asked to perform minimally-demanding tasks <ref type="bibr" target="#b47">(Stawarczyk et al., 2011;</ref><ref type="bibr" target="#b40">Smallwood et al., 2016)</ref>. Although a wealth of valuable information has been obtained from such research, it comes with the inevitable downside of lacking ecological validity.</p><p>Using the ESM, we sought to measure and compare key qualitative characteristics. We aimed to replicate past findings indicating that emotional valence and temporal focus differ between SDTs and SITs, while extending this research by also assessing and comparing characteristics of thoughts occurring during dreams. In addition, we assessed the following key characteristics, some of which have been studied in the context of mind wandering (e.g. <ref type="bibr" target="#b45">Sormaz, et al., 2018)</ref>, but which have yet to be cross-compared across these three states: fluidity, spontaneity (vs intentionality), novelty, meaningfulness, bizarreness, goal-directedness, and continuity (i.e. the degree to which thoughts jumped from topic to topic).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Method</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Participants.</head><p>The study was approved by the Institution Review Boards of Duke and University of California, Santa Barbara (UCSB). Participants were undergraduate students attending one of two universities; 93 participants were recruited at UCSB and 47 at Duke, for a total of 140 participants (81 females); however, 131 completed the 7-day experience sampling procedure.</p><p>Respondents mean age was 19.3. They were invited to take part in the study in exchange for course credit(s) (for more details see the Procedures section).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Probe delivery.</head><p>To capture the experiential quality of day-to-day thoughts in everyday contexts, we used a smartphone-based experience sampling method that allowed participants to respond to triggers throughout their day. A number of mobile based apps are now available to researchers conducting ESM-based research. In this study, MetricWire (<ref type="url" target="https://metricwire.com/">https://metricwire.com/</ref>), a Smartphone app designed specifically for research, was employed to trigger participants to respond to questions, as well as to present the questions and collect responses. MetricWire was chosen due to the functionality it provides, the ease of customizing responses and trigger times, and the ability to monitor participation while keeping responders' identities anonymous.</p><p>Triggers were delivered pseudo-randomly across three time blocks per day, such that two triggers randomly occurred between the following time periods: 9am-1pm, 1pm-5pm, and 5pm-9pm. Two additional triggers occurred nightly at the fixed times of 3:00am and 5:30am. These times were chosen to maximize the likelihood that participants would be awoken directly from the REM stage of the sleep cycle as past research indicates that the highest dream recall rates occur following REM awakenings (see <ref type="bibr" target="#b31">Nielsen, 2000)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Experiential dimensions.</head><p>When triggered to respond to the survey, responders were first asked to indicate whether the thought they were just having was focused externally, on something in their environment (stimulus-dependent), or internally (stimulus-independent). Thought appraisals were then assessed across the following 10 dimensions: novelty, fluidity, meaningfulness, continuity, goal-directedness, bizarreness, spontaneity, emotionality, emotional valence, and temporal orientation (see Table <ref type="table" target="#tab_0">S1</ref> in the supplementary materials for question format and corresponding response options). For temporal orientation, we included the following response options: past, present, future, none of these. The last option was included given that past research indicates that mind wandering can be atemporal (for a discussion of this topic, see <ref type="bibr" target="#b15">Jackson, Weinstein, &amp; Balota, 2013)</ref>.</p><p>Procedure. This study used a smartphone-based app (i.e. MetricWire) to enable experience sampling across a seven-day period. Participants received eight Smartphone notifications per day, including two at night. Once notified, they were instructed that they should immediately respond to the surveys by opening the MetricWire app on their phones. Here, they would be asked to reflect on their conscious experience (within the five-second window before being prompted) and judge whether they were having a thought that was internally or externally directed. A series of 10 questions followed, which aimed to capture the qualitative dimensions of their experience.</p><p>To ensure comprehension of the study requirements, participants came into the lab to receive an in-depth training procedure prior to the seven-day experience-sampling procedure. Instructions were explained in detail, both verbally and in written form, after which participants completed a comprehension check that tested them on basic information about the study (e.g. how many probes they would respond to per day). After each question, a subsequent screen appeared informing participants whether they were correct or incorrect in their given response, and the correct answer was reiterated. Participants then completed a practice trial of the probe items. This procedure ensured that every step of the study and each question item were correctly understood. Lastly, researchers had participants set two recurring alarms on their phones for 3:00am and 5:30am. This was to ensure that participants would be awoken from sleep to answer the two nightly probes.</p><p>SONA credits were assigned based on percentage of overall participation. All participants received a fixed one credit for attending the in-lab training session. If, after the seven-day period, participants completed 50%-80% or ≥ 80% of the surveys, they received an additional one or two credits, respectively.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Coding of the variables.</head><p>Eight of the ten items (dependent variables) are binary and two are multicategorical (refer to Table <ref type="table" target="#tab_0">S1</ref> for response options to each of the ten questions). Of the eight binary variables, the following seven have Yes/No response options: meaningfulness, fluidity, topical shifts, goal-directedness, bizarreness, and emotionality. For these items, Yes and No response options were coded as 1 and 0, respectively. The last binary variable measures spontaneity of the thoughts and has two response options: thoughts (a) were engaged deliberately, with intention, or (b) came to mind spontaneously, out of nowhere. For this item, the latter response option was coded 1 (e.g. if thoughts were spontaneous) and the former response option was coded as 0 (e.g. if thoughts were deliberate). Therefore, in further analysis, this variable can be regarded as the proportion of responses for which the thought was classified as spontaneous (rather than deliberate).</p><p>The items assessing temporal orientation and emotional valence have multi-categorical response options. The response options for temporal orientation (past, present, future, none of these) were separated into 4 distinct variables. The resulting variable is binary for each sub-dimension; for example, the past variable is coded 1 if the thought was about the past and 0 for all other responses.</p><p>A similar procedure was completed for emotional valence (positive, neutral, negative) such that three binary variables were produced.</p><p>Mental states were coded based on two criteria. For the daily probes, if participants responded that the thought was internally generated/directed, then it was classified as a stimulus independent thought (SIT, henceforth). Alternatively, if the thought was externally triggered/directed, then it was classified as a stimulus-dependent thought (SDT). Responses to nightly probes (i.e. occurring at 3:00am and 5:30am) were classified as dreaming thoughts (note by definition, dreams cannot be stimulus-dependent). As described below, in order to obtain comparisons between these mental states all models were run twice, once with SITs as the reference group and again with SDTs as the reference group.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>Analyses of these data were intended to answer the question of whether differences exist in the phenomenological characteristics of waking SITs, SDTs, and thoughts that occur while dreaming.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Descriptive Statistics.</head><p>Descriptive statistics (mean, confidence interval, skewness and kurtosis) for each thought dimension were calculated and are presented in Table <ref type="table" target="#tab_0">1</ref>. Given that all variables were binary, the means for each of the variables (except spontaneity) refers to the frequency of affirmative ("Yes") responses and the 95% CI (i.e., 95% confidence interval) refers to the spread around each mean. For the spontaneity variable, the mean refers to the frequency of responses for which the spontaneous response option (compared to deliberate/intentional response option) was chosen. See Figure <ref type="figure" target="#fig_0">1</ref> for a graphical representation of the frequency of occurrence for each thought dimension across the three mental states.</p><p>SDTs were the most commonly sampled mental state, followed by SITs, and then dreaming. Of all the probes, 53.6% were classified as SDTs (2372 samples), 29.3% were classified as SITs (1296 samples), and 17.2% were dreams (761 samples). Including only the daytime probes, 64.7% were SDTs and 35.3% were SITs. For daytime probes, across the whole sample the average response rate was 66.2% (SD= 25.3), and for nightly probes it was 41.2% (SD= 32.9). Overall, the average experience sampling response rate was 59.9% (SD = 24.3). By participant, the average response rate for the daytime probes was M = 27.9, SD = 9.9 (66.4%; 42 total daytime probes over the seven days) and for the nighttime probes was M = 5.9, SD = 4.3 (42.1%; 14 total nighttime probes over the seven days). See Supplementary Figures <ref type="figure">S4-S6</ref> for further information on compliance and response rates. Note, 16 participants did not respond to any night probes and, consequently, could not contribute to analyses comparing daytime responses to nighttime responses; however, their data were included in the analyses of daytime reports. Furthermore, there was a significant decrease in response rate across the 7 days for both day and nighttime probes (see S6). </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Multi-level binary logistic regression models.</head><p>ESM data have a hierarchical structure; therefore, multi-level models were used to account for within-subject variation and missing data across participants. To test whether any of the thought dimensions differed between mental states (i.e.</p><p>SITs, dreams, and SDTs), separate multi-level binary logistic regression models were run.</p><p>Items with yes/no responses were modeled in multi-level binary logistic regression models that examined the odds of participants responding "Yes" (coded as 1) over the probability that they responded "No" (coded as 0) to the questions assessing thought dimensions (e.g. "My thoughts were novel"). Each binary item was entered as the dependent variable and mental states as the independent variable in separate models. Mental states were coded as 0=SITs, 1=dreaming, and 2=SDT, making SITs the reference group. In order to produce all three contrasts between the mental groups, the models were run a second time with SDT as the reference group (note, this analysis also produces one redundant contrast which is not further discussed). This procedure was repeated for the following variables that had Yes/No response options: novelty, fluidity, meaningfulness, topical shifts, goal-directedness, bizarreness, and emotionality.</p><p>The output of the logistic regression is a conditional probability term indicating the likelihood of that the outcome variable is equal to one, or in this case "Yes". The results of these analyses are summarized in Table <ref type="table" target="#tab_1">2</ref> and are discussed in the following subsections. Note the intercepts for these analyses can be found in supplementary materials S2.</p><p>Note that, given the multiple comparisons performed in this study, we discuss significance using a Bonferroni-adjusted p-value. Fifteen phenomenological characteristics were measured in this study; thus, we use the adjusted p-value of p = 0.003 (i.e., .05/15).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Novelty.</head><p>As seen in Table <ref type="table" target="#tab_1">2</ref>, the probability of responding "Yes" to the question of novelty was greater for dreams compared with both SITs (β=.63, p&lt;.001) and SDTs (β=.41, p&lt;.001). The odds ratio for dreams compared with SITs and SDTs was 1.9 and 1.5, respectively. This term is the odds that novelty is present (i.e. novelty = 1) divided by the odds that it is not (i.e. novelty =0) for reports of dreaming vs SITs, and dreaming vs SDTs. Converting odds to probability uses the following formula: odds/(1+odds). Using this formula, an odds value of 1.9 indicates that it is 66% more probable that dreams are classified as novel compared with SITs, and 60% more likely that dreams are classified as novel compared with SDTs. The odds of responding "Yes" to the novelty item was also significantly higher for SDTs compared to SITs. SDTs were not significantly more likely to be classified as novel compared to SITs at the Bonferroni-corrected level (β= 22, p=.011). Fluidity. The probability of responding "Yes" to the question of fluidity (i.e. "My thoughts were freely moving") was greater for dreams compared with SDTs (β=.79, p&lt;.001) as well as SITs compared with SDTs (β=.63, p&lt;.001). There was no significant difference in fluidity between dreams and SITs (β=.16, p=.17).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Meaningfulness</head><p>The probability of responding "Yes" to the question of meaningfulness (i.e. "The content of my thoughts was important and meaningful to me") was greater in SITs when compared with both dreams (β=-.37, p&lt;.001) and SDTs (β=-.43, p&lt;.001). There was no significant difference in meaningfulness between dreams and SDTs (β=.056, p=.56).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Topical Shifts.</head><p>The probability of responding "Yes" to the question of topical shifts (i.e. "My thoughts were jumping from topic to topic") was greater in SITs when compared with SDTs (β=-.39, p&lt;.001) and greater in dreams compared to SDTs (β=.31, p=.001). There was no significant difference in the experience of topical shifts between SITs and dreams (β=-.074, p=.47) Goal-directedness. The probability of responding "Yes" to the question of goal-directedness (i.e.</p><p>"My thoughts were focused on uncompleted personal goals") was greater in SITs when compared with both SDTs (β=-.35, p&lt;.001) and dreams (β=-.43, p&lt;.001). There was no significant difference in the goal-directedness of thoughts occurring in SDTs and dreaming (β=-.077, p=.46).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Bizarreness.</head><p>The probability of responding "Yes" to the question of bizarreness (i.e. "My thoughts were bizarre and unusual") was numerically, though not significantly, greater in SITs when compared with SDTs (β=-.22, p=.056). Dreams, as expected, were significantly more likely to be considered bizarre compared with both SITs (β=.55, p&lt;.001) and SDTs (β=.77, p&lt;.001).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Spontaneity.</head><p>The probability of choosing the response option indicating the thought was spontaneous versus deliberate (i.e. "My thoughts [were engaged deliberately, with intention | came to mind spontaneously, out of nowhere]") was greater in dreams when compared with SITs (β=.74, p&lt;.001) and SDTs (β=1.48, p&lt;.001). Moreover, SITs were more likely to be considered spontaneous compared to SDTs (β=-.75, p&lt;.001).</p><p>Emotionality. The probability of indicating the thought was emotional (i.e. "My thoughts were emotional") was significantly greater in SITs when compared with both SDTs (β=-.81, p&lt;.001) and numerically, though not significantly, greater for dreams (β=-.26, p=.017). Dreams were significantly more likely to be considered emotional than SDTs (β=.55, p&lt;.001). </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Temporal Orientation.</head><p>Four separate models were run with the levels of temporal orientation (past, present, future, and atemporal) serving as separate dependent variables. As seen in Table <ref type="table" target="#tab_2">3</ref>, SITs were more likely to be about the past compared to SDTs (β=-.54, p&lt;.001) and dreams (β=-.54, p=.004); note, however, that the latter comparison is not significant at the Bonferroni-correct level. There was no difference between SDTs and dreams (β=.002, p=.99). SDTs were more likely to be focused on the present compared to SITs (β=1.1, p&lt;.001) and dreams (β=-1.0, p&lt;.001). There was no difference in the likelihood of present-focused thoughts between dreams and SITs (β=.11, p=.26). SITs were also more likely to be about the future than both SDTs (β=-.98, p&lt;.001) and dreams (β=-.30, p=.007); however, dreams were also more likely to be about the future compared to SDTs (β=.68, p&lt;.001). Thoughts could also be considered atemporal. Here we found that SITs are classified as atemporal more than SDTs (β=-.66, p&lt;.001), but dreams are more frequently considered atemporal than both SITs (β=.68, p&lt;.001) and SDTs (β=1.3, p&lt;.001). </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Emotional Valence.</head><p>Three separate models were run with the levels of emotional valence (positive, neutral, negative) serving as the separate dependent variables. As seen in Table <ref type="table" target="#tab_3">4</ref>, SITs were more likely to be positively valenced than SDTs (β=-.26, p=.002) and dreams (β=-.58, p&lt;.001). SDTs were more likely to be positive than dreams (β=-.32, p=.002). However, SITs were also more likely to be negatively valenced compared with SDTs (β=-.80 p&lt;.001), and similarly dreams were more likely to be negatively valenced compared to SDTs (β=.66, p&lt;.001). No significant difference in the likelihood of negative valence between SITs and dreams (β=-.14, p=.21). SDTs were more likely to be considered emotionally neutral than SITs (β=.75, p&lt;.001) but not dreams (β=-.19, p=.034). However dreams were more likely to be considered neutral than SITs (β=.56, p&lt;.001). This suggests SITs tend to be more emotional (both in the negative and positive valence) than SDTs. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>SITs make up a large percentage of waking thoughts, but their defining features and the extent to which those features overlap with SDTs remains poorly understood. In this study, we compared the content of two types of SIT (dreams and waking SITs) with the content of SDTs. To our knowledge, this is the first attempt to cross-examine these three mental states across a broad range of phenomenological qualities. We aimed to explore the ways in which these three mental states differ, and whether dreams and waking SITs show continuity in their experiential qualities. Results generally indicated distinct phenomenological characteristics among the three mental states.</p><p>Significant differences between at least two of the three mental states were found in every measured variable. These findings speak to the richness of the experience-sampling approach in its ability to effectively capture distinct mental states as they occur in real-life contexts throughout the day (and night). Furthermore, SDTs and SITs significantly differed in their subjective qualities in a majority of cases, highlighting the importance of distinguishing between internal and external forms of attention in future research.</p><p>In addition to contributing to our understanding of the similarities and differences between SITs and SDTs, results of the present study shed some light on what's been referred to as the continuity hypothesis of waking and sleep mentation <ref type="bibr" target="#b9">(Domhoff, 1996</ref><ref type="bibr" target="#b10">(Domhoff, , 2003;;</ref><ref type="bibr" target="#b35">Raichle, 2009;</ref><ref type="bibr" target="#b51">Wamsley &amp; Stickgold, 2010;</ref><ref type="bibr" target="#b6">Christoff et al., 2011</ref><ref type="bibr" target="#b12">, Fox et al., 2013;</ref><ref type="bibr" target="#b13">Graveline &amp; Wamsley, 2015;</ref><ref type="bibr" target="#b34">Occhionero &amp; Cicogna, 2016;</ref><ref type="bibr" target="#b19">Levin &amp; Young, 2002;</ref><ref type="bibr" target="#b0">Andrillon et al., 2019)</ref>. According to this hypothesis, the issues, concerns, and goals that preoccupy spontaneous waking thoughts (e.g. SITs) continue into the dream state. Additionally, similar functions and underlying mechanisms are thought to be shared between these states <ref type="bibr" target="#b6">(Christoff et al., 2011)</ref>. Given that many aspects of SITs are thought to be shared with dreams, dreams are assumed to be more similar to SITs than SDTs.</p><p>Although the continuity hypothesis is straightforward, predictions about the expected degree of similarity in the phenomenology of these states is less clear. Whereas some suggest it is likely that there exist no sharp divisions between the phenomenology of waking SITs and dream mentation <ref type="bibr" target="#b18">(Klinger, 2013)</ref>, others suggest that spontaneous waking thoughts (such as SITs) are phenomenologically distinct, but are an intermediary between sleep and goal-directed thoughts in their degree of cognitive control <ref type="bibr" target="#b6">(Christoff et al., 2011)</ref>. Certain phenomenal characteristics have indeed been shown to increase in intensity moving from goal-directed thought to spontaneous thought (typical of SITs) to dream mentation <ref type="bibr" target="#b12">(Fox et al., 2013)</ref>. As such, it seems plausible that the phenomenology of SITs may be intermediate between dreams and SDTs. However, our results indicate a more complicated picture.</p><p>We found that overlap exists in the phenomenological quality of SITs and dreams for several of the characteristics. For instance, waking SITs and dreams did not differ in their likelihood of being classified as temporally present-focused (note, both had a lower likelihood than SDTs), negatively valenced, fluid, nor did they differ in the extent to which they comprise topical shifts. For these dimensions, there is an indication that the phenomenology of dreams and waking SITs are similar, although not necessarily continuous (i.e. ranging in degree). However, in some cases, we found a continuously increasing likelihood of experiencing certain phenomenological characteristics as we moved from dreams to waking SITs to SDTs. This was the case for spontaneity and atemporality (thoughts classified as atemporal rather than past, present, or future focused). There was a significantly greater likelihood of dreams being classified as spontaneous and atemporal as compared to SITs, while SITs were also significantly more likely to be classified as such compared with SDTs.</p><p>The other measured characteristics, however, showed a dissimilar pattern, which does not appear to support a continuity hypothesis. At times dreams differed from both SITs and SDTs, as in the case for bizarreness; dreams were more likely to be bizarre than both SDTs and SITs, and the latter two did not differ in likelihood. At other times, dreams were intermediary between SITs and SDTs, such as in the case of meaningfulness; SITs were most commonly classified as meaningful, followed by dreams, and then SDTs. At other times, no differences were found between SDTs and dreams, as in the case of goal-directedness, when SITs were more likely to be identified as more goal-directed than both dreams and SDTs. Therefore, when mind wandering is defined as stimulusindependent thought, we find mixed support for a continuum hypothesis suggesting that the phenomenology of SITs is intermediate between dream mentation and SDTs.</p><p>Turning our focus to each thought dimension, we found an interesting pattern of results. In terms of temporal orientation, SDTs were more likely to be about the present moment than both dreams and SITs, as is to be expected as these thoughts are generally assumed to be directed at the here and now. Consistent with past research, both SITs and dreams were more likely to be about the future compared to SDTs <ref type="bibr" target="#b24">(Mason, Bar, &amp; Macrae, 2009)</ref>. This aligns with past views that SITs and dreams may play a role in anticipating and planning the future <ref type="bibr">(Baird et al, Smallwood, Schooler, Turk, Cunningham, Burns, &amp; Macrae, 2011;</ref><ref type="bibr" target="#b8">D'Argembeau, Renaud, &amp; Van der Linden, 2011;</ref><ref type="bibr" target="#b47">Stawarczyk et al., 2011;</ref><ref type="bibr" target="#b26">Macduffie &amp; George, 2010)</ref>. However, SITs were also more likely to be about the past when compared to SDTs. One possibility is that thinking of the past (which permits people to imagine what could have been done differently) allows individuals to prepare and respond more effectively to similar future events. This is supported by research indicating that mind wandering recruits memory-related regions <ref type="bibr" target="#b12">(Fox et al., 2013)</ref> and that memories serve to simulate, and make predictions about, the future <ref type="bibr" target="#b2">(Bar, 2009;</ref><ref type="bibr" target="#b36">Schacter, Addis, Buckner, 2008)</ref>.</p><p>Dreams were also most likely to be considered atemporal compared to both SITs and SDTs, perhaps indicating an interesting distinction in the phenomenology of dream versus waking mentation.</p><p>Our results support past theories suggesting that a key function of waking thoughts may be to solve problems in order to meet future goals <ref type="bibr" target="#b1">(Baird, Smallwood, &amp; Schooler, 2011;</ref><ref type="bibr">Turnbull et al., 2019)</ref>. Indeed, we found that SITs were more likely to be goal-oriented when compared to both SDTs and dreams. One important reason for thinking about the future may be to simulate situations that make it more likely that one will reach one's future goals <ref type="bibr" target="#b41">(Smallwood &amp; Schooler, 2006)</ref>.</p><p>This may also explain why, on average, SITs were rated as being significantly more meaningful than both SDTs and dreams.</p><p>SITs were less likely to be considered novel than dreams, perhaps indicating the presence of repetitive thought content. Given the temporal orientation of these thoughts, such content may include memories or the attainment of future goals. Dreams tended to be the most novel and bizarre, indicating that while both dreams and SITs may function to simulate the future, they may do so in different ways. Dreams allow less-constrained simulations by deactivating brain areas responsible for limiting thoughts to the logical, familiar, or relevant and priming associative networks <ref type="bibr" target="#b5">(Cai, Mednick, Harrison, Kanady, &amp; Mednick, 2009)</ref>. Thus, simulations of possible future concerns or goals contain more original, even bizarre, elements and increase the possibility of novel associations <ref type="bibr" target="#b20">(Lewis, Knoblich, &amp; Poe, 2018)</ref>. Put differently, "dreams are simply thought in a different biochemical state" <ref type="bibr">(Barrett, 2015, p. 91)</ref>: a state that provides a novel orientation toward the same ideas, concerns, or goals that make up waking thought. This is supported by research indicating that REM sleep can promote problem-solving and creative insight <ref type="bibr" target="#b50">(Wagner, Gais, Haider, Verleger, &amp; Born, 2004)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Limitations and Future Directions.</head><p>We should be very cautious generalizing the present findings to other forms of mind wandering, such as task-unrelated thoughts (TUTs), given that, in this study, mind wandering was defined only by stimulus-independence. Some evidence suggests that differences in phenomenological characteristics may exist between types of mind wandering (e.g.</p><p>between future-oriented versus non-future-oriented mind wandering; <ref type="bibr" target="#b46">Stawarczyk, Cassol, &amp; D'Argembeau, 2013)</ref>. Therefore, other types of mind wandering (e.g., task-unrelated thought or unintentional thought) should be examined in future research, while including a broad range of phenomenal characteristics, to determine whether support for the continuum model would appear when measuring other varieties of mind wandering.</p><p>In this study, dreams were categorized as stimulus-dependent thoughts, given that the definition of stimulus-dependence precludes dreams. Nevertheless, individuals may have the sense that some of the thoughts that occur during dreams are stimulus-dependent, given that the dream is generally mistaken as a real, objective reality by the dreamer <ref type="bibr" target="#b32">(Nir &amp; Tononi, 2010)</ref>. Future research should therefore explore this possibility and determine whether thoughts classified by dreamers as stimulus-dependent share some of the phenomenological characteristics of waking SDTs.</p><p>This study differs from many previous studies in that the measures were taken during everyday life, rather than when performing minimally demanding tasks, as in the more commonly used laboratory based paradigms. Although this is a more ecologically valid method of measuring mental states, the current study sample consisted wholly of undergraduate university students.</p><p>Given that past research has found differences in certain qualities of mind wandering as a function of demographic factors, such as age (e.g. <ref type="bibr">Maillet et al., 2018)</ref>, this research should be replicated using more heterogeneous populations.</p><p>Also noteworthy is that, as in previous work using ESM (e.g. <ref type="bibr">Maillet et al., 2018)</ref>, there existed a considerable decline in the number of responses across participants over the course of the 7-day sampling procedure, as well as a wide range of variability in response rates between participants (see Supplementary Figures <ref type="figure">S4-5</ref>). It is possible that a systematic relationship exists between the qualitative aspects of thinking and the propensity to respond to the probes. This may be especially true for the night probes; for instance, participants who have interesting or bizarre dreams may be more motivated to report them. Indeed, past research indicates that dream report frequency correlates to interest in dreams <ref type="bibr" target="#b4">(Beaulieu-Prevost and Zadra, 2007)</ref>.</p><p>With respect to future directions, future research on the topic would seemingly benefit from the inclusion of individual-difference measures. Indeed, past work indicates that individual differences in the connectivity of the default mode network-which is active during mind wandering-may be related to differences in occurrence and qualitative aspects of individual's spontaneous thoughts <ref type="bibr" target="#b40">(Smallwood et al., 2016;</ref><ref type="bibr" target="#b49">Turnbull, Wang, Schooler, Jefferies, Margulies, &amp; Smallwood, 2019;</ref><ref type="bibr" target="#b14">Ho et al., 2019)</ref>. Furthermore, there may exist a relationship between certain personality characteristics and compliance in responding to probes or response style; for instance, intolerance to ambiguity has been found to predict extreme responding, or the tendency to over-use the endpoints of a Likert scale <ref type="bibr" target="#b30">(Naemi, Beal &amp; Payne, 2009.</ref> Although our probes used dichotomous response options, the style or rate of responding may be affected by these variables. Future research should examine these possibilities.</p><p>Finally, in our study, we did not include additional measures to determine the impact that responding had on participants. It is possible, however, that waking up to respond to the nighttime probes significantly affected sleep quality or the phenomenological qualities of dreams or waking thoughts. Given that previous work has found a link between sleep disturbance and mind wandering (Marcusson-Clavertz, West, Kjell, &amp; Somer, 2019), it will be important for future iterations of this study to examine and, if possible, protect against, this possibility.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Concluding remarks.</head><p>This study used an in-depth, seven-day experience sampling procedure to explore differences in the phenomenological characteristics of different types of thought. Our</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 :</head><label>1</label><figDesc>Figure 1: Graphical representation of the frequencies (in percentages) of occurrence of each thought dimension across the three mental states.</figDesc><graphic coords="13,72.00,72.00,467.95,329.35" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 :</head><label>1</label><figDesc>Summary statistics for the thought dimensions across all mental states</figDesc><table><row><cell></cell><cell>SDTs</cell><cell></cell><cell></cell><cell>Dreaming</cell><cell></cell><cell></cell><cell>SITs</cell><cell></cell></row><row><cell>Thought</cell><cell>Mean CI</cell><cell>Skew/</cell><cell>Mean</cell><cell>CI</cell><cell>Skew/</cell><cell>Mean</cell><cell>CI</cell><cell>Skew/</cell></row><row><cell>Dimension</cell><cell></cell><cell>kurtosis</cell><cell></cell><cell></cell><cell>kurtosis</cell><cell></cell><cell></cell><cell>kurtosis</cell></row><row><cell>Novelty</cell><cell cols="2">35.2% [.33-.37] 0.62,</cell><cell>45.2%</cell><cell cols="2">[.41-.49] 0.19,</cell><cell>33.7%</cell><cell>[.31-.36]</cell><cell>0.69,</cell></row><row><cell></cell><cell></cell><cell>-1.6</cell><cell></cell><cell></cell><cell>-2.0</cell><cell></cell><cell></cell><cell>-1.5</cell></row><row><cell>Fluidity</cell><cell cols="2">59.6% [.58-.62] -0.39,</cell><cell>78.9%</cell><cell>[.76-.82]</cell><cell>-1.4,</cell><cell>71.6%</cell><cell>[.69-.74]</cell><cell>-0.96 ,</cell></row><row><cell></cell><cell></cell><cell>-1.9</cell><cell></cell><cell></cell><cell>.008</cell><cell></cell><cell></cell><cell>-1.1</cell></row><row><cell cols="3">Meaningfulness 38.6% [.37-.41] 0.47,</cell><cell>42.1%</cell><cell>[.38-.46]</cell><cell>0.32,</cell><cell>49.2%</cell><cell>[.46 -.52]</cell><cell>0.03,</cell></row><row><cell></cell><cell></cell><cell>-1.8</cell><cell></cell><cell></cell><cell>-2.0</cell><cell></cell><cell></cell><cell>-2.0</cell></row><row><cell>Topical shifts</cell><cell cols="2">37.9% [.36-.40] 0.50,</cell><cell>45.6%</cell><cell>[.42-.49]</cell><cell>0.18,</cell><cell>45.2%</cell><cell>[.42-.48]</cell><cell>0.19,</cell></row><row><cell></cell><cell></cell><cell>-1.8</cell><cell></cell><cell></cell><cell>-2.0</cell><cell></cell><cell></cell><cell>-2.0</cell></row><row><cell>Goal-</cell><cell cols="2">27.1% [.25-.29] 1.0,</cell><cell>27%</cell><cell>[.24-.30]</cell><cell>1.0,</cell><cell>34.5%</cell><cell>[.32-.37]</cell><cell>0.61,</cell></row><row><cell>directedness</cell><cell></cell><cell>-.94</cell><cell></cell><cell></cell><cell>-0.92</cell><cell></cell><cell></cell><cell>-1.6</cell></row><row><cell>Bizarreness</cell><cell cols="2">11.3% [.10-.13] 2.4,</cell><cell>19.8%</cell><cell>[.17-.23]</cell><cell>1.5,</cell><cell>16.4%</cell><cell>[.14-.18]</cell><cell>1.8,</cell></row><row><cell></cell><cell></cell><cell>4.0</cell><cell></cell><cell></cell><cell>0.30</cell><cell></cell><cell></cell><cell>1.3</cell></row><row><cell>Spontaneity</cell><cell cols="2">31.6% [.29-.34] 0.79,</cell><cell>65.0%</cell><cell>[.62-.68]</cell><cell>-0.63,</cell><cell>50.0%</cell><cell>[.47-.52]</cell><cell>0.02,</cell></row><row><cell></cell><cell></cell><cell>-1.4</cell><cell></cell><cell></cell><cell>-1.6</cell><cell></cell><cell></cell><cell>-2.003</cell></row></table><note><p>Note: CI denotes confidence interval, skew = skewness.</p></note></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2 .</head><label>2</label><figDesc>Multiple multi-level binary logistic regression models for each DV.</figDesc><table><row><cell cols="2">Dependent variable Levels of IV</cell><cell>β (SE)</cell><cell>Odds ratio [95% CI]</cell></row><row><cell>Novelty</cell><cell>SDT (ref. SITs)</cell><cell>.22 † (.09)</cell><cell>1.2 [1.1, 1.5]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>.63*(.11)</cell><cell>1.9 [1.5, 2.3]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>.41*(.10)</cell><cell>1.5 [1.2, 1.8]</cell></row><row><cell>Fluidity</cell><cell>SDT (ref. SITs)</cell><cell>-.63*(.09)</cell><cell>.53 [.45, .63]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>.16(.12)</cell><cell>1.2 [.94, 1.5]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>.79*(.10)</cell><cell>2.2 [1.8, 2.7]</cell></row><row><cell>Meaningfulness</cell><cell>SDT (ref. SITs)</cell><cell>-.43*(.08)</cell><cell>.65 [.56, .76]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>-.37*(.10)</cell><cell>.69 [.56, .85]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>.056(.09)</cell><cell>1.1 [.88, 1.3]</cell></row><row><cell>Topical Shifts</cell><cell>SDT (ref. SITs)</cell><cell>-.39*(.08)</cell><cell>.68 [.58, .79]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>-.074(.10)</cell><cell>.93 [.76, 1.1]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>.31*(.09)</cell><cell>1.4 [1.1, 1.6]</cell></row><row><cell cols="2">Goal-directedness SDT (ref. SITs)</cell><cell>-.35*(.08)</cell><cell>.70 [.60, .83]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>-.43*(.11)</cell><cell>.65 [.52, .81]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>-.077(.10)</cell><cell>.93 [.76, 1.1]</cell></row><row><cell>Bizarreness</cell><cell>SDT (ref. SITs)</cell><cell>-.22(.12)</cell><cell>.80 [.64, 1.0]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>.55*(.14)</cell><cell>1.7 [1.3, 2.3]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>.77*(.13)</cell><cell>2.2 [1.7, 2.8]</cell></row><row><cell>Spontaneity</cell><cell>SDT (ref. SITs)</cell><cell>-.75*(.076)</cell><cell>.48 [.39, .58]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>.74*(.10)</cell><cell>2.1 [1.8, 2.4]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>1.48*(.093)</cell><cell>.23 [.19, .27]</cell></row><row><cell>Emotionality</cell><cell>SDT (ref. SITs)</cell><cell>-.81*(.09)</cell><cell>.44[.38, .53]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>-.26 †(.11)</cell><cell>.77 [.63, .96]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>.55*(.10)</cell><cell>1.7 [1.4, 2.1]</cell></row><row><cell cols="4">SE denotes standard error; CI denotes confidence interval. SDT denotes stimulus dependent thought, SITs denotes</cell></row><row><cell cols="4">stimulus-independent thoughts, *p &lt; 0.003.  † indicates significance at the standard p-value level (p&lt;0.05), but not at</cell></row><row><cell cols="2">the bonferroni-corrected level.</cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3 :</head><label>3</label><figDesc>Multi-level binary logistic regression models for each dimension of temporal orientation.</figDesc><table><row><cell>Dependent variable</cell><cell>Levels of IV</cell><cell>β (SE)</cell><cell>Odds ratio [95% CI]</cell></row><row><cell>Past</cell><cell>SDT (ref. SITs)</cell><cell>-.54*(.13)</cell><cell>.58 [.45, .76]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>-.54 † (.18)</cell><cell>.58 [.41, .83]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>-.002(.18)</cell><cell>.10 [.70, 1.4]</cell></row><row><cell>Present</cell><cell>SDT (ref. SITs)</cell><cell>1.1*(.08)</cell><cell>3.1 [2.7, 3.6]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>.11(.10)</cell><cell>1.1 [.91, 1.3]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>-1.0*(.11)</cell><cell>2.0 [1.6, 2.4]</cell></row><row><cell>Future</cell><cell>SDT (ref. SITs)</cell><cell>-.98*(.09)</cell><cell>.38[.33, .49]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>-.30 † (.11)</cell><cell>.74 [.59, .91]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>.68*(.11)</cell><cell>2.0 [1.6, 2.4]</cell></row><row><cell>Atemporal</cell><cell>SDT (ref. SITs)</cell><cell>-.66*(.13)</cell><cell>.52 [.41, .67]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>.68*(.14)</cell><cell>2.0 [1.5, 2.6]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>1.3*(.14)</cell><cell>3.8 [2.9, 5.0]</cell></row><row><cell cols="4">SE denotes standard error; CI denotes confidence interval. SDT denotes stimulus dependent thought, SITs</cell></row><row><cell cols="4">denotes stimulus independent thoughts, *p&lt; 0.003.  † indicates significance at the standard p-value level (p&lt;0.05),</cell></row><row><cell cols="2">but not at the bonferroni-corrected level.</cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 4 :</head><label>4</label><figDesc>Multi-level binary logistic regression models for each dimension of emotional valence.</figDesc><table><row><cell>Dependent variable</cell><cell>Levels of IV</cell><cell>β (SE)</cell><cell>Odds ratio [95% CI]</cell></row><row><cell>Positive</cell><cell>SDT (ref. SITs)</cell><cell>-.26*(.08)</cell><cell>.78 [.66, .91]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>-.58*(.11)</cell><cell>.56 [.45, .70]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>-.32*(.11)</cell><cell>.73 [.59, .89]</cell></row><row><cell>Neutral</cell><cell>SDT (ref. SITs)</cell><cell>.75*(.08)</cell><cell>2.1 [1.8, 2.5]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>.56*(.10)</cell><cell>1.8 [1.4, 2.1]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>-.19 †(.09)</cell><cell>.82 [.69, .97]</cell></row><row><cell>Negative</cell><cell>SDT (ref. SITs)</cell><cell>-.80*(.09)</cell><cell>.45 [.37, .54]</cell></row><row><cell></cell><cell>Dreaming (ref. SITs)</cell><cell>-.14(.11)</cell><cell>.87 [.69, 1.1]</cell></row><row><cell></cell><cell>Dreaming (ref. SDT)</cell><cell>.66*(.11)</cell><cell>1.9 [1.6, 2.4]</cell></row><row><cell cols="4">SE denotes standard error; CI denotes confidence interval. SDT denotes stimulus dependent thought, SITs</cell></row><row><cell cols="4">denotes stimulus independent thoughts. *p&lt; 0.003.  † indicates significance at the standard p-value level (p&lt;0.05),</cell></row><row><cell cols="2">but not at the bonferroni-corrected level.</cell><cell></cell><cell></cell></row></table></figure>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>findings suggest mixed support for a continuum model of dream mentation and waking thoughts.</p><p>We have robust evidence, however, supporting distinct phenomenological characteristics between SDTs versus SITs. For this reason, it is important for future work on the topic of mind wandering to separately examine these two types of thought. The current study opens up many possible future directions to further explore the content, context, and phenomenology of various types of thought.</p></div>
+			</div>
+
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Data availability: Data for this study and syntax used to analyze the data are publicly available at the following osf registry <ref type="url" target="https://osf.io/zjtrk/">https://osf.io/zjtrk/</ref>.</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Does the mind wander when the brain takes a break? Local sleep in wakefulness, attentional lapses and mind-wandering</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Andrillon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Windt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Silk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Drummond</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bellgrove</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Tsuchiya</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="page">949</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Back to the future: autobiographical planning and the functionality of mind-wandering</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Baird</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Smallwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Schooler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and cognition</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1604" to="1611" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">The proactive brain: memory for predictions</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bar</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Philosophical Transactions of the Royal Society B: Biological Sciences</title>
+		<imprint>
+			<biblScope unit="volume">364</biblScope>
+			<biblScope unit="issue">1521</biblScope>
+			<biblScope unit="page">1235</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Dreams: Thinking in a different biochemical state</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Barrett</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Dream Research</title>
+		<imprint>
+			<publisher>Routledge</publisher>
+			<date type="published" when="2015">2015</date>
+			<biblScope unit="page" from="94" to="108" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Absorption, psychological boundaries and attitude towards dreams as correlates of dream recall: two decades of research seen through a metaanalysis</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Beaulieu-Prevost</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Zadra</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Sleep Research</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="51" to="59" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">REM, not incubation, improves creativity by priming associative networks</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Cai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Mednick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Harrison</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">C</forename><surname>Kanady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Mednick</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proceedings of the National Academy of Sciences</title>
+		<imprint>
+			<biblScope unit="volume">106</biblScope>
+			<biblScope unit="issue">25</biblScope>
+			<biblScope unit="page" from="10130" to="10134" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The role of spontaneous thought in human cognition</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Christoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gordon</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Smith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Neuroscience of decision making</title>
+		<imprint>
+			<publisher>Psychology Press</publisher>
+			<date type="published" when="2011">2011</date>
+			<biblScope unit="page" from="271" to="296" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Dreams, reality and memory: confabulations in lucid dreamers implicate reality-monitoring dysfunction in dream consciousness</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Corlett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">V</forename><surname>Canavan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Nahum</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Appah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">T</forename><surname>Morgan</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cognitive neuropsychiatry</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="540" to="553" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Frequency, characteristics and functions of future-oriented thoughts in daily life</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>D'argembeau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Renaud</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Van Der Linden</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Applied Cognitive Psychology</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="96" to="103" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The Continuity between Dreams and Waking Life in Individuals and Groups</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Domhoff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Finding Meaning in Dreams</title>
+		<meeting><address><addrLine>Boston, MA</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="1996">1996</date>
+			<biblScope unit="page" from="153" to="190" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<monogr>
+		<title level="m" type="main">The scientific study of dreams: Neural networks, cognitive development, and content analysis</title>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Domhoff</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2003">2003</date>
+			<publisher>American Psychological Association</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Brain-mind states: reciprocal variation in thoughts and hallucinations</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Fosse</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Stickgold</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Hobson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="30" to="36" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Dreaming as mind wandering: evidence from functional neuroimaging and first-person content reports</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Fox</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Nijeboer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Solomonova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Domhoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Christoff</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in human neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="page">412</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Dreaming and waking cognition</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">M</forename><surname>Graveline</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Wamsley</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Translational Issues in Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="97" to="105" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Individual variation in patterns of task focused, and detailed, thought are uniquely associated within the architecture of the medial temporal lobe</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S P</forename><surname>Ho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Vatansever</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Margulies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bernhardt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Jefferies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Smallwood</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="page">116045</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Can mind-wandering be timeless? Atemporal focus and aging in mind-wandering paradigms</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Jackson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Weinstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">A</forename><surname>Balota</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in psychology</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">742</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Reality monitoring</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Raye</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Review</title>
+		<imprint>
+			<biblScope unit="volume">88</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="67" to="85" />
+			<date type="published" when="1981">1981</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">State-dependent thinking: A comparison of waking and dreaming thought</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kahn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Hobson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and cognition</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="429" to="438" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Goal commitments and the content of thoughts and dreams: Basic principles</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Klinger</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in psychology</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">415</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">The relation of waking fantasy to dreaming</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Levin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Young</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Imagination, Cognition and Personality</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="201" to="219" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">How memory replay in sleep boosts creative problem-solving</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Lewis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Knoblich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Poe</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends in cognitive sciences</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="491" to="503" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Mind-wandering content differentially translates from lab to daily life and relates to subjective stress experience</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Linz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Pauly</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Smallwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Engert</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Research</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="11" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Age-related differences in mind-wandering in daily life</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Maillet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Beaty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Jordano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Touron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Adnan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Silvia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">R</forename><surname>Kwapil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Turner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Spreng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Kane</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychology and Aging</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="643" to="653" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">A daily diary study on maladaptive daydreaming, mind wandering, and sleep disturbances: Examining within-person and between-persons relations</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Marcusson-Clavertz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>West</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">N</forename><surname>Kjell</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Somer</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PloS one</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Exploring the past and impending future in the here and now: Mind-wandering in the default state</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Mason</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">N</forename><surname>Macrae</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Cognitive Science Compendium</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="page" from="143" to="162" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Wandering minds: the default network and stimulus-independent thought</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">F</forename><surname>Mason</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">I</forename><surname>Norton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Van Horn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Wegner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">T</forename><surname>Grafton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">N</forename><surname>Macrae</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Science</title>
+		<imprint>
+			<biblScope unit="volume">315</biblScope>
+			<biblScope unit="issue">5810</biblScope>
+			<biblScope unit="page" from="393" to="395" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Dreams and the temporality of consciousness</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Macduffie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>George</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">American Journal of Psychology</title>
+		<imprint>
+			<biblScope unit="volume">123</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="189" to="197" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Age-related differences in mind-wandering in daily life</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Maillet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Beaty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Jordano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Touron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Silvia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">R</forename><surname>Kwapil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Turner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">N</forename><surname>Spreng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Kane</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychology and Aging</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="643" to="653" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">What&apos;s in a task? Complications in the study of the task-unrelated-thought (TUT) variety of mind wandering</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Murray</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Krasich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Schooler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Seli</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Perspectives on Psychological Science</title>
+		<imprint>
+			<biblScope unit="page" from="1" to="50" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">The philosophical implications of the Perky experiments: reply to Hopkins</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Nanay</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Analysis</title>
+		<imprint>
+			<biblScope unit="volume">72</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="439" to="443" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Personality predictors of extreme response style</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Naemi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Beal</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">C</forename><surname>Payne</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of personality</title>
+		<imprint>
+			<biblScope unit="volume">77</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="261" to="286" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">A review of mentation in REM and NREM sleep: &quot;covert&quot; REM sleep as a possible reconciliation of two opposing models</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Nielsen</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behavioral and Brain Sciences</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="851" to="866" />
+			<date type="published" when="2000">2000</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Dreaming and the brain: from phenomenology to neurophysiology</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Tononi</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends in cognitive sciences</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="88" to="100" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Experience sampling research in individuals with mental illness: reflections and guidance</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Palmier-Claus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Myin-Germeys</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Barkus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Bentley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Udachina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A E G</forename><surname>Delespaul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">W</forename><surname>Lewis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Dunn</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta Psychiatrica Scandinavica</title>
+		<imprint>
+			<biblScope unit="volume">123</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="12" to="20" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Phenomenal consciousness in dreams and in mind wandering</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Occhionero</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Cicogna</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Philosophical Psychology</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="958" to="966" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">A paradigm shift in functional brain imaging</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Raichle</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">J. Neurosci</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="page" from="12729" to="12734" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Episodic simulation of future events: concepts, data, and applications</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Schacter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Addis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">L</forename><surname>Buckner</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Ann. N. Y. Acad. Sci</title>
+		<imprint>
+			<biblScope unit="volume">1124</biblScope>
+			<biblScope unit="page" from="39" to="60" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Differential effects of age on involuntary and voluntary autobiographical memory</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Schlagman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kliegel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Schulz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Kvavilashvili</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychology and aging</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page">397</biblScope>
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Meta-awareness, perceptual decoupling and the wandering mind</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Schooler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Smallwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Christoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Handy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Reichle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Sayette</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends in cognitive sciences</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="319" to="326" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Mind-wandering as a natural kind: A family-resemblances view</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Seli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Kane</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Smallwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Schacter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Maillet</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Schooler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Smilek</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Trends in cognitive sciences</title>
+		<imprint>
+			<biblScope unit="volume">22</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="479" to="490" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">Representing representation: Integration between the temporal lobe and the posterior cingulate influences the content and form of spontaneous thought</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Smallwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Karapanagiotidis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Ruby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Medea</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>De Caso</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Konishi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Jefferies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PloS one</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">The restless mind</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Smallwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Schooler</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Bulletin</title>
+		<imprint>
+			<biblScope unit="volume">132</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="946" to="958" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><surname>Smallwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Schooler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Turk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Cunningham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Burns</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">N</forename><surname>Macrae</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Self-reflection and the temporal focus of the wandering mind</title>
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and cognition</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1120" to="1126" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Mind wandering in Chinese daily lives-an experience sampling study</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Song</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">PloS one</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">44423</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Default mode network can support the level of detail in experience during active task states</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sormaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Murphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">T</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hymers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Karapanagiotidis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Poerio</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Smallwood</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Proceedings of the National Academy of Sciences</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<biblScope unit="page" from="9318" to="9323" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Phenomenology of future-oriented mindwandering episodes</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Stawarczyk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Cassol</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>D'argembeau</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Psychology</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">425</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Mindwandering: Phenomenology and function as assessed with a novel experience sampling method</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Stawarczyk</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Majerus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Maj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Van Der Linden</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>&amp; D'argembeau</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Acta psychologica</title>
+		<imprint>
+			<biblScope unit="volume">136</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="370" to="381" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Left dorsolateral prefrontal cortex supports context-dependent prioritisation of off-task thought</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Turnbull</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">T</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Murphy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">S P</forename><surname>Ho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Sormaz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Vatansever</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Nature communications</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="10" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">The ebb and flow of attention: Between-subject variation in intrinsic connectivity and cognition associated with the dynamics of ongoing experience</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Turnbull</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">T</forename><surname>Wang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Schooler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Jefferies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Margulies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Smallwood</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">NeuroImage</title>
+		<imprint>
+			<biblScope unit="volume">185</biblScope>
+			<biblScope unit="page" from="286" to="299" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<author>
+			<persName><forename type="first">U</forename><surname>Wagner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Gais</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Haider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Verleger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Born</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Sleep inspires insight</title>
+		<imprint>
+			<date type="published" when="2004">2004</date>
+			<biblScope unit="volume">427</biblScope>
+			<biblScope unit="page" from="352" to="355" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Dreaming and offline memory processing</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">J</forename><surname>Wamsley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Stickgold</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Current Biology</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">23</biblScope>
+			<biblScope unit="page" from="1010" to="R1013" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">The philosophy of dreaming and self-consciousness: What happens to the experiential subject during the dream state?</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Windt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Metzinger</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Praeger perspectives. The new science of dreaming</title>
+		<editor>
+			<persName><forename type="first">D</forename><surname>Barrett</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">P</forename><surname>Mcnamara</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Praeger Publishers/Greenwood Publishing Group</publisher>
+			<date type="published" when="2007">2007</date>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="193" to="247" />
+		</imprint>
+	</monogr>
+	<note>Cultural and theoretical perspectives</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

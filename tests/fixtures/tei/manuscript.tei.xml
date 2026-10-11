@@ -1,0 +1,1409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Counterfactual Reasoning in Children: Evidence from an Eye-Tracking Study with Turkish-Speakers</title>
+				<funder ref="#_CkQem52">
+					<orgName type="full">unknown</orgName>
+				</funder>
+				<funder ref="#_jSTz3wu">
+					<orgName type="full">Scientific and Technological Research Council of Turkey (TÜBİTAK)</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Semih</forename><forename type="middle">C</forename><surname>Aktepe</surname></persName>
+							<email>semih.aktepe@uni-marburg.de.phone</email>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Foreign Language Education</orgName>
+								<orgName type="institution">Middle East Technical University</orgName>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="department">Department of Psychology</orgName>
+								<orgName type="institution">University of Marburg</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Duygu</forename><surname>Sarısoy</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Department of Foreign Language Education</orgName>
+								<orgName type="institution">Middle East Technical University</orgName>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Counterfactual Reasoning in Children: Evidence from an Eye-Tracking Study with Turkish-Speakers</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">E2298EF5D018BD101BD7829D679939DE</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-11T08:12+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=false, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>Gutenbergstraße 18</term>
+					<term>35032 Marburg Germany counterfactuals</term>
+					<term>reasoning</term>
+					<term>language development</term>
+					<term>incremental processing</term>
+					<term>eye-tracking</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Previous research has produced mixed results regarding the ability of children as young as four years of age to engage in counterfactual reasoning. In this study, we employed a visual world eye-tracking paradigm to examine how children and adults process counterfactuals.</p><p>Specifically, we investigated their ability to incrementally integrate the morphosyntactic cues of counterfactual constructions in Turkish, a language that encodes counterfactual meaning through concatenated verbal suffixes. Our findings revealed that both adults and children directed their attention to the target referent upon hearing the verb conjugation of the antecedent in counterfactual sentences. This result suggests that children as young as four years old can incrementally interpret counterfactual conditionals using morphosyntactic markers, much like adults. To our knowledge, this study provides the first evidence that morphosyntactic markers on verbs can trigger complex inferences, such as the generation of hypothetical alternative worlds for counterfactual reasoning, not only in adults but also in very young children.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Counterfactual Reasoning in Children: Evidence from an Eye-Tracking Study with Turkish-Speakers</head><p>Children can reason through logical words such as and <ref type="bibr">(Morris, 2008)</ref> and not <ref type="bibr">(Feiman et al., 2017)</ref> from two and a half years of age, or from three years of age <ref type="bibr">(Mody &amp; Carey, 2016)</ref><ref type="url" target="https://www.zotero.org/google-docs/?PXIX79">,</ref> and can differentiate the semantic and pragmatic use of these logical connectives by the age of four <ref type="bibr" target="#b27">(Jasbi &amp; Frank, 2017)</ref>. Furthermore, they can process morphosyntactic cues incrementally, including case markers <ref type="bibr">(Özge et al., 2019)</ref> and passivization <ref type="bibr" target="#b24">(Huang et al., 2013)</ref> to assign thematic roles and predict upcoming linguistic context. However, relying on perceptually and conceptually core constructs such as agenthood, causation, eventhood, the interpretation of who is doing what to whom might also be the core of language understanding. Thereby, using morphosyntax to assign thematic roles may arguably be easier than using morphosyntax for more complex thinking. To our knowledge, we do not have much information as to how individuals integrate morphosyntactic information to reason with conditional logical connectives, such as counterfactual conditionals. These structures not only involve complex linguistic composition but also demand advanced reasoning capabilities. Specifically, understanding counterfactuals necessitates the representation of both hypothetical alternatives and real-world scenarios, along with their potential outcomes <ref type="bibr" target="#b4">(Byrne, 2007;</ref><ref type="bibr" target="#b47">Roese, 1997)</ref>.</p><p>Conditional sentences exhibit a range of morphosyntactic structures, which distinguish their various forms. For instance, sentences such as If John drives the car, he will be on time for the job are categorized as indicative conditionals. These sentences allow for multiple interpretative perspectives. One interpretation is that the sentence entails either that John does not drive the car or that he is on time for the job. Another interpretation posits a causal relationship, where John's timely arrival is a result of him driving the car. A third interpretation is that these sentences as non-truth-functional, implying that the truth of the antecedent and consequent cannot be directly determined. Instead, their assertibility relies on the pragmatic context of the discourse <ref type="bibr" target="#b11">(Edgington, 2020;</ref><ref type="bibr" target="#b26">Jackson, 2006;</ref><ref type="bibr" target="#b51">Stalnaker, 1981)</ref>.</p><p>In Turkish, the linear ordering of morphemes serves to distinguish counterfactual conditionals from indicative conditionals. While the explicit conditional connective if (expressed as eğer in Turkish) is optional, the conditional marker -sA inherently fulfills the function of if <ref type="bibr" target="#b30">(Kornfilt, 2013)</ref>. In indicative conditionals, -sA is affixed to the verb stem (1a). Conversely, in counterfactual conditionals, the marker -sA attaches directly to the verb root and is followed by a past tense inflection (1b). These counterfactual conditionals require the simultaneous consideration of at least two alternative hypothetical scenarios and their associated presuppositions <ref type="bibr" target="#b4">(Byrne, 2007;</ref><ref type="bibr" target="#b12">Epstude &amp; Roese, 2008)</ref>. This involves maintaining both alternatives in mind while inhibiting one of them, which places significant demands on cognitive processing. Consequently, counterfactuals are hypothesized to impose a greater cognitive burden than indicative conditionals. This claim is supported by a load of previous research conducted with adults <ref type="bibr" target="#b6">(De Brigard et al., 2013;</ref><ref type="bibr" target="#b8">de Vega et al., 2007;</ref><ref type="bibr" target="#b14">Fauconnier, 1994;</ref><ref type="bibr" target="#b15">Ferguson &amp; Cane, 2015;</ref><ref type="bibr" target="#b17">Fillenbaum, 1974;</ref><ref type="bibr" target="#b28">Johnson-Laird &amp; Byrne, 2002;</ref><ref type="bibr" target="#b32">Kulakova &amp; Nieuwland, 2016a;</ref><ref type="bibr" target="#b50">Santamaría et al., 2005;</ref><ref type="bibr" target="#b52">Urrutia et al., 2012)</ref>.</p><p>Given their linguistic and cognitive complexity, counterfactuals are expected to emerge relatively late in children's language development. However, studies on the acquisition of counterfactual reasoning in children report varying results with this regard.</p><p>While some studies document successful interpretation of counterfactuals as early as age of four (e.g., <ref type="bibr" target="#b19">German, 1999;</ref><ref type="bibr" target="#b20">German &amp; Nichols, 2003;</ref><ref type="bibr" target="#b23">Harris et al., 1996;</ref><ref type="bibr" target="#b38">Nyhout &amp; Ganea, 2019;</ref><ref type="bibr" target="#b49">Rouvoli et al., 2019)</ref>, others fail to observe this ability even in six-year-olds <ref type="bibr" target="#b36">(McCormack et al., 2018;</ref><ref type="bibr" target="#b44">Rafetseder et al., 2010</ref><ref type="bibr" target="#b46">Rafetseder et al., , 2013))</ref>. However, previous studies on children's counterfactual reasoning predominantly rely on offline measures, which impose significant processing demands. These studies often require children to comprehend stories involving counterfactual scenarios and retain the associated inferences. These findings suggest that early signs of counterfactual reasoning emerge when children are required to reason about physical events and objects in simplified tasks, as opposed to more complex narratives involving agents making divergent choices <ref type="bibr" target="#b38">(Nyhout &amp; Ganea, 2019)</ref>. As a result, it is plausible that children are capable of processing these structures incrementally but struggle to retrieve and articulate their initial interpretations until the utterance is fully completed.</p><p>Given prior research, a critical open question pertains to the nature of real-time processing in counterfactual reasoning. <ref type="bibr" target="#b33">Kulakova &amp; Nieuwland (2016b)</ref> suggest that the focus should shift from whether counterfactuals involve two distinct mental representations to how these representations are integrated during incremental sentence construction. This highlights the need to further investigate the role of linguistic cues, such as verbal inflections and conditional markers that signal counterfactual meaning in speech. Although direct evidence remains limited, a few eye-tracking studies provide valuable insights into the incremental processing of counterfactuals. For instance, <ref type="bibr" target="#b16">Ferguson et al. (2010)</ref> found that English-speaking adults shifted their gaze towards the target shortly after hearing the verb in the consequent clause in both counterfactual and indicative conditionals. However, they also observed an increase in target-directed looks even before these critical points, leaving the primary driver of these gaze shifts unclear. One possible explanation is that participants may have been making contextual predictions based on the broader discourse, rather than only relying on morphosyntactic cues.</p><p>In another study, <ref type="bibr" target="#b40">Orenes et al. (2019)</ref> observed that fixations in indicative conditionals were directed predominantly toward a single referent, whereas in counterfactual scenarios, fixations were distributed equally between the actual reality and its negation.</p><p>However, this study presents several potential issues related to its experimental design. First, in their experimental sentences (e.g., If there had been <ref type="bibr">[counterfactual verb] oranges [noun]</ref>, then there would have been pears), the noun following the counterfactual verb was explicitly stated. This may have obscured the influence of verb conjugation on gaze shifts, making it unclear whether the counterfactual inflection of the verb in the antecedent or the noun that immediately followed the verb was driving participants' gaze patterns. Second, some referents in the visual scene were crossed out to represent the real-world situation for the counterfactual sentences (crossed-out oranges vs. not crossed-out non-oranges). While this design choice aimed to illustrate the real-world context, it introduced a potential confound.</p><p>That is, the crossed-out referents potentially represented the alternative world but not the actual real-world situation (see <ref type="bibr">Orenes et al., 2019 for stimuli)</ref>. Thus, this design may have obscured the true effect of verb conjugation. Furthermore, the inclusion of crossed-out referents could have drawn equal attention to both the crossed-out and the target referents, raising questions about whether fixations would have converged on a single referent in the absence of such visual cues (cf. <ref type="bibr" target="#b13">Evcen &amp; Wittenberg, 2022)</ref>. Consequently, the influence of verbal markers on fixation patterns remains uncertain, even in adults.</p><p>A final consideration pertains to the outcomes of counterfactual events. In narratives with negative outcomes, such as Sally ate chocolate instead of a sandwich and ended up hungry, five-year-old children were able to answer questions like What would Sally have done instead to avoid being hungry? This suggests that counterfactual thinking may be more readily triggered by scenarios involving the prevention of negative outcomes <ref type="bibr" target="#b19">(German, 1999)</ref>. In this context, several developmental studies have reported adult-like performance in children's understanding of regret in counterfactual scenarios <ref type="bibr" target="#b3">(Beck &amp; Crilly, 2009;</ref><ref type="bibr" target="#b22">Guttentag &amp; Ferrell, 2004;</ref><ref type="bibr" target="#b37">Nakamichi, 2019;</ref><ref type="bibr" target="#b42">Payir &amp; Guttentag, 2019)</ref>. However, while regret scenarios inherently involve negative outcomes, it remains unclear whether all situations with negative outcomes (i.e., If I had shared my toys with her, I wouldn't have lost my best friend.) elicit counterfactual reasoning to the same extent. Clarifying this distinction is important, as it might be assumed that successful reasoning in regret scenarios automatically generalizes to all scenarios with negative outcomes.</p><p>To date, no study has examined the online processing of counterfactuals in children,</p><p>nor has any research focused on the processing of counterfactuals by adults or children in a language where these logical elements are marked morphosyntactically. This study aims to address this gap by investigating adults' and children's real-time processing of counterfactual conditionals in Turkish. Specifically, the present study has three objectives. First, we aim to investigate whether four-year-old children demonstrate adult-like reasoning using counterfactuals. Second, we explore the incremental use of verbal morphosyntax in counterfactual reasoning among both children and adults. Finally, we examine whether negative outcomes elicit a greater degree of counterfactual thought <ref type="bibr" target="#b19">(German, 1999)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Method</head><p>In this study, we conducted an eye-tracking experiment employing a visual world paradigm <ref type="bibr" target="#b5">(Cooper, 1974)</ref> to track the gaze patterns of the participants while hearing the conditional sentences. Additionally, we asked end-sentence comprehension questions to the participants to check whether they were able to make correct reasoning regarding the conditional sentences.</p><p>Participants 23 children (Mage = 4.57; SD = 0.56; Range = [4.00, 5.92]; 11 females) and 16 adults (Mage = 25.80; SD = 4.65; Range = <ref type="bibr">[18,</ref><ref type="bibr">35]</ref>; 11 females) were recruited for the study (N = 39). The participants had normal or corrected-to-normal vision and were without any hearing problems. All participants had normal or corrected-to-normal vision and no reported hearing impairments. The adults confirmed that they had no neurological or behavioral conditions.</p><p>Parents of the children reported that their children exhibited typical language development and had no neurological or behavioral issues. All participants were native speakers of Turkish and naïve to the purposes of the study. Child participants were recruited from preschools or through social media announcements. Participation was voluntary for adults, while children participated only with written consent from their parents. Additionally, children provided oral consent prior to the experiment. For their participation, children received a treat at the end of the experiment, and their parents were given a bookstore gift card.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Stimuli and Design</head><p>In the experiment, participants were first presented with a visual scene containing two referents, one corresponding to the target and the other to the competitor, depending on the trial. The positions of the referents in the scene (i.e., target or competitor) were counterbalanced to avoid any bias in the location of either referent. A sample scene is shown in Figure <ref type="figure" target="#fig_1">1</ref>. These referents were initially introduced with a context sentence, as in ( <ref type="formula">2</ref>).</p><p>(2) Context sentence in indicative and counterfactual conditionals Garaj-da araba ve bisiklet var-Ø. / var-dı.</p><p>Garage-Loc car-Nom and bicycle-Nom exist-Aor / exist-Past 'There are/were a car and a bicycle in the garage.'</p><p>The context sentences were followed by experimental sentences, which varied across two conditions, each with two levels. The first condition distinguished between counterfactual and indicative conditional forms, while the second condition varied based on whether the outcome of the event was positive or negative for the agent in the sentence. This 2x2 factorial design resulted in four types of experimental sentences, as given in (3a)-(3d). A full list of experimental sentences is available at the Open Science Framework (OSF) repository (<ref type="url" target="https://osf.io/c82qm/">https://osf.io/c82qm/</ref>).</p><p>(3) a. Counterfactual conditional sentence with negative outcome (CN)  'If John drives the car, he will be on time for the office.'</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Target: Car</head><p>Each participant heard 16 experimental sentences, with four sentences in each condition in randomized order. During sentence presentation, the participants' eye movements were recorded to track which referent they were attending to. Following each experimental sentence, participants were asked a comprehension question to assess whether they accurately reasoned about the situation depicted in the conditional sentence, as shown in (4).</p><p>(4) Comprehension questions after indicative and counterfactual sentences</p><formula xml:id="formula_0">Sence Can hangisi-(n)i sür-ecek? / sür-dü ?</formula><p>In your opinion Can-Nom which-Acc ride-Fut / ride-Past 'Which one do you think John will ride/rode?' Adult participants used a button box to select the correct referent. To simplify the task for the child participants, they did not use the button box. Instead, children either verbally named the referent or pointed to it. The experimenter recorded the children's responses using the button box. No feedback was provided to participants regarding the correctness of their responses.</p><p>A female adult native speaker of Turkish recorded the auditory stimuli. The speaker was instructed to present the sentences at a normal pace, using a child-directed voice. The critical onset and offset times of the experimental items were determined using Audacity.</p><p>Additionally, we adjusted the critical timings (e.g., the onset and offset of verb conjugations)</p><p>to ensure that none of the values were significantly distinct from the others. This also helped to make the lengths of the experimental items as consistent as possible by adding or removing pauses. The visual scenes were displayed 500 ms prior to the onset of the context sentences.</p><p>There was a 1,000 ms silent period between each experimental phase (i.e., context sentence, experimental sentence, and comprehension question). Participants heard the auditory stimuli through either a headset or external speakers, based on their preference. Prior to the experiment, the volume of the sound system was adjusted to a comfortable level for the participants to clearly hear the stimuli.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Procedure</head><p>The experimental session took place in a quiet room at either a preschool or laboratory. Participants were seated in front of a laptop with a 15.6-inch screen running at a 144 Hz refresh rate, on which they viewed the visual stimuli. The experiment was designed using SR Research Experiment Builder software. Participants' eye movements were recorded with the SR Research Eyelink Portable Duo head-free eye-tracking system, operating at a sampling rate of 1,000 Hz. The recording was binocular, but the dominant eye of the participants was used for the analysis.</p><p>Before the experiment, the experimenter provided the following instructions to the participants: In this experiment, you will hear a story and see pictures related to that story.</p><p>After the story, you will hear a question about the story, and you will answer that question.</p><p>Please look at the screen and listen to the stories carefully. Following the instructions, a fivepoint calibration and validation procedure was performed, and this process was repeated if calibration drifted or if participants moved excessively in their chairs. After calibration and validation, the instructions were repeated with an animated character speaking in a childdirected manner before the experiment began. Before each trial, a fixation cross in the form of a star with a dot in the center appeared at the screen's center as a drift correction procedure to check the calibration. The entire session lasted approximately 15 minutes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>In this study, we first present the findings regarding participants' responses to the comprehension questions following the experimental sentences. Next, we report the results concerning the gaze patterns of the participants. All data and analysis code are available in the OSF repository.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis of Responses</head><p>The participants' responses to the comprehension questions were coded as 1 for correct answers and 0 for incorrect answers. Figure <ref type="figure" target="#fig_3">2</ref> illustrates the accuracy of participants in each experimental condition. As shown, adults performed better than children, and counterfactual conditionals were comprehended as well as indicative conditionals, except for counterfactual negative conditionals.</p><p>To statistically assess these patterns, we fitted a generalized linear mixed model using the lme4 package (v1.1-35.5) <ref type="bibr" target="#b2">(Bates et al., 2015)</ref> in R (R Core Team, 2023). The binary Note. Error bars correspond to the standard errors. adults), type of conditional sentence (counterfactual vs. indicative), and the polarity of the outcome in the conditional sentence (negative vs. positive) as independent variables. The levels of the independent variables were sum-to-zero contrast coded, with one level coded as -0.5 and the other as 0.5. The model also included correlated random intercept and random slope of the type of conditional for participants, as well as a random intercept for items. This model was the maximal model without any convergence issues <ref type="bibr" target="#b1">(Barr et al., 2013)</ref>.</p><p>The results showed that adults were significantly better than children (β = 2.28, SE = 0.45, z = 5.042, p &lt; .001, 95% CI: [1.40, 3.17]). This indicates that children did not perform as well as adults in their comprehension of conditionals. However, although children performed worse than adults, their accuracy in all conditions, except for the CN condition, was around 75%, suggesting they had a good-enough understanding of the conditionals. In contrast, even adults did not achieve 100% accuracy in every condition, with their performance in the CN condition around 85%. These findings suggest that processing such linguistic structures is cognitively demanding, even for adults.</p><p>The results also showed a significant effect of outcome, such that participants performed better at positive outcome conditionals than at negative outcome conditionals (β = 1.05, SE = 0.36, z = 2.918, p = .004, 95% CI: [0.34, 1.75]). We did not find a significant effect of the type of conditional sentence. However, there was an interaction between type of conditional and outcome (β = -2.63, SE = 0.72, z = -3.661, p &lt; .001, 95% CI: [-4.03, -1.22]).</p><p>To evaluate this interaction, we performed a pairwise comparison using the emmeans package (v1.10.4) <ref type="bibr" target="#b34">(Lenth et al., 2024)</ref>. The pairwise comparisons showed that there was a significant difference between negative and positive outcome sentences in counterfactual conditionals, such that participants responded to the comprehension questions less accurately in CN sentences than in CP sentences (Odds Ratio = 0.09, SE = 0.05, z = -4.109, p &lt; .001).</p><p>However, there was no difference between IP and IN conditionals.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis of Gaze Data</head><p>To investigate whether participants attended to the target referent after hearing the verb conjugation in the antecedent, we examined their gaze patterns. First, we pre-processed the data using the VWPre package <ref type="bibr" target="#b43">(Porretta et al., 2020)</ref>. The data were downsampled and aggregated into bins of 100 ms, each containing 10 looks. Bins with no looks to either the target or competitor referent were removed from the analysis. Figure <ref type="figure" target="#fig_5">3</ref> shows the proportion of looks as a function of time in each experimental condition. The overall pattern reveals that both children and adults directed more looks towards the target, as evidenced by the increase in the proportion of target looks after the offset of the verb conjugation. However, this increase was gradual and mostly pronounced towards the end of the conditional sentences.</p><p>To statistically assess these patterns, we fitted a generalized linear mixed model using the lme4 package <ref type="bibr" target="#b2">(Bates et al., 2015)</ref> in R (R Core Team, 2023). The dependent variable was the number of target looks out of 10 looks in each bin. The independent variables included time, age group (children vs. adults), type of conditional sentence (counterfactual vs. indicative), and outcome (negative vs. positive). The levels of the independent variables were sum-tozero contrast coded as the analysis of responses, with one level coded as -0.5 and the other as 0.5, and the time variable was scaled. The model also included correlated random intercept and slopes of time, type of conditional sentence, and outcome for participants, as well as correlated random intercept and slopes of time and age group for items. This model was the maximal model <ref type="bibr" target="#b1">(Barr et al., 2013)</ref>. For this analysis, we focused on the period of interest between the offset of the verb in the antecedent and the onset of the comprehension question. Note. Error bands correspond to 95% confidence intervals. Vertical lines represent word onset, verb offset in the antecedent, onset of the consequent, and the offset of the conditional sentence, respectively.</p><p>The results revealed a significant positive effect of time, with target looks increasing as a function of time (β = 0.19, SE = 0.08, z = 2.475, p = .013, 95% CI: [0.04, 0.34]). No significant difference was found between adults and children, as both groups exhibited similar overall target looks (β = 0.19, SE = 0.08, z = 2.475, p = .013, 95% CI: [0.04, 0.34]).</p><p>However, significant effects were observed for the type of conditional sentence (β = 0.45, SE = 0.16, z = 2.729, p = .006, 95% CI: [0.13, 0.77]) and outcome (β = 0.58, SE = 0.16, z = 3.561, p &lt; .001, 95% CI: [0.26, 0.91]), such that indicative conditionals and conditionals with a positive outcome induced more target looks compared to counterfactual conditionals and the conditionals with a negative outcome. Additionally, a significant interaction between type of conditional sentence and outcome was found (β = 1.20, SE = 0.16, z = 7.278, p &lt; .001, 95% CI: [0.88, 1.52]). Pairwise comparisons further revealed that IP conditionals elicited more target looks than IN conditionals. However, the outcome did not affect target looks in counterfactual conditionals overall.</p><p>We also observed a significant interaction between time and type of conditional sentence (β = -0.34, SE = 0.10, z = -.468, p &lt; .001, 95% CI: [-0.53, -0.15]). To better interpret this interaction, we plotted the pattern, which is shown in Panel B of Figure <ref type="figure" target="#fig_6">4</ref>. This plot illustrates that target looks increased after participants heard the verb conjugation of the antecedent in counterfactual conditionals, while target looks remained relatively constant in the indicative conditionals. A similar interaction pattern was found between time and outcome (β = -0.44, SE = 0.10, z = -4.477, p &lt; .001, 95% CI: [-0.63, -0.25]). Panel C of Figure <ref type="figure" target="#fig_6">4</ref> illustrates that target looks increased after participants heard the verb conjugation in conditionals with a negative outcome, while target looks remained constant in conditionals with a positive outcome.</p><p>In addition, we found a three-way interaction between time, group, and type of conditional sentence (β = -0.18, SE = 0.03, z = -6.386, p &lt; .001, 95% CI: [-0.23, -0.12]).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Figure 4</head><p>Interaction plots for the eye-tracking analysis.</p><p>Panel D of Figure <ref type="figure" target="#fig_6">4</ref> shows that target looks increased as a function of time in counterfactual conditionals for both adults and children. However, in indicative conditionals, this increase was prominent only for children. Furthermore, there was another significant three-way interaction between time, group, and outcome (β = -0.40, SE = 0.03, z = -14.343, p &lt; .001, 95% CI: [-0.45, -0.34]), such that target looks increased as a function of time in conditionals with a negative outcome for both adults and children. However, in conditionals with a positive outcome, this increase was evident only for children, as shown in Panel E of Figure <ref type="figure" target="#fig_6">4</ref>.</p><p>Finally, we found a significant interaction between time, type of conditional, and outcome (β = -1.17, SE = 0.19, z = -6.003, p &lt; .001, 95% CI: [-1.55, -0.79]). Panel F of conditionals, but there was a surprising decrease in the IP conditionals. This could stem from 0.00 0.25 0.50 0.75 2200 3500 4800 Time Predicted Proportion of Target Looks Group Adult Child A) Time:Group 0.00 0.25 0.50 0.75 2200 3500 4800 Time Conditional Counterfactual Indicative B) Time:Conditional 0.00 0.25 0.50 0.75 2200 3500 4800 Time Outcome Negative Positive C) Time:Outcome 0.00 0.25 0.50 0.75 2200 3500 4800 Time Predicted Proportion of Target Looks Group:Conditional Adult Counterfactual Child Counterfactual Adult Indicative Child Indicative D) Time:Group:Conditional 0.00 0.25 0.50 0.75 2200 3500 4800 Time Group:Outcome Adult Negative Child Negative Adult Positive Child Positive E) Time:Group:Outcome 0.00 0.25 0.50 0.75 2200 3500 4800 Time Conditional:Outcome Counterfactual Negative Indicative Negative Counterfactual Positive Indicative Positive F) Time:Conditional:Outcome</p><p>the fact that the target was the same as the word in the antecedent, and participants did not need to switch their gaze to the alternative. Therefore, after already understanding the IP conditionals perfectly, the participants might have looked at the alternative referent. There was no significant interaction between time and group, such that both children and adults attended to the target similarly, as illustrated in Panel A of Figure <ref type="figure" target="#fig_6">4</ref>. Full result tables of all statistical analyses can be found in the OSF repository.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>This study investigated whether adults and children as young as four could incrementally use morphosyntactic cues for counterfactual reasoning in a language that encodes both indicative and counterfactual meanings through concatenated verbal suffixes, which is Turkish. In this study, we answered four main questions regarding the counterfactual reasoning ability of children and adults using morphosyntactic cues with an eye-tracking experiment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Do counterfactual conditionals pose a greater challenge than indicative conditionals?</head><p>Our findings revealed that children responded with high accuracy to comprehension questions after hearing counterfactual conditionals, although their performance was even better for indicative conditionals, a trend also observed in adults, whose performance was better for indicative than for counterfactual conditionals. This suggests that counterfactual conditionals present a greater challenge than indicative conditionals.</p><p>One possible explanation for this pattern is that counterfactual conditionals require access to representations of both the real and alternative worlds <ref type="bibr" target="#b4">(Byrne, 2007;</ref><ref type="bibr" target="#b12">Epstude &amp; Roese, 2008;</ref><ref type="bibr" target="#b47">Roese, 1997;</ref><ref type="bibr" target="#b48">Roese &amp; Epstude, 2017)</ref>. Furthermore, counterfactual conditionals presuppose the possible falsity of their antecedents<ref type="foot" target="#foot_0">foot_0</ref> , and presuppositions are not computed by default; they require additional processing to activate the implicatures of the speech, making them more costly <ref type="bibr" target="#b9">(Degen &amp; Tanenhaus, 2015</ref><ref type="bibr" target="#b10">, 2016)</ref>. As a result, reasoning counterfactually might involve explicitly suppressing the alternative world that is articulated in counterfactual conditionals in order to surface the real-world representation <ref type="bibr" target="#b7">(Dehghani et al., 2012;</ref><ref type="bibr" target="#b45">Rafetseder &amp; Perner, 2014)</ref>. In contrast, indicative conditionals activate only one representation, so selecting the target referent in these conditionals is likely less demanding than in counterfactual conditionals. These results overall align with previous research suggesting that indicative conditionals are processed more easily than counterfactual conditionals, which require generating and inhibiting alternative possibilities <ref type="bibr" target="#b8">(de Vega et al., 2007;</ref><ref type="bibr" target="#b33">Kulakova &amp; Nieuwland, 2016b)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Do young children have an adult-like performance in counterfactual reasoning?</head><p>We also demonstrated that children exhibited adult-like performance when responding to comprehension questions after hearing indicative conditionals, but not after counterfactual conditionals, even though their accuracy was over 75% in the CP, IN, and IP conditions, which is quite high for four-year-old children. However, even the adults in our study did not achieve perfect accuracy in any of the conditions, with performance as low as 85% in the CN conditionals. This suggests that certain counterfactual conditionals still pose processing challenges for adults, and it is reasonable to assume that children may struggle with these complex structures as well.</p><p>The adults' superior performance over children is likely due to their greater exposure to linguistic input and greater familiarity with conditional structures. Additionally, adults possess more advanced executive functioning abilities, which allow them to entertain multiple alternatives, shift between them, and inhibit less likely ones <ref type="bibr" target="#b31">(Korzeniowski et al., 2021)</ref>. Another potential factor is that children may have poorer working memory capacities, which could lead to them processing the most recent linguistic input immediately but struggling to retain earlier input as new information arrives <ref type="bibr" target="#b29">(Kharitonova et al., 2015)</ref>.</p><p>Overall, our results are consistent with the findings of previous studies, which noted that four-year-old children are capable of reasoning counterfactually <ref type="bibr" target="#b19">(German, 1999;</ref><ref type="bibr" target="#b20">German &amp; Nichols, 2003;</ref><ref type="bibr" target="#b23">Harris et al., 1996;</ref><ref type="bibr" target="#b38">Nyhout &amp; Ganea, 2019;</ref><ref type="bibr" target="#b49">Rouvoli et al., 2019)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Do children and adults incrementally use morphosyntactic cues for counterfactual reasoning?</head><p>Our findings provide further evidence for <ref type="bibr" target="#b16">Ferguson et al. (2010)</ref> and <ref type="bibr" target="#b40">Orenes et al. (2019)</ref>, which demonstrated that individuals can use contextual and linguistic information to predict the related referent in both indicative and counterfactual conditionals. Unlike English and Spanish, which mark conditional meaning through explicit connectives like if/si, Turkish encodes conditional meaning through compound morphemes <ref type="bibr" target="#b30">(Kornfilt, 2013)</ref>. The order of these morphemes differentiates the indicative conditional meaning from the counterfactual conditional meaning <ref type="bibr" target="#b21">(Göksel &amp; Kerslake, 2005)</ref>. This structural distinction allowed us to observe how morphosyntactic cues can facilitate complex logical reasoning in Turkish speakers.</p><p>We observed that the effect of morphosyntactic cues in counterfactual conditionals became more pronounced towards the end of the utterances. This pattern could be an indication of a late effect related to the morphosyntactic structure in the antecedent.</p><p>Typically, it takes around 200-400 ms to program a fixation <ref type="bibr" target="#b18">(Fischer, 1992;</ref><ref type="bibr" target="#b35">Matin et al., 1993)</ref>, but late effects may appear after approximately 1,000 ms <ref type="bibr" target="#b25">(Huettig &amp; Altmann, 2011)</ref>.</p><p>In the counterfactual conditionals, the noun in the antecedent refers to an alternativeworld referent, which corresponds to the competitor referent. Since this noun is processed before the verbal inflection in the consequent, the gaze shift to the referent representing the real-world situation starts with a lower probability. This shift requires suppressing the competitor referent and inhibiting this stronger alternative, which may account for the late increase in target looks.</p><p>The same effect was observed for indicative conditionals with negative outcomes, likely for the same reason as counterfactual conditionals. In both of these conditionals, the noun in the antecedent refers to an alternative world referent, which requires a shift in fixations. However, the indicative conditionals with positive outcomes did not follow this pattern. In this condition, the noun in the antecedent refers to the real-world situation, meaning that there is no need for a fixation shift. This explains why, after the verb conjugation in the antecedent, the probability of fixations quickly exceeds 50% in the indicative conditionals with positive outcomes.</p><p>On the other hand, in Turkish, the verb conjugation in the consequent is also marked differently for indicative and counterfactual conditionals. This difference was reflected in the increased gaze towards the target referent after the verb conjugation in the consequent, suggesting that participants may also have combined the verbal counterfactual morphosyntax in both the antecedent and consequent to fully comprehend the counterfactual meaning.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>How does the outcome of situations affect the processing of counterfactuals?</head><p>Regarding the comparison between counterfactuals with positive and negative outcomes, <ref type="bibr" target="#b19">German (1999)</ref> suggested that children perform better with negative outcome counterfactuals than with positive outcome ones. Based on this, we anticipated that our participants would perform better and have more target looks in the CN conditionals than in the CP conditionals. However, our results diverged from these expectations, with participants performing better in the CP conditionals than the CN conditionals. Gaze patterns were also similar in both types of conditionals.</p><p>The observed difference may arise from the variations between <ref type="bibr" target="#b19">German's (1999)</ref> experimental design and our own. In German's (1999) study, references to the agent's selected and rejected actions were examined using a counterfactual question (e.g., What if A had not occurred, then B or not B?). However, in our study, we directly asked participants to infer the agent's selections within the counterfactual story with a question, What did the agent do, in your opinion? This approach may have led our participants to effectively infer outcomes that would have been ended up more positively for the agent within the context of the stories. Overall, this finding is interesting because it suggests that people engage more with counterfactual thinking when reflecting on past decisions and their negative consequences <ref type="bibr" target="#b12">(Epstude &amp; Roese, 2008)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Limitations</head><p>Although this study provides important evidence that both adults and children as young as four years old can integrate the morphosyntactic structure of indicative and counterfactual conditionals, we are still uncertain whether participants are using the morphosyntax of the verb in the antecedent alone for parsing, or whether they also integrate the contextual information provided in the consequent and its verb conjugation for counterfactual reasoning. To clarify this, future research should attempt to isolate the effects of these linguistic cues and better examine the direct influence of verbal inflection in the antecedent, using a larger and more diverse sample.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>drive-Pres-Cond work-Dat on time arrive-Aor.1sg 'If John drives the car, he will arrive at work on time.' b. John arabay-ı sür-se-(y)di iş-e zamanında yetiş-ir-di Can car-Acc drive-Cond-Past work-Dat on time arrive-Past.1sg 'If John had driven the car, he would have arrived at work on time.'</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 1 A</head><label>1</label><figDesc>Figure 1 A sample visual scene used in the experiment.</figDesc><graphic coords="9,78.74,313.39,440.03,176.51" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><figDesc>Can araba-(y)ı sü r-se-(y)di, iş-e zamanında yetiş-ecek-ti. Can-Nom car-Acc drive-Cond-Past job-Dat on time arrive-Fut-Past.1sg 'If John had driven the car, he would have been on time for the office.' Target: Bicycle b. Counterfactual conditional sentence with positive outcome (CP) Can bisiklet-I sü r-se-(y)di, iş-e geç kal-acak-tı. Can-Nom bicycle-Acc ride-Cond-Past job-Dat late become-Fut-Past.1sg 'If John had ridden the bicycle, he would have been late for the office.' Target: Car c. Indicative conditional sentence with negative outcome (IN) Can bisiklet-i sü r-er-se, iş-e geç kal-acak. Can-Nom bicycle-Acc ride-Aor-Cond job-Dat late become-Fut.1sg 'If John rides the bicycle, he will be late for the office.' Target: Car d. Indicative conditional sentence with positive outcome (IP) Can araba-(y)ı sü r-er-se, iş-e zamanında yetiş-ecek. Can-Nom car-Acc drive-Aor-Cond job-Dat on time arrive -Fut.1sg</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 2</head><label>2</label><figDesc>Figure 2Accuracy of the participants in each experimental condition.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><figDesc>served as the dependent variable. We included age group (children vs.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><head>Figure 3</head><label>3</label><figDesc>Figure 3Change in the proportion of the target looks as a function of time in each condition.</figDesc><graphic coords="16,77.40,103.74,308.00,616.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><head>Figure 4</head><label>4</label><figDesc>Figure4demonstrates that there was an increase in target looks in CN, CP, and IN</figDesc></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="2" xml:id="foot_0"><p>Counterfactual conditionals do not necessarily assume the falsity of their antecedents (e.g., If there had been intensive agriculture in the Pre-Columbian Americas, the natural environment would have been impacted in specific ways. That is exactly what we find in many watersheds.)<ref type="bibr" target="#b0">(Anderson, 1951)</ref>.</p></note>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><p>This research was supported by the <rs type="funder">Scientific and Technological Research Council of Turkey (TÜBİTAK)</rs> <rs type="grantNumber">1001</rs> grant (<rs type="grantNumber">218K184</rs>) awarded to <rs type="person">Duygu Sarısoy</rs>.</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_jSTz3wu">
+					<idno type="grant-number">1001</idno>
+				</org>
+				<org type="funding" xml:id="_CkQem52">
+					<idno type="grant-number">218K184</idno>
+				</org>
+			</listOrg>
+
+			<div type="availability">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data Availability</head><p>The data and code necessary to reproduce the analyses presented here are publicly accessible, as are the materials necessary to attempt to replicate the findings. Data, code, and supplementary materials for this research are available on the Open Science Framework (OSF) repository at <ref type="url" target="https://osf.io/c82qm/">https://osf.io/c82qm/</ref>. The analyses presented here were not preregistered.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The authors have no competing interests to declare that are relevant to the content of this article.</p><p>The data and code necessary to reproduce the analyses presented here are publicly accessible, as are the materials necessary to attempt to replicate the findings. Data, code, and supplementary materials for this research are available on the Open Science Framework (OSF) repository, accessible at <ref type="url" target="https://osf.io/c82qm/">https://osf.io/c82qm/</ref>. The analyses presented here were not preregistered.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Declaration of generative AI and AI-assisted technologies in the writing process</head><p>During the preparation of this work the authors used GPT 4o-mini in order improve the readability and language of the manuscript. After using this tool/service, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Authors' contributions Conceptualization, SCA and DS; Data Curation, SCA; Formal Analysis, SCA; Funding Acquisition, DS; Investigation, SCA and DS; Methodology, SCA; Software, SCA; Supervision, DS; Validation, SCA and DS; Visualization, SCA; Writing -Original Draft Preparation, SCA; Writing -Review &amp; Editing, SCA and DS</p></div>
+			</div>
+
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">A note on subjunctive and counterfactual conditionals</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">R</forename><surname>Anderson</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/3327037</idno>
+		<ptr target="https://doi.org/10.2307/3327037" />
+	</analytic>
+	<monogr>
+		<title level="j">Analysis</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="35" to="38" />
+			<date type="published" when="1951">1951</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Random effects structure for confirmatory hypothesis testing: Keep it maximal</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Barr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Levy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Scheepers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Tily</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jml.2012.11.001</idno>
+		<ptr target="https://doi.org/10.1016/j.jml.2012.11.001" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Memory and Language</title>
+		<imprint>
+			<biblScope unit="volume">68</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="255" to="278" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Fitting Linear Mixed-Effects Models Using lme4</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bates</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mächler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bolker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Walker</surname></persName>
+		</author>
+		<idno type="DOI">10.18637/jss.v067.i01</idno>
+		<ptr target="https://doi.org/10.18637/jss.v067.i01" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Statistical Software</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="page" from="1" to="48" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Is understanding regret dependent on developments in counterfactual thinking?</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">R</forename><surname>Beck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Crilly</surname></persName>
+		</author>
+		<idno type="DOI">10.1348/026151008X401697</idno>
+		<ptr target="https://doi.org/10.1348/026151008X401697" />
+	</analytic>
+	<monogr>
+		<title level="j">British Journal of Developmental Psychology</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="505" to="510" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<monogr>
+		<title level="m" type="main">The Rational Imagination: How People Create Alternatives to Reality</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M J</forename><surname>Byrne</surname></persName>
+		</author>
+		<idno type="DOI">10.7551/mitpress/5756.001.0001</idno>
+		<ptr target="https://doi.org/10.7551/mitpress/5756.001.0001" />
+		<imprint>
+			<date type="published" when="2007">2007</date>
+			<publisher>MIT Press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The control of eye fixation by the meaning of spoken language: A new methodology for the real-time investigation of speech perception, memory, and language processing</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Cooper</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0010-0285(74)90005-X</idno>
+		<ptr target="https://doi.org/10.1016/0010-0285(74)90005-X" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognitive Psychology</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="84" to="107" />
+			<date type="published" when="1974">1974</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Remembering what could have happened: Neural correlates of episodic counterfactual thinking</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>De Brigard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Addis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Ford</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">L</forename><surname>Schacter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">S</forename><surname>Giovanello</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuropsychologia.2013.01.015</idno>
+		<ptr target="https://doi.org/10.1016/j.neuropsychologia.2013.01.015" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">51</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="2401" to="2414" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Causal explanation and fact mutability in counterfactual reasoning</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Dehghani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Iliev</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Kaufmann</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1468-0017.2011.01435.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1468-0017.2011.01435.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Mind &amp; Language</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="55" to="85" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Canceling updating in the comprehension of counterfactuals embedded in narratives</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>De Vega</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Urrutia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Riffo</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/BF03193611</idno>
+		<ptr target="https://doi.org/10.3758/BF03193611" />
+	</analytic>
+	<monogr>
+		<title level="j">Memory &amp; Cognition</title>
+		<imprint>
+			<biblScope unit="volume">35</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1410" to="1421" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Processing Scalar Implicature: A Constraint-Based Approach</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Degen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Tanenhaus</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/cogs.12171</idno>
+		<ptr target="https://doi.org/10.1111/cogs.12171" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognitive Science</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="667" to="710" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Availability of Alternatives and the Processing of Scalar Implicatures: A Visual World Eye-Tracking Study</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Degen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">K</forename><surname>Tanenhaus</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/cogs.12227</idno>
+		<ptr target="https://doi.org/10.1111/cogs.12227" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognitive Science</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="172" to="201" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Indicative Conditionals</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Edgington</surname></persName>
+		</author>
+		<ptr target="https://plato.stanford.edu/archives/fall2020/entries/conditionals/" />
+	</analytic>
+	<monogr>
+		<title level="m">The Stanford Encyclopedia of Philosophy</title>
+		<editor>
+			<persName><forename type="first">E</forename><forename type="middle">N</forename><surname>Zalta</surname></persName>
+		</editor>
+		<imprint>
+			<date type="published" when="2020">2020. 2020</date>
+		</imprint>
+		<respStmt>
+			<orgName>Metaphysics Research Lab, Stanford University</orgName>
+		</respStmt>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">The Functional Theory of Counterfactual Thinking</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Epstude</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Roese</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1088868308316091</idno>
+		<ptr target="https://doi.org/10.1177/1088868308316091" />
+	</analytic>
+	<monogr>
+		<title level="j">Personality and Social Psychology Review</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="168" to="192" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Making the Question Under Discussion explicit shifts counterfactual interpretation</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Evcen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Wittenberg</surname></persName>
+		</author>
+		<ptr target="https://escholarship.org/uc/item/43z0w42j" />
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the Annual Meeting of the Cognitive Science Society</title>
+		<meeting>the Annual Meeting of the Cognitive Science Society</meeting>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+			<biblScope unit="page">44</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<monogr>
+		<title level="m" type="main">Mental Spaces: Aspects of Meaning Construction in Natural Language</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Fauconnier</surname></persName>
+		</author>
+		<idno type="DOI">10.1017/CBO9780511624582</idno>
+		<ptr target="https://doi.org/10.1017/CBO9780511624582" />
+		<imprint>
+			<date type="published" when="1994">1994</date>
+			<publisher>Cambridge University Press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Examining the cognitive costs of counterfactual language comprehension: Evidence from ERPs</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Ferguson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Cane</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.brainres.2015.05.024</idno>
+		<ptr target="https://doi.org/10.1016/j.brainres.2015.05.024" />
+	</analytic>
+	<monogr>
+		<title level="j">Brain Research</title>
+		<imprint>
+			<biblScope unit="volume">1622</biblScope>
+			<biblScope unit="page" from="252" to="269" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Expectations in counterfactual and theory of mind reasoning</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Ferguson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Scheepers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">J</forename><surname>Sanford</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/01690960903041174</idno>
+		<ptr target="https://doi.org/10.1080/01690960903041174" />
+	</analytic>
+	<monogr>
+		<title level="j">Language and Cognitive Processes</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="297" to="346" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Information amplified: Memory for counterfactual conditionals</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Fillenbaum</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/h0035693</idno>
+		<ptr target="https://doi.org/10.1037/h0035693" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Experimental Psychology</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="44" to="49" />
+			<date type="published" when="1974">1974</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Saccadic Reaction Time: Implications for Reading, Dyslexia, and Visual Cognition</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Fischer</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-1-4612-2852-3_3</idno>
+		<ptr target="https://doi.org/10.1007/978-1-4612-2852-3_3" />
+	</analytic>
+	<monogr>
+		<title level="m">Eye Movements and Visual Cognition: Scene Perception and Reading</title>
+		<editor>
+			<persName><forename type="first">K</forename><surname>Rayner</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="1992">1992</date>
+			<biblScope unit="page" from="31" to="45" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Children&apos;s causal reasoning: Counterfactual thinking occurs for &apos;negative&apos; outcomes only</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>German</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/1467-7687.00088</idno>
+		<ptr target="https://doi.org/10.1111/1467-7687.00088" />
+	</analytic>
+	<monogr>
+		<title level="j">Developmental Science</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="442" to="457" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Children&apos;s counterfactual inferences about long and short causal chains</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">P</forename><surname>German</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Nichols</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/1467-7687.00309</idno>
+		<ptr target="https://doi.org/10.1111/1467-7687.00309" />
+	</analytic>
+	<monogr>
+		<title level="j">Developmental Science</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="514" to="523" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<monogr>
+		<title level="m" type="main">Turkish: A Comprehensive Grammar</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Göksel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Kerslake</surname></persName>
+		</author>
+		<idno type="DOI">10.4324/9780203340769</idno>
+		<ptr target="https://doi.org/10.4324/9780203340769" />
+		<imprint>
+			<date type="published" when="2005">2005</date>
+			<publisher>Psychology Press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Reality Compared With Its Alternatives: Age Differences in Judgments of Regret and Relief</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Guttentag</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ferrell</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0012-1649.40.5.764</idno>
+		<ptr target="https://doi.org/10.1037/0012-1649.40.5.764" />
+	</analytic>
+	<monogr>
+		<title level="j">Developmental Psychology</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="764" to="775" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Children&apos;s use of counterfactual thinking in causal reasoning</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">L</forename><surname>Harris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>German</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Mills</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0010-0277</idno>
+		<ptr target="https://doi.org/10.1016/S0010-0277" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognition</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="715" to="719" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Children&apos;s assignment of grammatical roles in the online processing of Mandarin passive sentences</title>
+		<author>
+			<persName><forename type="first">Y</forename><forename type="middle">T</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Zheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Meng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Snedeker</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jml.2013.08.002</idno>
+		<ptr target="https://doi.org/10.1016/j.jml.2013.08.002" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Memory and Language</title>
+		<imprint>
+			<biblScope unit="volume">69</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="589" to="606" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Looking at anything that is green when hearing &quot;frog&quot;: How object surface colour and stored object colour knowledge influence language-mediated overt attention</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Huettig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">T</forename><surname>Altmann</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/17470218.2010.481474</idno>
+		<ptr target="https://doi.org/10.1080/17470218.2010.481474" />
+	</analytic>
+	<monogr>
+		<title level="j">Quarterly Journal of Experimental Psychology</title>
+		<imprint>
+			<biblScope unit="volume">64</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="122" to="145" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<monogr>
+		<author>
+			<persName><forename type="first">F</forename><surname>Jackson</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/9780470757031</idno>
+		<ptr target="https://doi.org/10.1002/9780470757031" />
+		<title level="m">The Blackwell Guide to the Philosophy of Language</title>
+		<editor>
+			<persName><forename type="first">M</forename><surname>Devitt</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">R</forename><surname>Hanley</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Wiley-Blackwell</publisher>
+			<date type="published" when="2006">2006</date>
+			<biblScope unit="page" from="212" to="224" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">The Semantics and Pragmatics of Logical Connectives: Adults&apos; and Children&apos;sInterpretations of And and Or in a Guessing Game</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Jasbi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Frank</surname></persName>
+		</author>
+		<ptr target="https://escholarship.org/uc/item/1t0472h6" />
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the Annual Meeting of the Cognitive Science Society</title>
+		<meeting>the Annual Meeting of the Cognitive Science Society</meeting>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+			<biblScope unit="page">39</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Conditionals: A theory of meaning, pragmatics, and inference</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">N</forename><surname>Johnson-Laird</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M J</forename><surname>Byrne</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0033-295X.109.4.646</idno>
+		<ptr target="https://doi.org/10.1037/0033-295X.109.4.646" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Review</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="646" to="678" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">As working memory grows: A developmental account of neural bases of working memory capacity in 5-to 8-year old children and adults</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kharitonova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Winter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Sheridan</surname></persName>
+		</author>
+		<idno type="DOI">10.1162/jocn_a_00824</idno>
+		<ptr target="https://doi.org/10.1162/jocn_a_00824" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Cognitive Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1775" to="1788" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<monogr>
+		<title/>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kornfilt</surname></persName>
+		</author>
+		<idno type="DOI">10.4324/9781315823652</idno>
+		<ptr target="https://doi.org/10.4324/9781315823652" />
+		<imprint>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note>Turkish. Routledge</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">A summary of the developmental trajectory of executive functions from birth to adulthood</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Korzeniowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Ison</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Difabio De Anglat</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-3-030-61721-9_33</idno>
+		<ptr target="https://doi.org/10.1007/978-3-030-61721-9_33" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychiatry and Neuroscience Update: From Epistemology to Clinical Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">IV</biblScope>
+			<biblScope unit="page" from="459" to="473" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Pragmatic skills predict online counterfactual comprehension: Evidence from the N400</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kulakova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Nieuwland</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/s13415-016-0433-4</idno>
+		<ptr target="https://doi.org/10.3758/s13415-016-0433-4" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognitive, Affective, &amp; Behavioral Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="814" to="824" />
+			<date type="published" when="2016">2016a</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Understanding Counterfactuality: A Review of Experimental Evidence for the Dual Meaning of Counterfactuals</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Kulakova</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Nieuwland</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/lnc3.12175</idno>
+		<ptr target="https://doi.org/10.1111/lnc3.12175" />
+	</analytic>
+	<monogr>
+		<title level="j">Language and Linguistics Compass</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="49" to="65" />
+			<date type="published" when="2016">2016b</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<monogr>
+		<title level="m" type="main">emmeans: Estimated Marginal Means, aka Least-Squares Means (Version 1.10.6) [Computer software</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">V</forename><surname>Lenth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Banfai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bolker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Buerkner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Giné-Vázquez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Herve</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Jung</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Love</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Miguez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Piaskowski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Riebl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Singmann</surname></persName>
+		</author>
+		<ptr target="https://cran.r-project.org/web/packages/emmeans/index.html" />
+		<imprint>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Saccadic overhead: Information-processing time with and without saccades</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Matin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">C</forename><surname>Shao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Boff</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/BF03206780</idno>
+		<ptr target="https://doi.org/10.3758/BF03206780" />
+	</analytic>
+	<monogr>
+		<title level="j">Perception &amp; Psychophysics</title>
+		<imprint>
+			<biblScope unit="volume">53</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="372" to="380" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">The development of counterfactual reasoning about doubly-determined events</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Mccormack</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ho</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Gribben</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>O'connor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hoerl</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cogdev.2017.10.001</idno>
+		<ptr target="https://doi.org/10.1016/j.cogdev.2017.10.001" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognitive Development</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="page" from="1" to="9" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Young children&apos;s counterfactual thinking: Triggered by the negative emotions of others</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Nakamichi</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jecp.2019.06.012</idno>
+		<ptr target="https://doi.org/10.1016/j.jecp.2019.06.012" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Experimental Child Psychology</title>
+		<imprint>
+			<biblScope unit="volume">187</biblScope>
+			<biblScope unit="page">104659</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><surname>Nyhout</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">A</forename><surname>Ganea</surname></persName>
+		</author>
+		<title level="m">Mature counterfactual reasoning in 4-and 5-year-olds</title>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title/>
+		<idno type="DOI">10.1016/j.cognition.2018.10.027</idno>
+		<ptr target="https://doi.org/10.1016/j.cognition.2018.10.027" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognition</title>
+		<imprint>
+			<biblScope unit="volume">183</biblScope>
+			<biblScope unit="page" from="57" to="66" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">The Comprehension of Counterfactual Conditionals: Evidence From Eye-Tracking in the Visual World Paradigm</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Orenes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>García-Madruga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Gómez-Veiga</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Espino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M</forename><surname>Byrne</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fpsyg.2019.01172</idno>
+		<ptr target="https://doi.org/10.3389/fpsyg.2019.01172" />
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Psychology</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Why wait for the verb? Turkish speaking children use case markers for incremental language comprehension</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Özge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Küntay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Snedeker</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cognition.2018.10.026</idno>
+		<ptr target="https://doi.org/10.1016/j.cognition.2018.10.026" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognition</title>
+		<imprint>
+			<biblScope unit="volume">183</biblScope>
+			<biblScope unit="page" from="152" to="180" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Counterfactual thinking and age differences in judgments of regret and blame</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Payir</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Guttentag</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jecp.2019.02.007</idno>
+		<ptr target="https://doi.org/10.1016/j.jecp.2019.02.007" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Experimental Child Psychology</title>
+		<imprint>
+			<biblScope unit="volume">183</biblScope>
+			<biblScope unit="page" from="261" to="275" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<monogr>
+		<title level="m" type="main">VWPre: Tools for Preprocessing Visual World Data (Version 1.2.4) [Computer software</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Porretta</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A.-J</forename><surname>Kyröläinen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Rij</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Van</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Järvikivi</surname></persName>
+		</author>
+		<ptr target="https://cran.r-project.org/web/packages/VWPre/index.html" />
+		<imprint>
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Counterfactual Reasoning: Developing a Sense of &quot;Nearest Possible World</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Rafetseder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cristi-Vargas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Perner</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1467-8624.2009.01401.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1467-8624.2009.01401.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Child Development</title>
+		<imprint>
+			<biblScope unit="volume">81</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="376" to="389" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Counterfactual Reasoning: Sharpening Conceptual Distinctions in Developmental Studies</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Rafetseder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Perner</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/cdep.12061</idno>
+		<ptr target="https://doi.org/10.1111/cdep.12061" />
+	</analytic>
+	<monogr>
+		<title level="j">Child development perspectives</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="54" to="58" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Counterfactual reasoning: From childhood to adulthood</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Rafetseder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Schwitalla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Perner</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jecp.2012.10.010</idno>
+		<ptr target="https://doi.org/10.1016/j.jecp.2012.10.010" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Experimental Child Psychology</title>
+		<imprint>
+			<biblScope unit="volume">114</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="389" to="404" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Counterfactual thinking</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Roese</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0033-2909.121.1.133</idno>
+		<ptr target="https://doi.org/10.1037/0033-2909.121.1.133" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Bulletin</title>
+		<imprint>
+			<biblScope unit="volume">121</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="133" to="148" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">Chapter One -The Functional Theory of Counterfactual Thinking: New Evidence, New Challenges, New Insights</title>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">J</forename><surname>Roese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Epstude</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/bs.aesp.2017.02.001</idno>
+		<ptr target="https://doi.org/10.1016/bs.aesp.2017.02.001" />
+	</analytic>
+	<monogr>
+		<title level="j">Advances in Experimental Social Psychology</title>
+		<editor>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Olson</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="page" from="1" to="79" />
+			<date type="published" when="2017">2017</date>
+			<publisher>Academic Press</publisher>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">If they had been more transparent, the child would have discovered them more easily: How counterfactuals develop</title>
+		<author>
+			<persName><forename type="first">L</forename><surname>Rouvoli</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Tsakali</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Kazanina</surname></persName>
+		</author>
+		<ptr target="https://www.lingref.com/bucld/43/BUCLD43-43.pdf" />
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 43rd Boston University Conference on Language Development</title>
+		<editor>
+			<persName><forename type="first">Megan</forename><forename type="middle">M</forename><surname>Brown</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">Brady</forename><surname>Dailey</surname></persName>
+		</editor>
+		<meeting>the 43rd Boston University Conference on Language Development</meeting>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="volume">549</biblScope>
+			<biblScope unit="page">560</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Counterfactual and Semifactual Conditionals Prime Alternative Possibilities</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Santamaría</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">O</forename><surname>Espino</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">M J</forename><surname>Byrne</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0278-7393.31.5.1149</idno>
+		<ptr target="https://doi.org/10.1037/0278-7393.31.5.1149" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Experimental Psychology: Learning, Memory, and Cognition</title>
+		<imprint>
+			<biblScope unit="volume">31</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="1149" to="1154" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Indicative Conditionals</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">C</forename><surname>Stalnaker</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-94-009-9117-0_9</idno>
+		<ptr target="https://doi.org/10.1007/978-94-009-9117-0_9" />
+	</analytic>
+	<monogr>
+		<title level="m">IFS: Conditionals, Belief, Decision, Chance and Time</title>
+		<editor>
+			<persName><forename type="first">W</forename><forename type="middle">L</forename><surname>Harper</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">R</forename><surname>Stalnaker</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">G</forename><surname>Pearce</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Netherlands</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer</publisher>
+			<date type="published" when="1981">1981</date>
+			<biblScope unit="page" from="193" to="210" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Counterfactuals in action: An fMRI study of counterfactual sentences describing physical effort</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Urrutia</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">P</forename><surname>Gennari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Vega</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuropsychologia.2012.09.004</idno>
+		<ptr target="https://doi.org/10.1016/j.neuropsychologia.2012.09.004" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="issue">14</biblScope>
+			<biblScope unit="page" from="3663" to="3672" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>
